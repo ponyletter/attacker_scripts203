@@ -1,0 +1,11 @@
+=== START 04:10:49 pw QtMuperWNZID1!7x
+P2 url https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WA5TqPtH0blcF7XYj40bAmje7no8MzRvtGC0
+P2 txt Loading | Basic information | Enter your birthday and gender | Month | Day | Year | Gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender
+month opt True
+gender opt True
+P2 vals [{"id": "month", "txt": "Month\nJanuary"}, {"id": "day", "txt": "", "val": "15"}, {"id": "year", "txt": "", "val": "1990"}]
+P3 url https://accounts.google.com/lifecycle/steps/signup/username?TL=ACai2WA5TqPtH0blcF7XYj40bAmje7no8MzRvtGC0X_6vjV
+P3 txt Loading | How you’ll sign in | Create a Gmail address for signing in to your Google Account | Username | @gmail.com | You can use letters, numbers & periods | Next | Use your existing email | English (United States) | Help | Privacy | Terms | How you’ll sign in Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
+P4 url https://accounts.google.com/lifecycle/steps/signup/emailsignup?TL=ACai2WA5TqPtH0blcF7XYj40bAmje7no8MzRvtGC0X_6
+P4 txt Loading | Use your existing email | Enter the email address you want to use for your Google Account | Email address | You’ll need to confirm that this email belongs to you | Get a Gmail address instead | Next | English (United States) | Help | Privacy | Terms | Use your existing email Enter the email address you want to use for your Google Account | Maximum of 4 characters entered
+P4 inputs [{"id": "identifierId", "name": "Username", "type": "email", "aria": "Email address", "val": ""}]

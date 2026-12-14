@@ -1,0 +1,8 @@
+=== START 04:03:16 pwlen 17
+step2 https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WBTyAnkpXPz048PlTyHyVND6_q
+step3 url https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WBTyAnkpXPz048PlTyHyVND6_qvYuCRljq9Ukpc41jJWEe
+step3 text Loading | Basic information | Enter your birthday and gender | Month | Day | Year | Please enter a month | Gender | Male | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender
+existing email btn None
+step4 url https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WBTyAnkpXPz048PlTyHyVND6_qvYuCRljq9Ukpc41jJWEe
+step4 text Loading | Basic information | Enter your birthday and gender | Month | Day | Year | Please enter a month | Gender | Male | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender
+step4 inputs [{"id": "day", "name": "day", "type": "tel", "aria": "Day", "val": "15"}, {"id": "year", "name": "year", "type": "tel", "aria": "Year", "val": "1990"}, {"id": "", "name": "", "type": "text", "aria": "What's your gender?", "val": ""}]

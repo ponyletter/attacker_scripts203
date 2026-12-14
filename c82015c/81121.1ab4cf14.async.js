@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkapifox_renderer=self.webpackChunkapifox_renderer||[]).push([["81121"],{542832:function(e,t,a){a.r(t),a.d(t,{default:()=>n});var r=a(266350),s=a(779808);class n extends s.A{async getOpenApiConvertResult(){return await (0,r.ZF)(this.data,this.format)}}}}]);

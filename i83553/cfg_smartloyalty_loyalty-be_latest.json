@@ -1,0 +1,93 @@
+{
+ "architecture": "amd64",
+ "config": {
+  "ExposedPorts": {
+   "8080/tcp": {}
+  },
+  "Env": [
+   "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+  ],
+  "Cmd": [
+   "/bin/sh",
+   "-c",
+   "./wait && sh ./be-sc-wallet.sh"
+  ],
+  "WorkingDir": "/be-sc-wallet",
+  "Labels": {
+   "git.branch": "staging_wallet",
+   "git.commit.author": "\"Viet Cuong\"",
+   "git.commit.message": "\"bugfix: verify auth for api update status tx \"",
+   "git.commit.sha": "a8e1d009c91580c9274174bdea9b6b49e11b22c3",
+   "git.commit.short": "a8e1d00",
+   "git.environment": "develop",
+   "org.opencontainers.image.created": "2026-03-19T16:42:39+07:00",
+   "org.opencontainers.image.revision": "a8e1d009c91580c9274174bdea9b6b49e11b22c3",
+   "org.opencontainers.image.source": "https://github.com/cuonglv-smartosc/loyalty-be",
+   "service": "be-sc-wallet"
+  },
+  "ArgsEscaped": true
+ },
+ "created": "2026-03-19T09:45:56.428666449Z",
+ "history": [
+  {
+   "created": "2026-01-28T01:18:04.977843834Z",
+   "created_by": "ADD alpine-minirootfs-3.23.3-x86_64.tar.gz / # buildkit",
+   "comment": "buildkit.dockerfile.v0"
+  },
+  {
+   "created": "2026-01-28T01:18:04.977843834Z",
+   "created_by": "CMD [\"/bin/sh\"]",
+   "comment": "buildkit.dockerfile.v0",
+   "empty_layer": true
+  },
+  {
+   "created": "2026-03-19T09:45:56.334754219Z",
+   "created_by": "COPY /be-sc-wallet/main /wait /be-sc-wallet.sh /be-sc-wallet/ # buildkit",
+   "comment": "buildkit.dockerfile.v0"
+  },
+  {
+   "created": "2026-03-19T09:45:56.350542491Z",
+   "created_by": "COPY /be-sc-wallet/internal/module/wallet/resources/SmartAccount.bin /be-sc-wallet/internal/module/wallet/resources/events.json /be-sc-wallet/internal/module/wallet/resources/ # buildkit",
+   "comment": "buildkit.dockerfile.v0"
+  },
+  {
+   "created": "2026-03-19T09:45:56.380754036Z",
+   "created_by": "COPY /be-sc-wallet/internal/module/token/resources/supported_tokens.json /be-sc-wallet/internal/module/token/resources/ # buildkit",
+   "comment": "buildkit.dockerfile.v0"
+  },
+  {
+   "created": "2026-03-19T09:45:56.400201455Z",
+   "created_by": "COPY /be-sc-wallet/internal/module/mail/template/* /be-sc-wallet/internal/module/mail/template/ # buildkit",
+   "comment": "buildkit.dockerfile.v0"
+  },
+  {
+   "created": "2026-03-19T09:45:56.428666449Z",
+   "created_by": "WORKDIR /be-sc-wallet",
+   "comment": "buildkit.dockerfile.v0"
+  },
+  {
+   "created": "2026-03-19T09:45:56.428666449Z",
+   "created_by": "EXPOSE [8080/tcp]",
+   "comment": "buildkit.dockerfile.v0",
+   "empty_layer": true
+  },
+  {
+   "created": "2026-03-19T09:45:56.428666449Z",
+   "created_by": "CMD [\"/bin/sh\" \"-c\" \"./wait && sh ./be-sc-wallet.sh\"]",
+   "comment": "buildkit.dockerfile.v0",
+   "empty_layer": true
+  }
+ ],
+ "os": "linux",
+ "rootfs": {
+  "type": "layers",
+  "diff_ids": [
+   "sha256:989e799e634906e94dc9a5ee2ee26fc92ad260522990f26e707861a5f52bf64e",
+   "sha256:9c2a7d8e5032b6137ee234bd2e119d6b25a1912b730a5a8e853d71c0270c8533",
+   "sha256:180ecb71ab970366036ddffb13740e1375ead93ebcab4800307d4e9df93067d4",
+   "sha256:5a397ff66fc17d05a7c88fcf2debaf0065930f89d87c32ff2d9021e3e75adafa",
+   "sha256:ea8e6c34cb6d554d25273f4c1865c5a74bf161ca1c57f03e8ce607f24786953c",
+   "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  ]
+ }
+}

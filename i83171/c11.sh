@@ -1,0 +1,1 @@
+cd /root/i83171/lb && echo "== FILE"; wc -l internal/module/eoa/services/eoa_service.go; sed -n '1,200p' internal/module/eoa/services/eoa_service.go; echo "== HELPERS"; grep -rIn -E 'func .*(Encrypt|Decrypt|Cipher|GCM|AES|Sha256|scrypt|pbkdf)' --include='*.go' internal pkg constant 2>/dev/null | head -30

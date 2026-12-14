@@ -1,0 +1,57 @@
+# Nmap 7.80 scan initiated Sat Dec 12 00:49:14 2026 as: nmap -sS -Pn -n -p- --max-rate 120 --max-retries 1 --host-timeout 25m -oN /root/dw85574/syn_185.127.230.20.nmap 185.127.230.20
+Nmap scan report for 185.127.230.20
+Host is up (0.10s latency).
+Not shown: 65485 filtered ports
+PORT      STATE  SERVICE
+4001/tcp  open   newoak
+4002/tcp  open   mlchat-proxy
+9000/tcp  open   cslistener
+9001/tcp  closed tor-orport
+9222/tcp  open   teamcoherence
+9224/tcp  open   unknown
+26656/tcp open   unknown
+30300/tcp open   unknown
+30304/tcp open   unknown
+30305/tcp open   unknown
+30306/tcp open   unknown
+30307/tcp open   unknown
+30310/tcp open   unknown
+30311/tcp closed unknown
+30333/tcp open   unknown
+30334/tcp open   unknown
+30335/tcp open   unknown
+30336/tcp open   unknown
+30337/tcp open   unknown
+30338/tcp open   unknown
+30339/tcp open   unknown
+30340/tcp open   unknown
+30341/tcp open   unknown
+30346/tcp open   unknown
+30347/tcp open   unknown
+30348/tcp open   unknown
+30349/tcp open   unknown
+30350/tcp open   unknown
+30351/tcp open   unknown
+30352/tcp open   unknown
+30354/tcp open   unknown
+30355/tcp open   unknown
+30360/tcp open   unknown
+30362/tcp open   unknown
+30363/tcp closed unknown
+30364/tcp open   unknown
+30372/tcp open   unknown
+30374/tcp open   unknown
+30375/tcp open   unknown
+30377/tcp open   unknown
+30379/tcp open   unknown
+30380/tcp closed unknown
+30381/tcp open   unknown
+30382/tcp closed unknown
+30383/tcp open   unknown
+30385/tcp open   unknown
+30389/tcp open   unknown
+30393/tcp open   unknown
+30394/tcp open   unknown
+30401/tcp open   unknown
+
+# Nmap done at Sat Dec 12 01:07:30 2026 -- 1 IP address (1 host up) scanned in 1096.25 seconds

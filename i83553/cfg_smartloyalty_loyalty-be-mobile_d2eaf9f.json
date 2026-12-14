@@ -1,0 +1,75 @@
+{
+ "architecture": "amd64",
+ "config": {
+  "Env": [
+   "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+  ],
+  "Cmd": [
+   "bash"
+  ],
+  "WorkingDir": "/api",
+  "Labels": {
+   "git.branch": "staging_v2",
+   "git.commit.author": "\"Viet Cuong\"",
+   "git.commit.message": "\"feat: cheat update tx to success \"",
+   "git.commit.sha": "d2eaf9f3c26a5897b5d1f5f96102d22372c41bb0",
+   "git.commit.short": "d2eaf9f",
+   "git.environment": "develop",
+   "org.opencontainers.image.created": "2026-01-20T14:31:49+07:00",
+   "org.opencontainers.image.revision": "d2eaf9f3c26a5897b5d1f5f96102d22372c41bb0",
+   "org.opencontainers.image.source": "https://github.com/cuonglv-smartosc/loyalty-be-mobile",
+   "service": "loyalty-be-mobile"
+  }
+ },
+ "created": "2026-01-20T07:35:21.223047095Z",
+ "history": [
+  {
+   "created": "2026-01-12T00:00:00Z",
+   "created_by": "# debian.sh --arch 'amd64' out/ 'trixie' '@1768176000'",
+   "comment": "debuerreotype 0.17"
+  },
+  {
+   "created": "2026-01-19T04:31:35.748252119Z",
+   "created_by": "RUN /bin/sh -c apt-get update && apt-get install -y --no-install-recommends ca-certificates     && update-ca-certificates     && rm -rf /var/lib/apt/lists/* # buildkit",
+   "comment": "buildkit.dockerfile.v0"
+  },
+  {
+   "created": "2026-01-20T07:35:21.167834044Z",
+   "created_by": "COPY /go/app/bin/api /go/app/config.yml /api/ # buildkit",
+   "comment": "buildkit.dockerfile.v0"
+  },
+  {
+   "created": "2026-01-20T07:35:21.177690329Z",
+   "created_by": "COPY /go/app/pkg/mail/template /api/pkg/mail/template # buildkit",
+   "comment": "buildkit.dockerfile.v0"
+  },
+  {
+   "created": "2026-01-20T07:35:21.187878428Z",
+   "created_by": "COPY /go/app/abis/smartAccount/SmartAccount.bin /api/abis/smartAccount/SmartAccount.bin # buildkit",
+   "comment": "buildkit.dockerfile.v0"
+  },
+  {
+   "created": "2026-01-20T07:35:21.21502821Z",
+   "created_by": "COPY /go/app/pkg/notification/resources/smart-wallet-fcm-key.json /api/pkg/notification/resources/smart-wallet-fcm-key.json # buildkit",
+   "comment": "buildkit.dockerfile.v0"
+  },
+  {
+   "created": "2026-01-20T07:35:21.223047095Z",
+   "created_by": "WORKDIR /api",
+   "comment": "buildkit.dockerfile.v0"
+  }
+ ],
+ "os": "linux",
+ "rootfs": {
+  "type": "layers",
+  "diff_ids": [
+   "sha256:da7213941eca995ecec09e85fe1affcac44194792b48cbacdd3c0d9038bbaf9e",
+   "sha256:d249fdb741c33f588f081ba4d080f708110337c652e2874578d766fe73dc634f",
+   "sha256:4b2c13ddbaecfa5a9b688a7a5150f1da4f399f5688201089639ce99f3f976a07",
+   "sha256:e47a29b6dbe7c6bf93d3d4e01310454283fdfb6eb06794a5c8d3c024d5679bf2",
+   "sha256:e5eceb72d0e411092dfbff50a822c32877006f3ae9728d6a3fc47955cb166c81",
+   "sha256:d31af3e0f11278c1b947226386d2b1810c146501a0da771c57f1977bfd2e5c11",
+   "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  ]
+ }
+}

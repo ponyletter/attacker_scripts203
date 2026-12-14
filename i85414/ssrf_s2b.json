@@ -1,0 +1,51 @@
+{
+ "a_ssl3": {
+  "http": 200,
+  "dt": 1.0,
+  "error": "getaddrinfo ENOTFOUND 172.18.0.3.sslip.io",
+  "raw": null,
+  "target": "http://172.18.0.3.sslip.io/"
+ },
+ "b_xip": {
+  "http": 200,
+  "dt": 1.0,
+  "error": "getaddrinfo ENOTFOUND 172.18.0.3.xip.io",
+  "raw": null,
+  "target": "http://172.18.0.3.xip.io/"
+ },
+ "c_traf": {
+  "http": 200,
+  "dt": 0.8,
+  "error": "getaddrinfo ENOTFOUND 172.18.0.3.traefik.me",
+  "raw": null,
+  "target": "http://172.18.0.3.traefik.me/"
+ },
+ "d_localtest": {
+  "http": 200,
+  "dt": 0.9,
+  "error": "getaddrinfo ENOTFOUND 172.18.0.3.localtest.me",
+  "raw": null,
+  "target": "http://172.18.0.3.localtest.me/"
+ },
+ "e_sslip_alt": {
+  "http": 200,
+  "dt": 0.8,
+  "error": "getaddrinfo ENOTFOUND 172-18-0-3.sslip.io",
+  "raw": null,
+  "target": "http://172-18-0-3.sslip.io/"
+ },
+ "f_example": {
+  "http": 200,
+  "dt": 0.8,
+  "error": "Failed to get access token: \"<!doctype html><html lang=en><head><meta charset=utf-8><link rel=icon href=data:,><meta name=viewport content=\\\"width=device-width,initial-scale=1\\\"><title>Example Domain</title><style>html{color-scheme:light dark;background:light-dark(#eee,#222)}body{font:16px/1.6 system-ui,sans-serif;max-width:26em;margin:auto;padding:25vh 2em 2em;text-align:center}</style></head><body><p>This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.</p><script src=/s.js></script></body></html>\\n\"",
+  "raw": null,
+  "target": "http://example.com/"
+ },
+ "g_self_oob": {
+  "http": 200,
+  "dt": 1.2,
+  "error": "Failed to get access token: {\"message\":\"oob82597\",\"path\":\"/\",\"method\":\"GET\",\"code\":\"\"}",
+  "raw": null,
+  "target": "https://clash.tg-cc755.cn:8450/"
+ }
+}

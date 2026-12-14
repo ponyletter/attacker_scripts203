@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+Date: Sat, 12 Dec 2026 09:02:04 GMT
+Content-Type: image/jpeg
+Content-Length: 16126
+Last-Modified: Wed, 03 Sep 2025 18:09:04 GMT
+Connection: keep-alive
+Set-Cookie: guard=50973b7cK0AN; path=/;
+Set-Cookie: guarddata=67HZMUJzodm7hxF3xY85v42+kHs5+3ueQB8hodIX/gs=; path=/;
+ETag: "68b88440-3efe"
+Server: nginx
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: *
+Access-Control-Allow-Headers: *
+Access-Control-Expose-Headers: *
+Access-Control-Allow-Credentials: true
+Access-Control-Max-Age: 1728000
+Accept-Ranges: bytes
+

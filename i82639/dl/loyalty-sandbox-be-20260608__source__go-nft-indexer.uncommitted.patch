@@ -1,0 +1,37 @@
+diff --git a/config.sandbox.yml b/config.sandbox.yml
+index 8101a69..da4f5d0 100644
+--- a/config.sandbox.yml
++++ b/config.sandbox.yml
+@@ -6,7 +6,7 @@ gin:
+   mode: debug # Possible values: "release", "debug"
+ 
+ swagger:
+-  hostname: sandbox_smart-loyalty_be.hn.smartosc.com/indexer
++  hostname: sandbox-be.smartloyalty.work/indexer
+ 
+ sentry:
+   dsn:
+@@ -73,7 +73,7 @@ transaction_consumer:
+ 
+ platforms:
+   avax:
+-    node: https://subnets.avax.network/smartloyal/testnet/rpc
++    node: https://sandbox-be.smartloyalty.work/node/ext/bc/smartloyaltysandbox/rpc
+ 
+ alchemy:
+   base_url: https://polygon-mumbai.g.alchemy.com
+diff --git a/internal/services/nodes/nodes.go b/internal/services/nodes/nodes.go
+index 4416eaf..c23e753 100644
+--- a/internal/services/nodes/nodes.go
++++ b/internal/services/nodes/nodes.go
+@@ -14,8 +14,8 @@ var nodesList = map[string][]models.Node{
+ 		{
+ 			Chain:      "avax",
+ 			Scheme:     "https",
+-			Host:       "subnets.avax.network",
+-			Path:       "/smartloyal/testnet/rpc",
++			Host:       "sandbox-be.smartloyalty.work",
++			Path:       "/node/ext/bc/smartloyaltysandbox/rpc",
+ 			Enabled:    true,
+ 			Monitoring: true,
+ 		},

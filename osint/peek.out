@@ -1,0 +1,13 @@
+200 15192 https://raw.githubusercontent.com/pyth-network/pyth-crosschain/main/lazer/contracts/evm/test/PythLazerApi.t.sol
+404 14 https://raw.githubusercontent.com/ProvableHQ/compliant-stablecoin/main/bridge_program/src/main.leo
+200 2974 https://raw.githubusercontent.com/curvefi/pyth-report-bank/main/pyth.py
+200 23393 https://raw.githubusercontent.com/cybasecurity/clarity-skills/main/skills/clarity-oracles/SKILL.md
+200 852 https://raw.githubusercontent.com/iloveenergydrinks/turret/main/contracts/utils/assets/oracle-fixtures/pyth-signed-sample.json
+==== grep ====
+--- clarity_skill.md
+signer:** Every verification fails with `u2105` until you call `(set-trusted-signers (list {pubkey: 0x03a4380f01136eb2640f90c17e1e319e02bbafbeef2e6e67dc48af53f9827e155b, expires-at: u<unix seconds>}))`. The oracle stores this 33-byte compressed key (EVM address `0x26F
+--- curvefi_pyth.py
+--- provable_main.leo
+--- pyth_test.sol
+--- turret_sample.json
+    "signed": "0x2a22999a537d74cd8305b5ee9e4836995e19ac39c1b8080372756fb858a67229982b3942351e81a7b902778466cc03235714aabc9ca797c3d1bc19a7fe9caf081624252001003893c7d37500065a85bfd7b900040100000001060000000705e80188aa03001804fff80500000000618358a80900000c0100065a85b

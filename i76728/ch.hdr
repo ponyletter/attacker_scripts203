@@ -1,0 +1,17 @@
+HTTP/2 200 
+date: Fri, 11 Dec 2026 10:47:38 GMT
+content-type: text/html; charset=utf-8
+server: cloudflare
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+x-frame-options: SAMEORIGIN
+vary: Accept-Encoding,User-Agent
+cf-cache-status: DYNAMIC
+speculation-rules: "/cdn-cgi/speculation"
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+cf-ray: a683e9908ad4bd06-ORD
+alt-svc: h3=":443"; ma=86400
+

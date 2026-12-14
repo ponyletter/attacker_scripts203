@@ -1,0 +1,44 @@
+### DB: /root/02project/weixinpy310sphinx_knowledge/backend/knowledge.db (size=110592 sha256=d29c8475595e9fb71314b04a18b8b17478f0295fb90f4a7f1f83c17655f985bd)
+
+== TABLE balance_logs (table) rows=0 ==
+   columns: ['id', 'openid', 'amount', 'balance_after', 'change_type', 'remark', 'created_at']
+
+== TABLE checkin_logs (table) rows=0 ==
+   columns: ['id', 'openid', 'checkin_date', 'reward_score', 'created_at']
+
+== TABLE coupons (table) rows=5 ==
+   columns: ['id', 'code', 'title', 'coupon_type', 'value', 'min_spend', 'expire_time', 'max_uses', 'used_count', 'created_at']
+   {"id": 1, "code": "SPHINX666", "title": "创作者启航礼包 (送10研学币)", "coupon_type": "POINTS", "value": 10.0, "min_spend": 0.0, "expire_time": "2027-12-31 23:59:59", "max_uses": 500, "used_count": 0, "created_at": "2026-09-06 23:56:03"}
+   {"id": 2, "code": "DISCOUNT5", "title": "专栏专享立减券 (抵扣5研学币)", "coupon_type": "DISCOUNT", "value": 5.0, "min_spend": 15.0, "expire_time": "2027-12-31 23:59:59", "max_uses": 500, "used_count": 0, "created_at": "2026-09-06 23:56:03"}
+   {"id": 8, "code": "SUPER888", "title": "至尊畅享特权大礼包 (送888研学币，全站无限畅读)", "coupon_type": "POINTS", "value": 888.0, "min_spend": 0.0, "expire_time": "2027-12-31 23:59:59", "max_uses": 500, "used_count": 0, "created_at": "2026-09-09 22:34:50"}
+   {"id": 9, "code": "TEST888", "title": "真机调试专属大礼包 (送50研学币)", "coupon_type": "POINTS", "value": 50.0, "min_spend": 0.0, "expire_time": "2027-12-31 23:59:59", "max_uses": 500, "used_count": 0, "created_at": "2026-09-09 22:34:50"}
+   {"id": 10, "code": "VIP2026", "title": "年度VIP尊享福利包 (送20研学币，可一键解锁全专栏)", "coupon_type": "POINTS", "value": 20.0, "min_spend": 0.0, "expire_time": "2027-12-31 23:59:59", "max_uses": 500, "used_count": 0, "created_at": "2026-09-09 22:34:50"}
+
+== TABLE courses (table) rows=3 ==
+   columns: ['course_id', 'title', 'subtitle', 'description', 'cover_url', 'price', 'original_price', 'is_active', 'free_trial_count', 'sort_order', 'created_at']
+   {"course_id": "douyin_short_video", "title": "短视频与知识图解运营实战课", "subtitle": "短视频账号定位、视听规范、起号操盘与商业变现全指南", "description": "聚焦短视频知识科普与技术图解类内容创作与运营，涵盖账号定位破局、视听规范、爆款文案模型、起号排雷手册与商业转化实战，为创作者打造系统化运营指南。", "cover_url": "https://docs.tg-cc755.cn/_static/cover_short_video.png", "price": 1990, "original_price": 9900, "is_active": 1, "free_trial_count": 2, "sort_order": 1, "created_at": "2026-09-06 23:56:03"}
+   {"course_id": "wxapp_sphinx_from_zero", "title": "微信小程序商业全栈开发实战：从0到1构建知识付费、AI表情包与高收益变现矩阵", "subtitle": "从零基础到生产上线：全流程技术拆解、多场景商业画布、虚拟支付接入与审核避坑全景指南", "description": "全景式微信生态商业实战指南。涵盖知识库付费、AI动图表情包制作等多商业画布定位与竞品逆向、原生微信小程序与FastAPI开发、电话核验审核暗门排雷、虚拟支付2.0与UV<1000冷启动私域收益闭环。", "cover_url": "", "price": 1990, "original_price": 9900, "is_active": 1, "free_trial_count": 2, "sort_order": 2, "created_at": "2026-09-10 04:33:53"}
+   {"course_id": "short_video_guides", "title": "短视频课程图文版", "subtitle": "科技与前沿技术实战精选图文库", "description": "本专栏将已发布的科技类短视频深度扩展为便于检索、长期研读的精品图文。涵盖小程序开发与商业化决策、跨端选型、富文本避坑、3D空间智能、AI编程Agent与知识搜索工作流等前沿实操。免费版全篇开放研读。", "cover_url": "", "price": 0, "original_price": 0, "is_active": 1, "free_trial_count": 999, "sort_order": 3, "created_at": "2026-09-11 20:06:16"}
+
+== TABLE feedback (table) rows=0 ==
+   columns: ['id', 'openid', 'feedback_type', 'content', 'contact', 'reply', 'status', 'created_at', 'attachments']
+
+== TABLE orders (table) rows=0 ==
+   columns: ['order_id', 'openid', 'target_openid', 'course_id', 'amount', 'status', 'wx_order_id', 'order_type', 'points_reward', 'created_at', 'paid_at']
+
+== TABLE purchases (table) rows=1 ==
+   columns: ['id', 'openid', 'course_id', 'order_id', 'expire_time', 'created_at']
+   {"id": 2, "openid": "openid_audit_special_tester_2026", "course_id": "douyin_short_video", "order_id": "AUDIT_PRE_PURCHASE_001", "expire_time": "2027-09-07 11:15:41", "created_at": "2026-09-07 09:15:41"}
+
+== TABLE score_logs (table) rows=0 ==
+   columns: ['id', 'openid', 'score_change', 'score_after', 'change_type', 'remark', 'created_at']
+
+== TABLE user_coupons (table) rows=0 ==
+   columns: ['id', 'openid', 'coupon_code', 'is_used', 'used_at', 'created_at']
+
+== TABLE user_invite_milestones (table) rows=0 ==
+   columns: ['id', 'openid', 'milestone_level', 'reward_desc', 'claimed_at']
+
+== TABLE users (table) rows=1 ==
+   columns: ['openid', 'nickname', 'avatar_url', 'phone', 'balance', 'score', 'invite_code', 'invited_by', 'gender', 'birthday', 'bio', 'created_at', 'last_login', 'download_tickets', 'session_key']
+   {"openid": "openid_audit_special_tester_2026", "nickname": "审核测试员", "avatar_url": "https://docs.tg-cc755.cn/_static/cover_short_video.png", "phone": "", "balance": 100.0, "score": 500, "invite_code": null, "invited_by": "", "gender": "保密", "birthday": "", "bio": "微信官方审核专属测试账号", "created_at": "2026-09-07 09:15:41", "last_login": "2026-09-07 09:15:41", "download_tickets": 0, "session_key": ""}

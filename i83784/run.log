@@ -1,0 +1,16 @@
+eoas 10992 cols ['id', 'address', 'encrypted_private_key', 'type', 'system', 'created_at', 'updated_at']
+guardians 10632 cols ['id', 'user_id', 'address', 'network_id', 'system', 'status', 'waiting_expire']
+guardian addr in eoas: 10632 not: 0
+guardian status [('0', 10632)]
+guardian net [('43114', 10632)]
+guardian system [('SOSC', 10632)]
+wallets 10641 cols ['id', 'user_id', 'address', 'network_id', 'is_active', 'salt', 'is_deployed', 'locked', 'init_code', 'owner', 'enable2fa', 'encrypt_private_key', 'eoa_id', 'default_token_fee_id', 'created_at', 'updated_at', 'verified_at']
+wallet net [('43114', 10641)]
+wallet is_deployed [('f', 10416), ('t', 225)]
+guardians-per-user dist [(1, 10632), (0, 9)]
+wallet with >=1 guardian: 10632  of which deployed 225
+wallet.owner in eoas: 0 wallet.eoa_id in eoas: 10641
+deployed wallets 225
+configs 8 ['id', 'key', 'value']
+  CFGDUMP [('/sales/max-pending-sales', '100'), ('config_fee/trading_fee/fixed_fee_default', '0'), ('config_fee/trading_fee/percent_fee_bsc_default', '0.07'), ('config_fee/trading_fee/percent_fee_polygon_default', '0.05'), ('config_fee/trading_fee/percent_fee_shibuya_default', '0.05'), ('config_fee/trading_fee/percent_fee_avalanche_default', '0.05'), ('config_fee/trading_fee/percent_fee_loyalty_testnet_default', '0.05'), ('config_fee/trading_fee/percent_fee_sandbox_default', '0.05')]
+DONE

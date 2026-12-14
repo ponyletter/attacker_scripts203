@@ -1,0 +1,7 @@
+month cb {'x': 774.828125, 'y': 317, 'w': 135.65625}
+visible options: [{"t": "January", "x": 707, "y": 353, "w": 121, "h": 48}, {"t": "February", "x": 707, "y": 401, "w": 121, "h": 48}, {"t": "March", "x": 707, "y": 449, "w": 121, "h": 48}, {"t": "April", "x": 707, "y": 497, "w": 121, "h": 48}, {"t": "May", "x": 707, "y": 545, "w": 121, "h": 48}, {"t": "June", "x": 707, "y": 593, "w": 121, "h": 48}, {"t": "July", "x": 707, "y": 641, "w": 121, "h": 48}, {"t": "August", "x": 707, "y": 689, "w": 121, "h": 48}, {"t": "September", "x": 707, "y": 737, "w": 121, "h": 48}, {"t": "October", "x": 707, "y": 785, "w": 121, "h": 48}, {"t": "November", "x": 707, "y": 833, "w": 121, "h": 48}, {"t": "December", "x": 707, "y": 881, "w": 121, "h": 48}]
+jan rect {'x': 767.328125, 'y': 377}
+month now Month January
+gender cb {'x': 918.5, 'y': 389}
+gender options: [{"t": "Female", "y": 425}, {"t": "Male", "y": 473}, {"t": "Rather not say", "y": 521}, {"t": "Custom", "y": 569}]
+shot /root/g/p7.png

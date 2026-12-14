@@ -1,0 +1,2 @@
+TARGET=http://169.254.169.254/latest/meta-data/network/interfaces/macs/
+Failed to get access token: "02:27:30:ac:1a:e9/"

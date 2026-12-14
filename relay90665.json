@@ -1,0 +1,1 @@
+{"codes": {"tokok": {"status": 200, "body": "{\"access_token\":\"MYTOKEN123\",\"token_type\":\"bearer\"}"}}, "default": {"status": 200, "body": "{\"access_token\":\"x\"}"}}

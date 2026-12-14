@@ -1,0 +1,15 @@
+== mobile list dbs ==
+_data/base/
+_data/base/pgsql_tmp/
+_data/base/1/
+_data/base/1/3351
+_data/base/1/3601
+== sizes ==
+193M	ex/_data
+== EOA/Safe ==
+== keywords ==
+mnemonic=53675
+keystore=0
+PRIVATE KEY=0
+private_key=43
+UTC--=26844

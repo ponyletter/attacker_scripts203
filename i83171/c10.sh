@@ -1,0 +1,1 @@
+cd /root/i83171 && timeout 300 git clone -q loyalty-be.bundle lb 2>&1 | tail -3; echo CLONED; ls lb | head -20; echo "== GREP"; grep -rIn -E 'EOA_CIPHER|EoaCipher|Eoacipher|eoaCipher' lb 2>/dev/null | grep -v vendor/ | head -20

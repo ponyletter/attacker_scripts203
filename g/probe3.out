@@ -1,0 +1,22 @@
+url https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WD7-1CpMfd2IXJzXKXrP16xxh3TWPFTLN3XJMoMoy_X7rjYW0neQ5EUeOKP&continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1&dsh=S-634305742%3A1796990265182017&flowEntry=SignUp&flowName=GlifWebSignIn&hl=en
+all comboboxes: [{"tag": "DIV", "id": "", "jsname": "oYxtQd", "aria": null, "x": 707, "y": 289, "w": 136, "h": 56, "txt": "Month"}, {"tag": "DIV", "id": "", "jsname": "oYxtQd", "aria": null, "x": 707, "y": 361, "w": 423, "h": 56, "txt": "Gender"}, {"tag": "DIV", "id": "", "jsname": "oYxtQd", "aria": null, "x": 0, "y": 0, "w": 0, "h": 0, "txt": "Please refer to me as"}, {"tag": "DIV", "id": "", "jsname": "oYxtQd", "aria": null, "x": 200, "y": 592, "w": 185, "h": 32, "txt": "English (United States)"}]
+inputs: [{"id": "day", "name": "day", "type": "tel", "aria": "Day", "x": 852, "y": 290, "w": 134, "h": 54, "val": ""}, {"id": "year", "name": "year", "type": "tel", "aria": "Year", "x": 995, "y": 290, "w": 134, "h": 54, "val": ""}, {"id": "", "name": "", "type": "text", "aria": "What's your gender?", "x": 0, "y": 0, "w": 0, "h": 0, "val": ""}]
+month outer: <div jsshadow="" class="O1htCb-H9tDt kqZXwe" jsname="O1htCb" jscontroller="yRXbo" jsaction="iFFCZc:Y0y4c;Rld2oe:gDkf4c;EDR5Je:QdOKJc;FzgWvd:RFVo1b" id="month"><div jsname="wSASue" class="VfPpkd-O1htCb VfPpkd-O1htCb-OWXEXe-INsAgc ReCbLb UAQDDf fb7Hrf"><div class="VfPpkd-TkwUic" jsname="oYxtQd" jsaction="focus:AHmuwe; blur:O22p3e; click:cOuCgd; keydown:I481le; mousedown:UX7yZ; mouseup:lbsD7e; mouseenter:tfO1Yc; mouseleave:JywGue; touchstart:p6p2H; touchmove:FwuNnf; touchend:yfqBxc; touchcancel:JMtRjd;" aria-autocomplete="none" role="combobox" tabindex="0" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="c3 c4" aria-controls="c6" aria-describedby="c0" aria-live="polite" aria-disabled="false"><span jscontroller="bTi8wc" class="VfPpkd-NSFCdd-i5vt6e VfPpkd-NSFCdd-i5vt6e-OWXEXe-mWPk3d" jsname="B9mpmd"><span class="VfPpkd-NSFCdd-Brv4Fb"></span><span class="VfPpkd-NSFCdd-Ra9xwd" jsname="FMODoe"><span id="c3" class="VfPpkd-NLUYnc-V67aGc" jscontroller="Tpj7Pb" jsname="V67aGc" aria-hidden="true">Month</span></span><span class="VfPpkd-NSFCdd-MpmGFe"></span></span><span class="VfPpkd-uusGie-fmcmS-haAclf" aria-hidden="true"><span id="c4" class="VfPpkd-uusGie-fmcmS" jsname="Fb0Bif"></span></span><span class="VfPpkd-t08AT-Bz112c"><svg class="VfPpkd-t08AT-Bz112c-Bd00G" viewBox="7 10 10 5" focusable="false" aria-hidden="true"><polygon class="VfPpkd-t08AT-Bz112c-mt1Mkb" stroke="none"
+gender outer: <input type="text" class="whsOnd zHQkBf" jsname="YPqjbf" autocomplete="off" spellcheck="false" tabindex="0" aria-label="What's your gender?" aria-describedby="c13" name="" value="" aria-disabled="false" data-initial-value="">
+focus combobox: True
+after arrowdown text: Month
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+Novemb
+options visible: [{"t": "January", "x": 707, "y": 353}, {"t": "February", "x": 707, "y": 401}, {"t": "March", "x": 707, "y": 449}, {"t": "April", "x": 707, "y": 497}, {"t": "May", "x": 707, "y": 545}, {"t": "June", "x": 707, "y": 593}, {"t": "July", "x": 707, "y": 641}, {"t": "August", "x": 707, "y": 689}, {"t": "September", "x": 707, "y": 737}, {"t": "October", "x": 707, "y": 785}, {"t": "November", "x": 707, "y": 833}, {"t": "December", "x": 707, "y": 881}]
+month text after enter: Month
+January
+shot /root/g/p5.png

@@ -1,0 +1,1 @@
+id; hostname; hostname -I 2>/dev/null

@@ -1,0 +1,243 @@
+HOST=linux.9c9136.com IP=204.44.67.184 172.17.0.1 172.18.0.1 172.20.0.1 172.21.0.1  DATE=Fri 11 Dec 2026 02:59:45 AM UTC
+=== candidate config files ===
+DIR-EXISTS: /opt/1panel/apps
+DIR-EXISTS: /root/.secrets
+/opt/1panel/apps/phpmyadmin/phpmyadmin/data.yml
+/opt/1panel/apps/phpmyadmin/phpmyadmin/conf.inc/config.user.inc.php
+/opt/1panel/apps/phpmyadmin/phpmyadmin/conf.d/uploads.ini
+/opt/1panel/apps/phpmyadmin/phpmyadmin/docker-compose.yml
+/opt/1panel/apps/mysql/mysql/data.yml
+/opt/1panel/apps/mysql/mysql/docker-compose.yml
+/root/.secrets/cloud-mail-kesiv.json
+/root/.config/cloud-mail-kevis/tg-cc755.cn_worker_routes.json
+/root/.config/cloud-mail-kevis/kesiv.com_email_settings.json
+/root/.config/cloud-mail-kevis/d1.json
+/root/.config/cloud-mail-kevis/current_workers.json
+/root/.config/cloud-mail-kevis/new_cf_workers.json
+/root/.config/cloud-mail-kevis/sugar_diagnose_settings.json
+/root/.config/cloud-mail-kevis/forwarding-live-check.json
+/root/.config/cloud-mail-kevis/current_dns.json
+/root/.config/cloud-mail-kevis/kesiv.com_catch_all.json
+/root/.config/cloud-mail-kevis/new_cf_r2.json
+/root/.config/cloud-mail-kevis/deploy_before_kv.json
+/root/.config/cloud-mail-kevis/principal_account_details.json
+/root/.config/cloud-mail-kevis/live-email-routing-test.json
+/root/.config/cloud-mail-kevis/deploy_before_subdomain.json
+/root/.config/cloud-mail-kevis/ready_routing.json
+/root/.config/cloud-mail-kevis/user_tokens_verify.json
+/root/.config/cloud-mail-kevis/auth_diagnostic.json
+/root/.config/cloud-mail-kevis/public_dns.json
+/root/.config/cloud-mail-kevis/deploy_after_kv.json
+/root/.config/cloud-mail-kevis/sugar-smtp-control-activity.json
+/root/.config/cloud-mail-kevis/latest_kv.json
+/root/.config/cloud-mail-kevis/new_cf_kv.json
+/root/.config/cloud-mail-kevis/deploy_before_domains.json
+/root/.config/cloud-mail-kevis/kesiv.com_worker_routes.json
+/root/.config/cloud-mail-kevis/latest_email_rules.json
+/root/.config/cloud-mail-kevis/deploy_before_r2.json
+/root/.config/cloud-mail-kevis/auth_token_list.json
+/root/.config/cloud-mail-kevis/auth_verify.json
+/root/.config/cloud-mail-kevis/worker_autumn_settings.json
+/root/.config/cloud-mail-kevis/investigate_account_audit.json
+/root/.config/cloud-mail-kevis/sugar_diagnose_rules.json
+/root/.config/cloud-mail-kevis/latest_dns.json
+/root/.config/cloud-mail-kevis/runtime-secrets.json
+/root/.config/cloud-mail-kevis/latest_r2.json
+/root/.config/cloud-mail-kevis/ready_token.json
+/root/.config/cloud-mail-kevis/latest_zone.json
+/root/.config/cloud-mail-kevis/ready_r2.json
+/root/.config/cloud-mail-kevis/kesiv.com_dns.json
+/root/.config/cloud-mail-kevis/ready_workers.json
+/root/.config/cloud-mail-kevis/sugar_diagnose_catch_all.json
+/root/.config/cloud-mail-kevis/subscriptions.json
+/root/.config/cloud-mail-kevis/latest_workers.json
+/root/.config/cloud-mail-kevis/sugar-catchall-test.json
+/root/.config/cloud-mail-kevis/workers_subdomain.json
+/root/.config/cloud-mail-kevis/deploy_after_rules.json
+/root/.config/cloud-mail-kevis/current_kv.json
+/root/.config/cloud-mail-kevis/auth_accounts.json
+/root/.config/cloud-mail-kevis/ready_zone.json
+/root/.config/cloud-mail-kevis/deploy_after_workers.json
+/root/.config/cloud-mail-kevis/public-site-check.json
+/root/.config/cloud-mail-kevis/latest_domains.json
+/root/.config/cloud-mail-kevis/kesiv.com_email_dns.json
+/root/.config/cloud-mail-kevis/sugar_inbound-delivery.json
+/root/.config/cloud-mail-kevis/new_cf_d1.json
+/root/.config/cloud-mail-kevis/d1_create.json
+/root/.config/cloud-mail-kevis/pages.json
+/root/.config/cloud-mail-kevis/deploy_after_r2.json
+/root/.config/cloud-mail-kevis/kv.json
+/root/.config/cloud-mail-kevis/auth_token_policy.json
+/root/.config/cloud-mail-kevis/sugar_outbound-delivery.json
+/root/.config/cloud-mail-kevis/new_custom_d1_create.json
+/root/.config/cloud-mail-kevis/provision-kesiv.json
+/root/.config/cloud-mail-kevis/workers_domains.json
+/root/.config/cloud-mail-kevis/new_cf_dns.json
+/root/.config/cloud-mail-kevis/sugar_diagnose_roles.json
+/root/.config/cloud-mail-kevis/tg-cc755.cn_dns.json
+/root/.config/cloud-mail-kevis/deploy_before_rules.json
+/root/.config/cloud-mail-kevis/ready_write_checks.json
+/root/.config/cloud-mail-kevis/deploy_before_routing.json
+/root/.config/cloud-mail-kevis/deploy_before_workers.json
+/root/.config/cloud-mail-kevis/deploy_after_worker_settings.json
+/root/.config/cloud-mail-kevis/investigate_user_audit.json
+/root/.config/cloud-mail-kevis/deploy_after_dns.json
+/root/.config/cloud-mail-kevis/sugar-email-routing-activity.json
+/root/.config/cloud-mail-kevis/tg-cc755.cn_email_settings.json
+/root/.config/cloud-mail-kevis/resend-routing-test.json
+/root/.config/cloud-mail-kevis/ready_subdomain.json
+/root/.config/cloud-mail-kevis/deployment-state.json
+/root/.config/cloud-mail-kevis/tg-cc755.cn_email_dns.json
+/root/.config/cloud-mail-kevis/ready_catch_all.json
+/root/.config/cloud-mail-kevis/tg-cc755.cn_catch_all.json
+/root/.config/cloud-mail-kevis/latest_token.json
+/root/.config/cloud-mail-kevis/auth_zones_by_name.json
+/root/.config/cloud-mail-kevis/latest_d1.json
+/root/.config/cloud-mail-kevis/current_r2.json
+/root/.config/cloud-mail-kevis/principal_user_identity.json
+/root/.config/cloud-mail-kevis/ready_addresses.json
+/root/.config/cloud-mail-kevis/r2.json
+/root/.config/cloud-mail-kevis/tg-cc755.cn_email_rules.json
+/root/.config/cloud-mail-kevis/deploy_before_catch_all.json
+/root/.config/cloud-mail-kevis/final_d1_write.json
+/root/.config/cloud-mail-kevis/deploy_after_catch_all.json
+/root/.config/cloud-mail-kevis/current_token.json
+/root/.config/cloud-mail-kevis/new_cf_token.json
+/root/.config/cloud-mail-kevis/sugar-repair-state.json
+/root/.config/cloud-mail-kevis/token_permissions.json
+/root/.config/cloud-mail-kevis/sugar_diagnose_accounts.json
+/root/.config/cloud-mail-kevis/ready_kv.json
+/root/.config/cloud-mail-kevis/workers.json
+/root/.config/cloud-mail-kevis/latest_d1_write.json
+/root/.config/cloud-mail-kevis/auth_d1_list.json
+/root/.config/cloud-mail-kevis/resend-routing-graphql.json
+/root/.config/cloud-mail-kevis/new_write_checks.json
+/root/.config/cloud-mail-kevis/sugar_diagnose_sugar_recent_email.json
+/root/.config/cloud-mail-kevis/github-publish/created-issues.json
+/root/.config/cloud-mail-kevis/github-publish/issues.json
+/root/.config/cloud-mail-kevis/github-publish/authentication-check.json
+/root/.config/cloud-mail-kevis/github-publish/publication-result.json
+/root/.config/cloud-mail-kevis/sugar_diagnose_users.json
+/root/.config/cloud-mail-kevis/deploy_after_d1.json
+/root/.config/cloud-mail-kevis/ready_dns.json
+/root/.config/cloud-mail-kevis/new_custom_verify.json
+/root/.config/cloud-mail-kevis/ready_rules.json
+/root/.config/cloud-mail-kevis/sugar_diagnose_roles_schema.json
+/root/.config/cloud-mail-kevis/new_resend_domains.json
+/root/.config/cloud-mail-kevis/deploy_before_dns.json
+/root/.config/cloud-mail-kevis/accounts.json
+/root/.config/cloud-mail-kevis/new_d1_create.json
+/root/.config/cloud-mail-kevis/auth_zone.json
+/root/.config/cloud-mail-kevis/current_zone.json
+/root/.config/cloud-mail-kevis/preservation-final.json
+/root/.config/cloud-mail-kevis/new_custom_d1_list.json
+/root/.config/cloud-mail-kevis/ready_domains.json
+/root/.config/cloud-mail-kevis/catchall-rollout.json
+/root/.config/cloud-mail-kevis/mailbox-users.json
+/root/.config/cloud-mail-kevis/catchall-before.json
+/root/.config/cloud-mail-kevis/email_addresses.json
+/root/.config/cloud-mail-kevis/deploy_before_addresses.json
+/root/.config/cloud-mail-kevis/principal_memberships.json
+/root/.config/cloud-mail-kevis/current_email_rules.json
+/root/.config/cloud-mail-kevis/new_cf_zone.json
+/root/.config/cloud-mail-kevis/zones.json
+/root/.config/cloud-mail-kevis/ready_d1.json
+/root/.config/cloud-mail-kevis/resend-live-test.json
+/root/.config/cloud-mail-kevis/sugar-diagnostic-session.json
+/root/.config/cloud-mail-kevis/current_d1.json
+/root/.config/cloud-mail-kevis/deploy_after_domains.json
+/root/.config/cloud-mail-kevis/kesiv.com_email_rules.json
+/root/.config/cloud-mail-kevis/worker_dark_settings.json
+/root/.config/cloud-mail-kevis/ready_d1_create.json
+/root/.config/google-chrome/ZxcvbnData/3/manifest.json
+/root/.config/google-chrome/ZxcvbnData/3/_metadata/verified_contents.json
+/root/.config/google-chrome/FirstPartySetsPreloaded/2025.7.24.0/manifest.json
+/root/.config/google-chrome/FirstPartySetsPreloaded/2025.7.24.0/_metadata/verified_contents.json
+/root/.config/google-chrome/FirstPartySetsPreloaded/2025.7.24.0/sets.json
+/root/.config/google-chrome/FileTypePolicies/145.0.7584.0/manifest.json
+/root/.config/google-chrome/FileTypePolicies/145.0.7584.0/_metadata/verified_contents.json
+/root/.config/google-chrome/FileTypePolicies/159.0.8152.0/manifest.json
+/root/.config/google-chrome/FileTypePolicies/159.0.8152.0/_metadata/verified_contents.json
+/root/.config/google-chrome/TrustTokenKeyCommitments/2026.10.12.1/manifest.json
+/root/.config/google-chrome/TrustTokenKeyCommitments/2026.10.12.1/_metadata/verified_contents.json
+/root/.config/google-chrome/TrustTokenKeyCommitments/2026.10.12.1/keys.json
+/root/.config/google-chrome/OptimizationGuideModelsManifest/1.20261018.2/manifest.json
+/root/.config/google-chrome/OptimizationGuideModelsManifest/1.20261018.2/_metadata/verified_contents.json
+/root/.config/google-chrome/GPUPersistentCache/GPUCache/FHX5PLM4BC2BWMAFYQOUNI6C2T4IZQ4H/cache.db
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/manifest.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_metadata/computed_hashes.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_metadata/verified_contents.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/nb/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/de/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/es/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/zh_CN/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/en_GB/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/uk/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/en/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/fr/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/hi/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/da/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/sl/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/ko/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/hr/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/pt_BR/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/sr/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/et/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/cs/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/sk/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/pl/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/zh_TW/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/pt_PT/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/fil/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/vi/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/lv/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/ca/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/bg/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/th/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/nl/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/hu/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/el/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/fi/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/ro/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/it/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/tr/messages.json
+/root/.config/google-chrome/Default/Extensions/nmmhkkegccagdldgiimedpiccmgmieda/1.0.0.6_0/_locales/lt/messages.json
+=== REALITY privateKey / UUID / frp token grep ===
+/opt/1panel/apps/mysql/mysql/data.yml:9:      type: password
+/opt/1panel/apps/mysql/mysql/data/performance_schema/replication_appl_165.sdi:1:{"mysqld_version_id":80043,"dd_version":80023,"sdi_version":80019,"dd_object_type":"Table","dd_object":{"name":"replication_applier_configuration","mysql_version_id":80043,"created":20260813143740,"last_altered":20260813143740,"hidden":1,"options":"avg_row_length=0;key_block_size=0;keys_disabled=0;pack_record=1;server_p_s_table=1;stats_auto_recalc=0;stats_sample_pages=0;","columns":[{"name":"CHANNEL_NAME","type":29,"is_nullable":false,"is_zerofill":false,"is_unsigned":false,"is_auto_increment":false,"is_virtual":false,"hidden":1,"ordinal_position":1,"char_length":256,"numeric_precision":0,"numeric_scale":0,"numeric_scale_null":true,"datetime_precision":0,"datetime_precision_null":1,"has_no_default":true,"default_value_null":false,"srs_id_null":true,"srs_id":0,"default_value":"ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg\nICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg\nICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg\nICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg\nICAgICAgICAgICAgICAgICAgICAgICAgICAgIA==","default_value_utf8_null":true,"default_value_utf8":"","default_option":"","update_option":"","comment":"","generation_expression":"","generation_expression_utf8":"","options":"interval_count=0;","se_private_data":"","engine_attribute":"","secondary_engine_attribute":"","column_key":2,"column_type_utf8":"char(64)","elements":[],"collation_id":255,"is_explicit_collation":false},{"name":"DESIRED_DELAY","type":4,"is_nullable":false,"is_zerofill":false,"is_unsigned":false,"is_auto_increment":false,"is_virtual":false,"hidden":1,"ordinal_position":2,"char_length":11,"numeric_precision":10,"numeric_scale":0,"numeric_scale_null":false,"datetime_precision":0,"datetime_precision_null":1,"has_no_default":true,"default_value_null":false,"srs_id_null":true,"srs_id":0,"default_value":"AAAAAA==","default_value_utf8_null":true,"default_value_utf8":"","default_option":"","update_option":"","comment":"","generation_expression":"","generation_expression_utf8":"","options":"interval_count=0;","se_private_data":"","engine_attribute":"","secondary_engine_attribute":"","column_key":1,"column_type_utf8":"int","elements":[],"collation_id":255,"is_explicit_collation":false},{"name":"PRIVILEGE_CHECKS_USER","type":27,"is_nullable":true,"is_zerofill":false,"is_unsigned":false,"is_auto_increment":false,"is_virtual":false,"hidden":1,"ordinal_position":3,"char_length":65535,"numeric_precision":0,"numeric_scale":0,"numeric_scale_null":true,"datetime_precision":0,"datetime_precision_null":1,"has_no_default":false,"default_value_null":true,"srs_id_null":true,"srs_id":0,"default_value":"","default_value_utf8_null":true,"default_value_utf8":"","default_option":"","update_option":"","comment":"User name for the security context of the applier.","generation_expression":"","generation_expression_utf8":"","options":"interval_count=0;","se_private_data":"","engine_attribute":"","secondary_engine_attribute":"","column_key":1,"column_type_utf8":"text","elements":[],"collation_id":83,"is_explicit_collation":true},{"name":"REQUIRE_ROW_FORMAT","type":22,"is_nullable":false,"is_zerofill":false,"is_unsigned":false,"is_auto_increment":false,"is_virtual":false,"hidden":1,"ordinal_position":4,"char_length":12,"numeric_precision":0,"numeric_scale":0,"numeric_scale_null":true,"datetime_precision":0,"datetime_precision_null":1,"has_no_default":true,"default_value_null":false,"srs_id_null":true,"srs_id":0,"default_value":"AQ==","default_value_utf8_null":true,"default_value_utf8":"","default_option":"","update_option":"","comment":"Indicates whether the channel shall only accept row based events.","generation_expression":"","generation_expression_utf8":"","options":"interval_count=2;","se_private_data":"","engine_attribute":"","secondary_engine_attribute":"","column_key":1,"column_type_utf8":"enum('YES','NO')","elements":[{"name":"WUVT","index":1},{"name":"Tk8=","index":2}],"collation_id":255,"is_explicit_collation":false},{"name":"REQUIRE_TABLE_PRIMARY_KEY_CHECK","type":22,"is_nullable":false,"is_zerofill":false,"is_unsigned":false,"is_auto_increment":false,"is_virtual":false,"hidden":1,"ordinal_position":5,"char_length":32,"numeric_precision":0,"numeric_scale":0,"numeric_scale_null":true,"datetime_precision":0,"datetime_precision_null":1,"has_no_default":true,"default_value_null":false,"srs_id_null":true,"srs_id":0,"default_value":"AQ==","default_value_utf8_null":true,"default_value_utf8":"","default_option":"","update_option":"","comment":"Indicates what is the channel policy regarding tables without primary keys on create and alter table queries","generation_expression":"","generation_expression_utf8":"","options":"interval_count=4;","se_private_data":"","engine_attribute":"","secondary_engine_attribute":"","column_key":1,"column_type_utf8":"enum('STREAM','ON','OFF','GENERATE')","elements":[{"name":"U1RSRUFN","index":1},{"name":"T04=","index":2},{"name":"T0ZG","index":3},{"name":"R0VORVJBVEU=","index":4}],"collation_id":255,"is_explicit_collation":false},{"name":"ASSIGN_GTIDS_TO_ANONYMOUS_TRANSACTIONS_TYPE","type":22,"is_nullable":false,"is_zerofill":false,"is_unsigned":false,"is_auto_increment":false,"is_virtual":false,"hidden":1,"ordinal_position":6,"char_length":20,"numeric_precision":0,"numeric_scale":0,"numeric_scale_null":true,"datetime_precision":0,"datetime_precision_null":1,"has_no_default":true,"default_value_null":false,"srs_id_null":true,"srs_id":0,"default_value":"AQ==","default_value_utf8_null":true,"default_value_utf8":"","default_option":"","update_option":"","comment":"Indicates whether the channel will generate a new GTID for anonymous transactions. OFF means that anonymous transactions will remain anonymous. LOCAL means that anonymous transactions will be assigned a newly generated GTID based on server_uuid. UUID indicates that anonymous transactions will be assigned a newly generated GTID based on Assign_gtids_to_anonymous_transactions_value","generation_expression":"","generation_expression_utf8":"","options":"interval_count=3;","se_private_data":"","engine_attribute":"","secondary_engine_attribute":"","column_key":1,"column_type_utf8":"enum('OFF','LOCAL','UUID')","elements":[{"name":"T0ZG","index":1},{"name":"TE9DQUw=","index":2},{"name":"VVVJRA==","index":3}],"collation_id":255,"is_explicit_collation":false},{"name":"ASSIGN_GTIDS_TO_ANONYMOUS_TRANSACTIONS_VALUE","type":27,"is_nullable":true,"is_zerofill":false,"is_unsigned":false,"is_auto_increment":false,"is_virtual":false,"hidden":1,"ordinal_position":7,"char_length":65535,"numeric_precision":0,"numeric_scale":0,"numeric_scale_null":true,"datetime_precision":0,"datetime_precision_null":1,"has_no_default":false,"default_value_null":true,"srs_id_null":true,"srs_id":0,"default_value":"","default_value_utf8_null":true,"default_value_utf8":"","default_option":"","update_option":"","comment":"Indicates the UUID used while generating GTIDs for anonymous transactions","generation_expression":"","generation_expression_utf8":"","options":"interval_count=0;","se_private_data":"","engine_attribute":"","secondary_engine_attribute":"","column_key":1,"column_type_utf8":"text","elements":[],"collation_id":83,"is_explicit_collation":true}],"schema_ref":"performance_schema","se_private_id":18446744073709551615,"engine":"PERFORMANCE_SCHEMA","last_checked_for_upgrade_version_id":0,"comment":"","se_private_data":"","engine_attribute":"","secondary_engine_attribute":"","row_format":2,"partition_type":0,"partition_expression":"","partition_expression_utf8":"","default_partitioning":0,"subpartition_type":0,"subpartition_expression":"","subpartition_expression_utf8":"","default_subpartitioning":0,"indexes":[{"name":"PRIMARY","hidden":false,"is_generated":false,"ordinal_position":1,"comment":"","options":"flags=0;","se_private_data":"","type":1,"algorithm":4,"is_algorithm_explicit":false,"is_visible":true,"engine":"PERFORMANCE_SCHEMA","engine_attribute":"","secondary_engine_attribute":"","elements":[{"ordinal_position":1,"length":256,"order":1,"hidden":false,"column_opx":0}]}],"foreign_keys":[],"check_constraints":[],"partitions":[],"collation_id":255}}
+/opt/1panel/apps/mysql/mysql/data/auto.cnf:2:server-uuid=871a3afa-9724-11f1-8a78-32de1f320fe3
+/opt/1panel/apps/mysql/mysql/docker-compose.yml:7:            - --default-authentication-plugin=mysql_native_password
+/root/.secrets/cloud-mail-kesiv.json:11:    "current_token_id": "71139346a33758540a03e4a7e737e471",
+/root/.secrets/cloud-mail-kesiv.json:12:    "current_token_type": "自定义部署令牌",
+/root/.secrets/cloud-mail-kesiv.json:18:      "uuid": "732a4bbb-a4f0-482e-b817-fcd89eb2e0b2",
+/root/.secrets/cloud-mail-kesiv.json:32:      "id": "1d1620ef9908404dbd416ab04ac613e7",
+/root/.secrets/cloud-mail-kesiv.json:45:    "historical_token": {
+/root/.secrets/cloud-mail-kesiv.json:46:      "api_token": "cfut_jE81dkT8tdDbV48iSEah1q3zH08aFWQ3xOqO3DjA472799ba",
+/root/.secrets/cloud-mail-kesiv.json:47:      "token_id": "4dbe072599b1edc1a0df3e1136ff9f95",
+/root/.secrets/cloud-mail-kesiv.json:71:        "password": "rh4xI7PzxF4NLsx4tDSsY9fZ",
+/root/.secrets/cloud-mail-kesiv.json:72:        "password_status": "部署时保存的管理员密码；若后续自行修改，以修改后的密码为准。",
+/root/.secrets/cloud-mail-kesiv.json:81:        "password": null,
+/root/.secrets/cloud-mail-kesiv.json:82:        "password_status": "未提供明文密码，保留现有密码，未重置。",
+/root/.secrets/cloud-mail-kesiv.json:90:        "password": "s0kKTNLNzQwGBSdEmvMSyN",
+/root/.secrets/cloud-mail-kesiv.json:96:        "password_status": "本次创建并验证登录的初始密码；若后续自行修改，以修改后的密码为准。"
+/root/.secrets/cloud-mail-kesiv.json:101:        "password": "9raLPnvaaOqSBGnnndNPBX",
+/root/.secrets/cloud-mail-kesiv.json:107:        "password_status": "本次创建并验证登录的初始密码；若后续自行修改，以修改后的密码为准。"
+/root/.secrets/cloud-mail-kesiv.json:112:        "password": "GkLPic47eMFL7jiq7RRZ4v",
+/root/.secrets/cloud-mail-kesiv.json:118:        "password_status": "本次创建并验证登录的初始密码；若后续自行修改，以修改后的密码为准。"
+/root/.secrets/cloud-mail-kesiv.json:123:        "password": "N3NCj28I6RCWNSM4rz2R08",
+/root/.secrets/cloud-mail-kesiv.json:129:        "password_status": "本次创建并验证登录的初始密码；若后续自行修改，以修改后的密码为准。"
+/root/.secrets/cloud-mail-kesiv.json:146:    "gmail_password": null,
+/root/.secrets/cloud-mail-kesiv.json:147:    "gmail_password_note": "未提供 Gmail 登录密码，本文件中的邮箱密码仅用于 Cloud Mail 系统。",
+/root/.secrets/cloud-mail-kesiv.json:155:        "id": "2732f127dba74cbe9e7fc4dd501f3513",
+/root/.secrets/cloud-mail-kesiv.json:175:        "id": "3be9f45b5e8e4faf9efaaae5db902f5a",
+/root/.secrets/cloud-mail-kesiv.json:195:        "id": "32bc79aa63584d43aaf9ed7d8a62eb85",
+=== stage files ===
+total 40
+drwxr-xr-x 2 root root 4096 Dec 10 18:59 .
+drwxr-xr-x 3 root root 4096 Dec 10 18:59 ..
+-rwxr-xr-x 1 root root  789 Oct 21  2025 __opt__1panel__apps__mysql__mysql__data.yml
+-rw-r--r-- 1 root root  854 Aug 13 07:36 __opt__1panel__apps__mysql__mysql__docker-compose.yml
+-rw-r--r-- 1 root root  111 Aug 13 03:33 __opt__1panel__apps__phpmyadmin__phpmyadmin__conf.d__uploads.ini
+-rwxr-xr-x 1 root root  458 Aug 13 03:33 __opt__1panel__apps__phpmyadmin__phpmyadmin__data.yml
+-rw-r--r-- 1 root root  697 Aug 13 07:33 __opt__1panel__apps__phpmyadmin__phpmyadmin__docker-compose.yml
+-rw------- 1 root root 8543 Nov 11 19:38 __root__.secrets__cloud-mail-kesiv.json

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkapifox_renderer=self.webpackChunkapifox_renderer||[]).push([["34640"],{920085:function(e,n,r){r.d(n,{A:()=>a});var t=r(140049),u=r(641486);function a(){let e=arguments.length>0&&void 0!==arguments[0]&&arguments[0],[n,r]=(0,u.useState)(e),a=(0,t.A)(()=>{r(!0)});return[n,a,(0,t.A)(()=>{r(!1)}),r]}}}]);

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkapifox_renderer=self.webpackChunkapifox_renderer||[]).push([["28226"],{338553:function(e,a,n){n.r(a),n.d(a,{default:()=>u});var r=n(838e3),s=n(838487),c=n.n(s);function u(e){return(0,r.jsx)("span",{className:c()(`lucide-${e.iconName}`,e.className)})}}}]);

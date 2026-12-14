@@ -1,0 +1,358 @@
+
+window.onload = function() {
+  // Build a system
+  var url = window.location.search.match(/url=([^&]+)/);
+  if (url && url.length > 1) {
+    url = decodeURIComponent(url[1]);
+  } else {
+    url = window.location.origin;
+  }
+  var options = {
+  "swaggerDoc": {
+    "openapi": "3.0.0",
+    "info": {
+      "title": "VOLO API"
+    },
+    "servers": [],
+    "paths": {
+      "/health": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/auth/": {
+        "post": {
+          "tags": []
+        }
+      },
+      "/api/v1/auth/refresh": {
+        "post": {
+          "tags": []
+        }
+      },
+      "/api/v1/encription/jwks": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/encription/test": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/encription/verify-our": {
+        "post": {
+          "tags": []
+        }
+      },
+      "/api/v1/balance-history/{vaultAddress}/{network}/{type}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/multi-sigs/": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/multi-sigs/archived": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/multi-sigs/by-address/{network}/{vaultAddress}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/multi-sigs/{vaultId}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/multi-sigs/{id}/subaccount": {
+        "post": {
+          "tags": []
+        }
+      },
+      "/api/v1/multi-sigs/flag/{vaultId}/{flag}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/multi-sigs/archived/{id}/{type}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/multi-sigs/permissions/{vaultId}": {
+        "put": {
+          "tags": []
+        }
+      },
+      "/api/v1/multi-sigs/permissions/{vaultId}/{userId}": {
+        "delete": {
+          "tags": []
+        }
+      },
+      "/api/v1/pending-multi-sigs/": {
+        "post": {
+          "tags": []
+        },
+        "put": {
+          "tags": []
+        },
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/pending-multi-sigs/{id}": {
+        "delete": {
+          "tags": []
+        }
+      },
+      "/api/v1/pending-multi-sigs/active": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/pending-multi-sigs/by-id/{id}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/transactions/vault/{vaultId}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/transactions/{transactionId}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/transactions/": {
+        "post": {
+          "tags": []
+        }
+      },
+      "/api/v1/transactions/batch": {
+        "post": {
+          "tags": []
+        }
+      },
+      "/api/v1/transactions/confirm": {
+        "post": {
+          "tags": []
+        }
+      },
+      "/api/v1/transactions/revoke": {
+        "post": {
+          "tags": []
+        }
+      },
+      "/api/v1/transactions/execute": {
+        "post": {
+          "tags": []
+        }
+      },
+      "/api/v1/contacts/": {
+        "get": {
+          "tags": []
+        },
+        "post": {
+          "tags": []
+        },
+        "put": {
+          "tags": []
+        }
+      },
+      "/api/v1/contacts/{_id}": {
+        "delete": {
+          "tags": []
+        }
+      },
+      "/api/v1/balance/{vaultAddress}/{network}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/balance/token-prices": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/prices/": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/metadata/ft/{token}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/metadata/nft/{token}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/metadata/sft/{token}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/metadata/ft/{network}/{token}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/metadata/nft/{network}/{token}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/metadata/sft/{network}/{token}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/products/": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/subscription-order/{multiSigId}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/subscription-order/": {
+        "post": {
+          "tags": []
+        }
+      },
+      "/api/v1/subscription-order/{orderId}": {
+        "delete": {
+          "tags": []
+        }
+      },
+      "/api/v1/email/verify": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/email/": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/email/settings": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/email/notifications": {
+        "put": {
+          "tags": []
+        }
+      },
+      "/api/v1/email/apply": {
+        "post": {
+          "tags": []
+        }
+      },
+      "/api/v1/email/unlink-email": {
+        "delete": {
+          "tags": []
+        }
+      },
+      "/api/v1/email/unlink-all-email": {
+        "delete": {
+          "tags": []
+        }
+      },
+      "/api/v1/permissions/{network}": {
+        "post": {
+          "tags": []
+        },
+        "put": {
+          "tags": []
+        }
+      },
+      "/api/v1/permissions/{network}/{vaultAddress}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/permissions/{network}/one/{vaultAddress}": {
+        "get": {
+          "tags": []
+        }
+      },
+      "/api/v1/permissions/{network}/validate/{multiSig}": {
+        "get": {
+          "tags": []
+        }
+      }
+    },
+    "components": {
+      "securitySchemes": {
+        "bearerAuth": {
+          "type": "http",
+          "scheme": "bearer",
+          "bearerFormat": "JWT"
+        }
+      }
+    }
+  },
+  "customOptions": {
+    "showExtensions": true
+  }
+};
+  url = options.swaggerUrl || url
+  var urls = options.swaggerUrls
+  var customOptions = options.customOptions
+  var spec1 = options.swaggerDoc
+  var swaggerOptions = {
+    spec: spec1,
+    url: url,
+    urls: urls,
+    dom_id: '#swagger-ui',
+    deepLinking: true,
+    presets: [
+      SwaggerUIBundle.presets.apis,
+      SwaggerUIStandalonePreset
+    ],
+    plugins: [
+      SwaggerUIBundle.plugins.DownloadUrl
+    ],
+    layout: "StandaloneLayout"
+  }
+  for (var attrname in customOptions) {
+    swaggerOptions[attrname] = customOptions[attrname];
+  }
+  var ui = SwaggerUIBundle(swaggerOptions)
+
+  if (customOptions.oauth) {
+    ui.initOAuth(customOptions.oauth)
+  }
+
+  if (customOptions.preauthorizeApiKey) {
+    const key = customOptions.preauthorizeApiKey.authDefinitionKey;
+    const value = customOptions.preauthorizeApiKey.apiKeyValue;
+    if (!!key && !!value) {
+      const pid = setInterval(() => {
+        const authorized = ui.preauthorizeApiKey(key, value);
+        if(!!authorized) clearInterval(pid);
+      }, 500)
+
+    }
+  }
+
+  if (customOptions.authAction) {
+    ui.authActions.authorize(customOptions.authAction)
+  }
+
+  window.ui = ui
+}

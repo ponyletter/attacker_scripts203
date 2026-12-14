@@ -1,0 +1,15 @@
+HTTP/1.1 200 OK
+Date: Sat, 12 Dec 2026 09:01:23 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Cache-Control: no-cache, no-store, must-revalidate
+Set-Cookie: _err=guardok-8|click-1; path=/;
+Server: nginx
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: *
+Access-Control-Allow-Headers: *
+Access-Control-Expose-Headers: *
+Access-Control-Allow-Credentials: true
+Access-Control-Max-Age: 1728000
+

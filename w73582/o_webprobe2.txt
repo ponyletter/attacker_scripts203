@@ -1,0 +1,75 @@
+=== GET /api/web/parties/wallet_1036097ac3c3::12204c89524f2ccea7dfb83dcf1aa6508118f6baddb800020ed45df4f66c189a9f14
+[200 758 ct=application/json]
+{"id":1004636041,"address":"wallet_1036097ac3c3::12204c89524f2ccea7dfb83dcf1aa6508118f6baddb800020ed45df4f66c189a9f14","hosted_on":"PAR::Cancore-mainnet-1::1220076a94e0a7f0256a32ffab227db7788d8075677d8afcdaa8386df8f2fa659906","multi_hosts":
+=== GET /api/web/parties/wallet_1036097ac3c3::12204c89524f2ccea7dfb83dcf1aa6508118f6baddb800020ed45df4f66c189a9f14/pnl
+[200 67 ct=application/json]
+{"pagination":{"has_next":false,"has_previous":false},"pnls":null} 
+=== GET /api/web/parties/wallet_1036097ac3c3::12204c89524f2ccea7dfb83dcf1aa6508118f6baddb800020ed45df4f66c189a9f14/transfers?limit=1
+[200 108 ct=application/json]
+{"pagination":{"has_next":false,"has_previous":false,"next_cursor":0,"previous_cursor":0},"transfers":null} 
+=== GET /api/web/parties/wallet_1036097ac3c3::12204c89524f2ccea7dfb83dcf1aa6508118f6baddb800020ed45df4f66c189a9f14/hosted
+[200 47 ct=application/json]
+{"pagination":{"has_next":false},"parties":[]} 
+=== GET /api/web/parties/wallet_1036097ac3c3::12204c89524f2ccea7dfb83dcf1aa6508118f6baddb800020ed45df4f66c189a9f14/cip56-activity
+[200 73 ct=application/json]
+{"activities":null,"pagination":{"has_next":false,"has_previous":false}} 
+=== GET /api/web/parties/wallet_1036097ac3c3::12204c89524f2ccea7dfb83dcf1aa6508118f6baddb800020ed45df4f66c189a9f14/counterparties
+[404 24 ct=application/json]
+{"message":"Not Found"} 
+=== GET /api/web/parties/wallet_1036097ac3c3::12204c89524f2ccea7dfb83dcf1aa6508118f6baddb800020ed45df4f66c189a9f14/markers
+[200 70 ct=application/json]
+{"markers":null,"pagination":{"has_next":false,"has_previous":false}} 
+=== GET /api/web/parties/wallet_1036097ac3c3::12204c89524f2ccea7dfb83dcf1aa6508118f6baddb800020ed45df4f66c189a9f14/tx?limit=1
+[200 963 ct=application/json]
+{"pagination":{"has_next":true,"has_previous":false,"next_cursor":1796972903341530000,"previous_cursor":1796972903341530000},"transactions":[{"id":1796972903341530000,"update_id":"1220f135b78f90d4d8731523f8b87c5dc77ad5fb4df1f3c2be5d338df0ef
+=== POST /api/web/parties/wallet_1036097ac3c3::12204c89524f2ccea7dfb83dcf1aa6508118f6baddb800020ed45df4f66c189a9f14/export-pnl
+[200 192 ct=text/csv]
+Round,Total Rewards,Total Burns,Total Validator Rewards,Total SV Rewards,PnL,Sources,Template IDs,Package Names,First Source Event ID,Last Source Event ID,Source Event Count,Round Start (UTC) 
+=== GET /api/web/governance/vote-requests
+[404 37 ct=application/json]
+{"message":"Vote request not found"} 
+=== GET /api/web/validators/search?q=Bitgo
+[404 34 ct=application/json]
+{"message":"Validator not found"} 
+=== GET /api/web/contracts?limit=1
+[200 461 ct=application/json]
+{"contracts":[{"id":4350953599,"created_at":"2026-12-11T07:11:19.828009Z","contract_id":"002a8ff7e507f84a96ddd5f40f144075804d612ed55f345972973cc6aa7b9cec68ca121220beb8030ee8411f63b80ef69f1741e0e2d224f2a1bd287492c78242d75dd95f20","template_i
+=== GET /api/web/token-movements?limit=1
+[200 1286 ct=application/json]
+{"movements":[{"id":31570808,"movement_key":"canonical:1:468:1220d5cc183134f9eda29ab803c849d401d1d1b59dcfb368b42b45f6dc535269a4dd70:1220d5cc183134f9eda29ab803c849d401d1d1b59dcfb368b42b45f6dc535269a4dd:073:DSO::1220b1431ef217342db44d516bb9be
+=== GET /api/web/transactions?limit=1
+[200 626 ct=application/json]
+{"pagination":{"has_next":true,"has_previous":false,"next_cursor":"2026-12-11T07:11:19Z","previous_cursor":"2026-12-11T07:11:19Z"},"transactions":[{"id":1796973079828009000,"update_id":"1220ed9b23e78993741c6bf939966e4a80c6a2509412d200e7bf22
+=== GET /api/web/dev-fund
+[200 149 ct=application/json]
+{"total_dev_fund_amount":"334269114.1019799176","total_allocated_amount":"141037049.0","total_minted_amount":"134036926.0","total_beneficiaries":36} 
+=== GET /api/web/sv-locking
+[200 114830 ct=application/json]
+{"svs":[{"sv_id":"23d169c2-0909-4c70-81d1-1922de6febaa::1220f600a1d304a050cc0060c6cbac95c4b816078c3a53cc600717951407cbd15ae3","name":"23d169c2-0909-4c70-81d1-1922de6febaa","scope_type":"Hosted","hosted_on":"Orb-1-LP-1","total_weight":50000,
+=== GET /api/web/rounds?limit=1
+[200 1857 ct=application/json]
+{"pagination":{"has_next":true,"has_previous":false,"next_cursor":125444,"previous_cursor":125444},"rounds":[{"round":125444,"open_at":"2026-12-11T06:45:54.589688Z","close_at":"2026-12-11T07:05:54.589688Z","total_tx":null,"total_reward":nul
+=== GET /api/web/preapprovals
+[200 6146 ct=application/json]
+{"pagination":{"next_cursor":"4350858522","previous_cursor":"4350944896"},"preapprovals":[{"id":4350944896,"expired_at":"2027-03-11T07:08:21.676Z","created_at":"2026-12-11T07:08:21.736883Z","provider":"cancore::1220076a94e0a7f0256a32ffab227
+=== GET /api/web/parties/wallet_1036097ac3c3::12204c89524f2ccea7dfb83dcf1aa6508118f6baddb800020ed45df4f66c189a9f14/private-tags
+[404 24 ct=application/json]
+{"message":"Not Found"} 
+=== GET /api/web/agent-proxy/threads/probe73582
+[404 24 ct=application/json]
+{"message":"Not Found"} 
+=== GET /api/parties/wallet_1036097ac3c3::12204c89524f2ccea7dfb83dcf1aa6508118f6baddb800020ed45df4f66c189a9f14/pnl
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== GET /api/web/featured-apps
+[200 47567 ct=application/json]
+{"apps":[{"payload":{"provider":"proofgroup-validator-1::122021b7624f77a1a095714acc74337bebb0f49cf0f8ea565d4f0b12e09bb5deb1e1"},"created_at":"2025-04-07T13:03:00.248668Z","contract_id":"002ccdb0c90054f06b06ca60050457a4bc0b60be6ede965cef79e5
+=== GET /api/web/governance
+[200 1099014 ct=application/json]
+{"vote_requests":[{"id":"006e6833cb9065393215e7554d3abfd0a0fc84d267f9926ccfc6c70f7088351fd0ca121220e9fa9e80cdcc43c11422e4663c04997715e06e874d02c91952ba5f06a89e2494","template_id":"0ff9141699e5eb734de1e1a8d11f97233ffd3892d1108872600cb3019fd4
+=== GET /api/web/me
+[404 24 ct=application/json]
+{"message":"Not Found"} 
+=== GET /api/web/auth/me
+[404 24 ct=application/json]
+{"message":"Not Found"} 

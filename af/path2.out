@@ -1,0 +1,53 @@
+### CDN https://test.apifox.com
+/ | 403 10  application/octet-stream
+/help/ | 403 10  application/octet-stream
+/help/index.html | 403 10  text/html
+/help/404.html | 403 10  text/html
+/help/50x.html | 403 10  text/html
+/help/robots.txt | 403 10  text/plain
+/help/sitemap.xml | 000 0  
+/help/.git/config | 000 0  
+/help/.env | 200 75  text/html
+/help/config.json | 200 75  text/html
+/help/web.config | 403 10  application/octet-stream
+/help/index.html.bak | 000 0  
+/help/index.php | 403 10  application/octet-stream
+/help/api | 000 0  
+/help/graphql | 000 0  
+/api/v1 | 000 0  
+/api/v1/ | 403 10  application/octet-stream
+/api/v1/health | 000 0  
+/api/ | 000 0  
+/health | 000 0  
+/healthz | 000 0  
+/actuator/health | 403 10  application/octet-stream
+/swagger-ui/index.html | 000 0  
+/v3/api-docs | 403 10  application/octet-stream
+/openapi.json | 000 0  
+/admin | 403 10  application/octet-stream
+/login | 302 0 https://test.apifox.com/help/index.html 
+/user/login | 000 0  
+/console | 403 10  application/octet-stream
+/nacos | 403 10  application/octet-stream
+/nacos/ | 403 10  application/octet-stream
+/druid/index.html | 403 10  text/html
+/.well-known/security.txt | 403 10  text/plain
+/crossdomain.xml | 403 10  text/xml
+/favicon.ico | 000 0  
+/robots.txt | 302 0 https://test.apifox.com/help/index.html 
+/sitemap.xml | 403 10  text/xml
+/help/../etc/passwd | 403 10  application/octet-stream
+/help/.%2e/.%2e/etc/passwd | 400 249  text/html
+/help/%2e%2e/%2e%2e/etc/passwd | 400 249  text/html
+### ORIGIN 112.124.65.225 with SNI/Host test.apifox.com
+O / | 403 10  application/octet-stream
+O /help/index.html | 403 10  text/html
+O /help/.git/config | 403 10  application/octet-stream
+O /.env | 403 10  application/octet-stream
+O /api/v1 | 403 10  application/octet-stream
+O /actuator/health | 403 10  application/octet-stream
+O /help/../etc/passwd | 403 10  application/octet-stream
+O /help/.%2e/.%2e/etc/passwd | 400 164  text/html
+O /help/%252e%252e/%252e%252e/etc/passwd | 403 10  application/octet-stream
+O /swagger-ui/index.html | 403 10  text/html
+DONE

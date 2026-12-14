@@ -1,0 +1,16 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 317680
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline; filename="favicon.ico"
+content-type: image/vnd.microsoft.icon
+date: Fri, 11 Dec 2026 15:18:12 GMT
+etag: "e58ea8c882aa4d4d02c54f4b9dcb5959"
+last-modified: Mon, 07 Dec 2026 23:03:32 GMT
+server: Vercel
+strict-transport-security: max-age=63072000
+x-vercel-cache: HIT
+x-vercel-id: cle1::rt2bt-1797002292437-d7d527725bdd
+content-length: 15086
+

@@ -1,0 +1,17 @@
+### DB: /root/02project/FileCodeBox/data/filecodebox.db (size=45056 sha256=42ee820d73865fc6ed9990953036171f1a48e70b09c648af96f5ff3558cf3aad)
+
+== TABLE filecodes (table) rows=0 ==
+   columns: ['id', 'code', 'prefix', 'suffix', 'uuid_file_name', 'file_path', 'size', 'text', 'expired_at', 'expired_count', 'used_count', 'created_at', 'file_hash', 'is_chunked', 'upload_id']
+
+== TABLE keyvalue (table) rows=2 ==
+   columns: ['id', 'key', 'value', 'created_at']
+   {"id": 1, "key": "settings", "value": "{\"file_storage\":\"local\",\"storage_path\":\"\",\"name\":\"\\u6587\\u4ef6\\u5feb\\u9012\\u67dc - FileCodeBox\",\"description\":\"\\u5f00\\u7bb1\\u5373\\u7528\\u7684\\u6587\\u4ef6\\u5feb\\u4f20\\u7cfb\\u7edf\",\"notify_title\":\"\\u7cfb\\u7edf\\u901a\\u77e5\",\"notify_content\":\"\\u6b22\\u8fce\\u4f7f\\u7528 FileCodeBox\\uff0c\\u672c\\u7a0b\\u5e8f\\u5f00\\u6e90\\u4e8e <a href=\\\"https://github.com/vastsa/FileCodeBox\\\" target=\\\"_blank\\\">Github</a> \\uf...<2345>", "created_at": "2025-12-09 23:44:26.929203+08:00"}
+   {"id": 2, "key": "sys_start", "value": 1765295114101, "created_at": "2025-12-09 23:44:26.946578+08:00"}
+
+== TABLE migrates (table) rows=2 ==
+   columns: ['id', 'migration_file', 'executed_at']
+   {"id": 1, "migration_file": "migrations_001.py", "executed_at": "2025-12-09 15:44:26"}
+   {"id": 2, "migration_file": "migrations_002.py", "executed_at": "2025-12-09 15:44:26"}
+
+== TABLE uploadchunk (table) rows=0 ==
+   columns: ['id', 'upload_id', 'chunk_index', 'chunk_hash', 'total_chunks', 'file_size', 'chunk_size', 'created_at', 'file_name', 'completed']

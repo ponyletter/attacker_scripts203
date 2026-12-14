@@ -1,0 +1,16 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 317755
+cache-control: s-maxage=31536000, immutable
+content-disposition: inline; filename="main.600d8e3a.css"
+content-type: text/css; charset=utf-8
+date: Fri, 11 Dec 2026 15:18:12 GMT
+etag: "ba285e890ba61bd1c4f3e689f92a6a35"
+last-modified: Mon, 07 Dec 2026 23:02:16 GMT
+server: Vercel
+strict-transport-security: max-age=63072000
+x-vercel-cache: HIT
+x-vercel-id: cle1::tkpd4-1797002292004-bbd5ad24ca32
+content-length: 69553
+

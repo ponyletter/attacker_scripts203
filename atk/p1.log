@@ -1,0 +1,9 @@
+TASKS 3200 workers 8
+progress 428/3200 31s 14.0/s waf=0
+progress 733/3200 157s 4.7/s waf=0
+progress 1079/3200 187s 5.8/s waf=0
+progress 1539/3200 218s 7.1/s waf=0
+progress 2247/3200 343s 6.6/s waf=0
+progress 2637/3200 373s 7.1/s waf=8
+progress 2978/3200 463s 6.4/s waf=16
+DONE {'n': 3216, 'ok': 0, 'waf': 16} elapsed 477s stop False

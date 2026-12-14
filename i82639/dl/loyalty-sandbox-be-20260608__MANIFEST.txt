@@ -1,0 +1,18 @@
+Backup: loyalty-sandbox-be (52.221.194.158)  date: 2026-06-08
+Source of truth: /mnt/data/projects (live), NOT /var/www/projects (stale copy)
+
+P0 (business data):
+ 01_postgres_pg_dumpall.sql.gz  - logical dump, full cluster (live postgres:16, port15432)
+ 01_postgres_golang.dump        - pg_dump -Fc of DB 'golang' (restore: pg_restore)
+ 02_vol_loyalty-be-mobile_postgres.tgz - raw volume (hot copy; prefer 01_* for restore)
+ 03_mongodb_main.tgz            - cold copy, container be-eventeum-mongo (was stopped)
+ 04_mongodb_noti.tgz            - cold copy, container be-mongo-noti (was stopped)
+ 05_vol_go-nft-indexer_postgres_nft.tgz - cold copy, no running container
+ 06_minio_images.tgz            - MinIO user uploads (live /mnt/data, 62M)
+ 07_legacy_db-loyalty_postgresql.tgz - orphan PG data dir from /var/www (no container)
+P1 (config/secrets):
+ 08-10_configs.tgz              - all live .env + docker-compose + nginx dir
+ 11_loyalty.pem                 - deploy/blockchain private key
+P2 (optional):
+ 12_vol_loyalty-be-mobile_rabbitmq.tgz - rabbitmq data
+SKIPPED: source code (on git), redis/kafka/logs/images per report

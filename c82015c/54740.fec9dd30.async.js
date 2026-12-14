@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkapifox_renderer=self.webpackChunkapifox_renderer||[]).push([["54740"],{643496:function(e,r,n){n.r(r),n.d(r,{default:()=>c});var a=n(838e3),o=n(496411),t=n(618487);let c=e=>(0,o.mY)()?(0,a.jsx)(a.Fragment,{children:e.children}):(0,a.jsx)(t.rdz,{to:{pathname:"/user/login",search:`redirect=${encodeURIComponent(window.location.href)}`}})}}]);

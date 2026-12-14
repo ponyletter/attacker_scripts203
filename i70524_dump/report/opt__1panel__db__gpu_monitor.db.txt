@@ -1,0 +1,4 @@
+### DB: /opt/1panel/db/gpu_monitor.db (size=4096 sha256=f1c1d714b195aa1795c50ed2db1795613d868a07340cbf0b1a563384fdfebdcf)
+
+== TABLE monitor_gpus (table) rows=0 ==
+   columns: ['id', 'created_at', 'updated_at', 'product_name', 'gpu_util', 'temperature', 'power_draw', 'max_power_limit', 'mem_used', 'mem_total', 'fan_speed', 'processes']

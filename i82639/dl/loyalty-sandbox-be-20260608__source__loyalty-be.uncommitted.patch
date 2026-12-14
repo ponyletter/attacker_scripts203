@@ -1,0 +1,616 @@
+diff --git a/application.yml b/application.yml
+index 9368acc7..41cf68da 100644
+--- a/application.yml
++++ b/application.yml
+@@ -15,31 +15,7 @@ logging:
+ 
+ ethereum:
+   nodes:
+-  # - name: "80001" 
+-  #   url: ${POLYGON_NODE_URL}
+-  #   blockStrategy: POLL
+-  #   syncingThreshold: 100
+-  #   healthcheckInterval: 5000
+-  #   maxBlocksToSync: 0
+-  #   pollInterval: 1000 
+-  #   numBlocksToReplay: 0
+-  # - name: "97"
+-  #   url: ${BSC_NODE_URL}
+-  #   blockStrategy: POLL
+-  #   syncingThreshold: 100
+-  #   healthcheckInterval: 5000
+-  #   maxBlocksToSync: 0
+-  #   pollInterval: 5000 
+-  #   numBlocksToReplay: 0
+-  # - name: "81"
+-  #   url: ${GANACHE_NODE_URL}
+-  #   blockStrategy: POLL
+-  #   syncingThreshold: 100
+-  #   healthcheckInterval: 5000
+-  #   maxBlocksToSync: 0
+-  #   pollInterval: 1000 
+-  #   numBlocksToReplay: 1
+-  - name: "9966"
++  - name: "2945"
+     url: ${AVAX_NODE_URL}
+     blockStrategy: POLL
+     syncingThreshold: 100
+diff --git a/cmd/be-sc-wallet/main.go b/cmd/be-sc-wallet/main.go
+index 6124886b..6a574290 100755
+--- a/cmd/be-sc-wallet/main.go
++++ b/cmd/be-sc-wallet/main.go
+@@ -282,7 +282,7 @@ func accessibleRoles() map[string][]string {
+ 		loyaltyPath + "ReceivePaidOrder":                           {"ecom"},
+ 		loyaltyPath + "GetTokenPaymentInfo":                        {"ecom"},
+ 		loyaltyPath + "CreatePendingTokenPayment":                  {"ecom"},
+-		loyaltyPath + "CalculateEarningReward":                     {"ecom"},
++		loyaltyPath + "CalculateEarningReward":                     {"internal"},
+ 		loyaltyPath + "CheckBalance":                               {"ecom"},
+ 		loyaltyPath + "ListVoucher":                                {"ecom"},
+ 		loyaltyPath + "ListVoucherAvailable":                       {"ecom", "internal"},
+diff --git a/cmd/envoy/envoy.yaml b/cmd/envoy/envoy.yaml
+index 801c02bd..ca669c84 100755
+--- a/cmd/envoy/envoy.yaml
++++ b/cmd/envoy/envoy.yaml
+@@ -24,9 +24,9 @@ static_resources:
+                       cors:
+                         allow_origin_string_match:
+                           - prefix: "*"
+-                          - prefix: "https://sm-wallet.hn.smartosc.com"
+-                          - prefix: "https://sm-vendor.hn.smartosc.com"
+-                          - prefix: "https://sm-admin.hn.smartosc.com"
++                          - prefix: "https://sandbox-be.smartloyalty.work"
++                          - prefix: "https://sandbox-admin-be.smartloyalty.work"
++                          - prefix: "https://sandbox-vendor-be.smartloyalty.work "
+                         allow_methods: GET, PUT, DELETE, POST, OPTIONS
+                         allow_headers: Upgrade-Insecure-Requests,authorization,keep-alive,user-agent,cache-control,content-type,content-transfer-encoding,custom-header-1,x-accept-content-transfer-encoding,x-accept-response-streaming,x-user-agent,x-grpc-web,grpc-timeout
+                         max_age: "1728000"
+@@ -70,9 +70,8 @@ static_resources:
+                       cors:
+                         allow_origin_string_match:
+                           - prefix: "*"
+-                          - prefix: "https://sm-wallet.hn.smartosc.com"
+-                          - prefix: "https://sm-vendor.hn.smartosc.com"
+-                          - prefix: "https://sm-admin.hn.smartosc.com"
++                          - prefix: "https://sandbox-admin-be.smartloyalty.work"
++                          - prefix: "https://sandbox-vendor-be.smartloyalty.work "
+                         allow_methods: GET, PUT, DELETE, POST, OPTIONS
+                         allow_headers: Upgrade-Insecure-Requests,authorization,keep-alive,user-agent,cache-control,content-type,content-transfer-encoding,custom-header-1,x-accept-content-transfer-encoding,x-accept-response-streaming,x-user-agent,x-grpc-web,grpc-timeout
+                         max_age: "1728000"
+@@ -121,3 +120,4 @@ static_resources:
+                     socket_address:
+                       address: 0.0.0.0
+                       port_value: 8081
++
+diff --git a/cmd/nginx/nginx.conf b/cmd/nginx/nginx.conf
+index 659ddccf..71308e8e 100755
+--- a/cmd/nginx/nginx.conf
++++ b/cmd/nginx/nginx.conf
+@@ -29,4 +29,5 @@ http {
+   include /etc/nginx/sites-available/*.conf;
+   open_file_cache off; # Disabled for issue 619
+   charset UTF-8;
++  server_names_hash_bucket_size 128;
+ }
+diff --git a/cmd/nginx/sites/be_admin.conf b/cmd/nginx/sites/be_admin.conf
+index 2f087677..5d92fccb 100755
+--- a/cmd/nginx/sites/be_admin.conf
++++ b/cmd/nginx/sites/be_admin.conf
+@@ -1,12 +1,12 @@
+ server {
+     listen 80;
+-    server_name be-admin_uat.hn.smartosc.com;
+-    access_log  /var/log/nginx/be-admin_uat.hn.smartosc.com.access.log;
++    server_name sandbox-admin-be.smartloyalty.work;
++    access_log  /var/log/nginx/sandbox-admin-be.smartloyalty.work.access.log;
+ 
+     index index.html index.htm;
+ 
+     location / {
+-        proxy_pass http://10.1.0.70:9091;
++        proxy_pass http://172.31.27.74:9091;
+         proxy_set_header X-Real-IP $remote_addr;
+         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+         proxy_set_header Host $http_host;
+@@ -15,9 +15,5 @@ server {
+         proxy_http_version 1.1;
+         proxy_set_header Upgrade $http_upgrade;
+         proxy_set_header Connection "upgrade";
+-
+-        # CORS config
+-	#add_header Access-Control-Allow-Origin "https://sm-admin_uat.hn.smartosc.com";
+-        #add_header Access-Control-Allow-Origin "https://sm-vendor_uat.hn.smartosc.com ";
+     }
+ }
+diff --git a/cmd/nginx/sites/be_minio.conf b/cmd/nginx/sites/be_minio.conf
+index 326a60b0..13a913fc 100644
+--- a/cmd/nginx/sites/be_minio.conf
++++ b/cmd/nginx/sites/be_minio.conf
+@@ -1,15 +1,17 @@
+-# upstream minio {
+-#    least_conn;
+-#    server minio-01.internal-domain.com;
+-#    server minio-02.internal-domain.com;
+-#    server minio-03.internal-domain.com;
+-#    server minio-04.internal-domain.com;
+-# }
++upstream minio_s3 {
++   least_conn;
++   server 172.31.27.74:9000;
++}
++
++upstream minio_console {
++   least_conn;
++   server 172.31.27.74:9000;
++}
+ 
+ server {
+    listen       80;
+    listen  [::]:80;
+-   server_name  sandbox-smart-loyalty_assets.smartloyalty.work;
++   server_name  sandbox-assets.smartloyalty.work;
+ 
+    # Allow special characters in headers
+    ignore_invalid_headers off;
+@@ -30,8 +32,35 @@ server {
+       # Default is HTTP/1, keepalive is only enabled in HTTP/1.1
+       proxy_http_version 1.1;
+       proxy_set_header Connection "";
++      chunked_transfer_encoding off;
++      proxy_set_header Authorization $http_authorization;
++
++      proxy_pass http://172.31.27.74:9000; # This uses the upstream directive definition to load balance
++   }
++
++   location /minio/ui/ {
++      rewrite ^/minio/ui/(.*) /$1 break;
++      proxy_set_header Host $http_host;
++      proxy_set_header X-Real-IP $remote_addr;
++      proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
++      proxy_set_header X-Forwarded-Proto $scheme;
++      proxy_set_header X-NginX-Proxy true;
++
++      # This is necessary to pass the correct IP to be hashed
++      real_ip_header X-Real-IP;
++
++      proxy_connect_timeout 300;
++
++      # To support websockets in MinIO versions released after January 2023
++      proxy_http_version 1.1;
++      proxy_set_header Upgrade $http_upgrade;
++      proxy_set_header Connection "upgrade";
++      # Some environments may encounter CORS errors (Kubernetes + Nginx Ingress)
++      # Uncomment the following line to set the Origin request to an empty string
++      #proxy_set_header Origin '';
++
+       chunked_transfer_encoding off;
+ 
+-      proxy_pass http://172.31.21.238:9000/; # This uses the upstream directive definition to load balance
++      proxy_pass http://minio_console; # This uses the upstream directive definition to load balance
+    }
+-}
+\ No newline at end of file
++}
+diff --git a/cmd/nginx/sites/be_sc_wallet.conf b/cmd/nginx/sites/be_sc_wallet.conf
+index 060e3f8b..9232ac46 100755
+--- a/cmd/nginx/sites/be_sc_wallet.conf
++++ b/cmd/nginx/sites/be_sc_wallet.conf
+@@ -1,12 +1,48 @@
+ server {
+     listen 80;
+-    server_name be-sc-wallet_uat.hn.smartosc.com;
+-    access_log  /var/log/nginx/be-sc-wallet_uat.hn.smartosc.com.access.log;
++    server_name sandbox-be.smartloyalty.work;
++    access_log  /var/log/nginx/sandbox-be.smartloyalty.work.access.log;
+ 
+     index index.html index.htm;
+ 
++    location /thegraph {
++        rewrite ^/thegraph/?(.*)$ /$1 break;
++        proxy_pass http://172.31.27.74:8200;
++        proxy_set_header X-Real-IP $remote_addr;
++        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
++        proxy_set_header Host $http_host;
++        proxy_set_header X-NginX-Proxy true;
++        proxy_http_version 1.1;
++        # proxy_set_header Upgrade $http_upgrade;
++        proxy_set_header Connection "keep-alive";
++    }
++
++    location /bundler {
++        rewrite ^/bundler/?(.*)$ /$1 break;
++        proxy_pass http://172.31.27.74:4340;
++        proxy_set_header X-Real-IP $remote_addr;
++        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
++        proxy_set_header Host $http_host;
++        proxy_set_header X-NginX-Proxy true;
++        proxy_http_version 1.1;
++        # proxy_set_header Upgrade $http_upgrade;
++        proxy_set_header Connection "keep-alive";
++    }
++
++    location /mobile {
++        rewrite ^/mobile(/.*)$ $1 break;
++        proxy_pass http://172.31.27.74:8420;
++        proxy_set_header X-Real-IP $remote_addr;
++        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
++        proxy_set_header Host 172.31.27.74;
++        proxy_set_header X-NginX-Proxy true;
++        proxy_http_version 1.1;
++        # proxy_set_header Upgrade $http_upgrade;
++        proxy_set_header Connection "keep-alive";
++    }
++
+     location = /rest/api/v1/signature-validator {
+-        proxy_pass http://10.1.0.70:11000/api/v1/signature-validator;
++        proxy_pass http://172.31.27.74:11000/api/v1/signature-validator;
+         proxy_set_header X-Real-IP $remote_addr;
+         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+         proxy_set_header Host $http_host;
+@@ -18,8 +54,46 @@ server {
+ 
+     }
+ 
++    location /indexer {
++        rewrite ^/indexer/(.*)$ /$1 break;
++        proxy_http_version 1.1;
++        proxy_set_header Connection "";
++        proxy_set_header X-Real-IP $remote_addr;
++        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
++        proxy_set_header Host $host;
++
++        proxy_read_timeout 300s;
++        proxy_pass http://172.31.27.74:8520;
++    }
++    location /indexer/swagger {
++	rewrite ^/indexer/swagger/(.*)$ /docs/swagger/$1 break;
++        proxy_http_version 1.1;
++        proxy_set_header Connection "";
++        proxy_set_header X-Real-IP $remote_addr;
++        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
++        proxy_set_header Host $host;
++
++        proxy_read_timeout 300s;
++       # proxy_set_header Host $http_host;
++       # proxy_set_header X-Real-IP $remote_addr;
++       # proxy_set_header X-Forwarded-Proto https;
++       # proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
++        proxy_pass http://172.31.27.74:8520/docs/ ;
++    }
++
++    location /gateway {
++        rewrite ^/gateway(/.*)$ $1 break;
++        proxy_pass http://172.31.27.74:11000;
++        proxy_set_header X-Real-IP $remote_addr;
++        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
++        proxy_set_header Host $http_host;
++        proxy_set_header X-NginX-Proxy true;
++        proxy_http_version 1.1;
++        # proxy_set_header Upgrade $http_upgrade;
++        proxy_set_header Connection "keep-alive";
++    }
+     location / {
+-        proxy_pass http://10.1.0.70:9090;
++        proxy_pass http://172.31.27.74:9090;
+         proxy_set_header X-Real-IP $remote_addr;
+         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+         proxy_set_header Host $http_host;
+@@ -32,4 +106,14 @@ server {
+         # CORS config
+         #add_header Access-Control-Allow-Origin "https://sm-wallet-uat.hn.smartosc.com";
+     }
++    location /node/ext/bc/smartloyaltysandbox/rpc {
++    #proxy_set_header Host $http_host;
++    #proxy_set_header X-Real-IP $remote_addr;
++    #proxy_set_header X-Forwarded-Proto https;
++    #proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
++    proxy_pass http://172.31.27.74:9650/ext/bc/smartloyaltysandbox/rpc;
++}
++
++
+ }
++
+diff --git a/cmd/nginx/sites/be_shopify.conf b/cmd/nginx/sites/be_shopify.conf
+new file mode 100644
+index 00000000..ba80b394
+--- /dev/null
++++ b/cmd/nginx/sites/be_shopify.conf
+@@ -0,0 +1,19 @@
++server {
++    listen 80;
++    server_name sandbox-shopify.smartloyalty.work;
++    access_log  /var/log/nginx/sandbox-shopify.smartloyalty.work.access.log;
++
++    index index.html index.htm;
++
++    location /shopify {
++        rewrite ^/shopify/(.*)$ /$1 break;
++        proxy_http_version 1.1;
++        proxy_set_header Connection "";
++        proxy_set_header X-Real-IP $remote_addr;
++        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
++        proxy_set_header Host $host;
++
++        proxy_read_timeout 300s;
++        proxy_pass http://172.31.27.74:8086;
++    }
++}
+diff --git a/cmd/nginx/sites/be_vendor.conf b/cmd/nginx/sites/be_vendor.conf
+index 67a9c8f0..9d5c7517 100644
+--- a/cmd/nginx/sites/be_vendor.conf
++++ b/cmd/nginx/sites/be_vendor.conf
+@@ -1,12 +1,24 @@
+ server {
+     listen 80;
+-    server_name be-vendor_uat.hn.smartosc.com;
+-    access_log  /var/log/nginx/be-vendor_uat.hn.smartosc.com.access.log;
++    server_name sandbox-vendor-be.smartloyalty.work ;
++    access_log  /var/log/nginx/sandbox-vendor-be.smartloyalty.work.access.log;
+ 
+     index index.html index.htm;
+ 
++    location /docs {
++        rewrite ^/docs/(.*)$ /$1 break;
++        proxy_pass http://172.31.27.74:8087;
++        proxy_set_header X-Real-IP $remote_addr;
++        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
++        proxy_set_header Host $http_host;
++        proxy_set_header X-NginX-Proxy true;
++        proxy_http_version 1.1;
++        # proxy_set_header Upgrade $http_upgrade;
++        proxy_set_header Connection "keep-alive";
++    }
++
+     location / {
+-        proxy_pass http://10.1.0.70:9092;
++        proxy_pass http://172.31.27.74:9092;
+         proxy_set_header X-Real-IP $remote_addr;
+         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+         proxy_set_header Host $http_host;
+@@ -16,8 +28,5 @@ server {
+         proxy_set_header Upgrade $http_upgrade;
+         proxy_set_header Connection "upgrade";
+ 
+-        # CORS config
+-	#add_header Access-Control-Allow-Origin "https://sm-admin_uat.hn.smartosc.com";
+-        #add_header Access-Control-Allow-Origin "https://sm-vendor_uat.hn.smartosc.com ";
+     }
+ }
+diff --git a/cmd/nginx/sites/explorer.conf b/cmd/nginx/sites/explorer.conf
+new file mode 100644
+index 00000000..facea513
+--- /dev/null
++++ b/cmd/nginx/sites/explorer.conf
+@@ -0,0 +1,20 @@
++server {
++    listen 80;
++    server_name explorer-sandbox.smartloyalty.work;
++    access_log  /var/log/nginx/sandbox-admin-be.smartloyalty.work.access.log;
++
++    index index.html index.htm;
++
++    location / {
++        proxy_pass http://172.31.27.74:8088;
++        proxy_set_header X-Real-IP $remote_addr;
++        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
++        proxy_set_header Host $http_host;
++        proxy_set_header X-NginX-Proxy true;
++        proxy_redirect off;
++        proxy_http_version 1.1;
++        proxy_set_header Upgrade $http_upgrade;
++        proxy_set_header Connection "upgrade";
++    }
++}
++
+diff --git a/cmd/nginx/sites/sm_admin.conf b/cmd/nginx/sites/sm_admin.conf
+index 4b32862d..915be051 100644
+--- a/cmd/nginx/sites/sm_admin.conf
++++ b/cmd/nginx/sites/sm_admin.conf
+@@ -1,12 +1,19 @@
+ server {
+     listen 80;
+-    server_name sm-admin_uat.hn.smartosc.com;
+-    access_log  /var/log/nginx/sm-admin_uat.hn.smartosc.com.access.log;
++    server_name sandbox-proxy_rpc.smartloyalty.work;
++    access_log  /var/log/nginx/sandbox-proxy_rpc.smartloyalty.work.access.log;
+ 
+-    root   /usr/share/nginx/html/fe-admin;
+-    index  index.html index.htm;
++    index index.html index.htm;
+ 
+     location / {
+-        try_files $uri /index.html =404;
++        proxy_pass http://172.31.27.74:8888;
++        proxy_set_header X-Real-IP $remote_addr;
++        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
++        proxy_set_header Host $http_host;
++        proxy_set_header X-NginX-Proxy true;
++        proxy_redirect off;
++        proxy_http_version 1.1;
++        proxy_set_header Upgrade $http_upgrade;
++        proxy_set_header Connection "upgrade";
+     }
+ }
+diff --git a/docker-compose.yml b/docker-compose.yml
+index fb32ec5b..2468901d 100755
+--- a/docker-compose.yml
++++ b/docker-compose.yml
+@@ -1,4 +1,3 @@
+-version: "3"
+ services:
+   nginx:
+     image: nginx:1.15-alpine
+@@ -15,6 +14,8 @@ services:
+       - 443:443
+     networks:
+       - backend
++    extra_hosts:
++      - "localhost:host-gateway"
+ 
+   envoy:
+     image: envoyproxy/envoy:v1.22.0
+@@ -100,7 +101,7 @@ services:
+       - backend
+     extra_hosts:
+       - "host.docker.internal:host-gateway"
+-
++  
+         #postgresql:
+         #container_name: be-postgres
+         #image: postgres:14
+@@ -118,11 +119,12 @@ services:
+         #redis:
+         #container_name: be-redis
+         #image: redis:alpine
+-        #restart: unless-stopped
+-        #ports:
+-        #- ${REDIS_DNS_PORT}:6379
+-      #networks:
++      #restart: unless-stopped
++      #ports:
++      #- ${REDIS_DNS_PORT}:6379
++        #networks:
+       # - backend
++  
+   rabbit:
+     image: rabbitmq:3.7-management
+     hostname: rabbit
+@@ -147,26 +149,26 @@ services:
+       network_mode: host
+ 
+   mongodb:
+-      container_name: be-eventeum-mongo
+-      image: mongo:latest
+-      ports:
+-        - "${MONGODB_PORT}:27017"
+-      volumes:
+-        - ${MONGODB_DATA}:/data/db
+-      networks:
+-        - backend
++    container_name: be-eventeum-mongo
++    image: mongo:latest
++    ports:
++      - "${MONGODB_PORT}:27017"
++    volumes:
++      - ${MONGODB_DATA}:/data/db
++    networks:
++      - backend
+ 
+   bundler-avax:
+-      container_name: be-bundler-avax
+-      image: dungvm/bundler:v0.0.4
+-      ports:
+-        - ${BUNDLER_AVAX_PORT}:4337
+-      environment:
+-        - ERC4337_BUNDLER_ETH_CLIENT_URL=${BUNDLER_AVAX_ERC4337_BUNDLER_ETH_CLIENT_URL}
+-        - ERC4337_BUNDLER_PRIVATE_KEY=${BUNDLER_AVAX_ERC4337_BUNDLER_PRIVATE_KEY}
+-        - ERC4337_BUNDLER_SUPPORTED_ENTRY_POINTS=${BUNDLER_AVAX_ERC4337_BUNDLER_SUPPORTED_ENTRY_POINTS}
+-      networks:
+-        - backend
++    container_name: be-bundler-avax
++    image: cuonglv0297/bundler:4.0.1
++    ports:
++      - ${BUNDLER_AVAX_PORT}:4337
++    environment:
++      - ERC4337_BUNDLER_ETH_CLIENT_URL=${BUNDLER_AVAX_ERC4337_BUNDLER_ETH_CLIENT_URL}
++      - ERC4337_BUNDLER_PRIVATE_KEY=${BUNDLER_AVAX_ERC4337_BUNDLER_PRIVATE_KEY}
++      - ERC4337_BUNDLER_SUPPORTED_ENTRY_POINTS=${BUNDLER_AVAX_ERC4337_BUNDLER_SUPPORTED_ENTRY_POINTS}
++    networks:
++      - backend
+ 
+   mongo:
+       image: mongo:latest
+@@ -181,4 +183,4 @@ services:
+ 
+ networks:
+   backend:
+-      driver: bridge
+\ No newline at end of file
++      driver: bridge
+diff --git a/internal/module/token/resources/supported_tokens.json b/internal/module/token/resources/supported_tokens.json
+index 4a74fa9b..e4b5d9c6 100755
+--- a/internal/module/token/resources/supported_tokens.json
++++ b/internal/module/token/resources/supported_tokens.json
+@@ -1 +1,80 @@
+-{"networks":[{"name":"avax","id":1954,"Tokens":[{"address":"0x0000000000000000000000000000000000000000","symbol":"AVAX","coingeckoId":"avalanche-2","decimals":18,"image":"https://assets.coingecko.com/coins/images/12559/standard/Avalanche_Circle_RedWhite_Trans.png?1696512369","price":25.84},{"address":"0x707026dC4DE1955061Da0677D135f3DBB4D86c4D","symbol":"USDA","coingeckoId":"tether","decimals":6,"image":"https://assets.coingecko.com/coins/images/325/large/Tether.png?1668148663","price":0.999951},{"address":"0x34E7C009C5568D6d66E8CcaEaEb17DE819F2d179","symbol":"USDB","coingeckoId":"tether","decimals":6,"image":"https://assets.coingecko.com/coins/images/6319/large/USD_Coin_icon.png?1547042389","price":0.999951},{"address":"0xBbc2ccB51C6d0e77bFc48f78f786D0360573Cc77","symbol":"YT","coingeckoId":"tether","decimals":18,"image":"https://assets-wallet.hn.smartosc.com/images/1718181605987-nft-3.jpg","price":0.999951},{"address":"0x1287146b3E4223EE733B9dA14b79066F28BDc01F","symbol":"PVP","coingeckoId":"tether","decimals":18,"image":"https://assets-wallet.hn.smartosc.com/images/1721386011151-604px-Star_coin.png","price":0.999951}]},{"name":"loyalty-testnet","id":9966,"Tokens":[{"address":"0x0000000000000000000000000000000000000000","symbol":"SLB","coingeckoId":"xcad-network","decimals":18,"image":"https://assets.coingecko.com/coins/images/15410/large/woofy.png?1622566328","price":0.246234},{"address":"0xE20086346D21A00a7610821159BA4dE4ADEB94EB","symbol":"CPT","coingeckoId":"xcad-network","decimals":18,"image":"https://assets-wallet.hn.smartosc.com/images/1721386011151-604px-Star_coin.png","price":0.246234}]}]}
+\ No newline at end of file
++{
++  "networks": [
++    {
++      "name": "avax",
++      "id": 1954,
++      "Tokens": [
++        {
++          "address": "0x0000000000000000000000000000000000000000",
++          "symbol": "AVAX",
++          "coingeckoId": "avalanche-2",
++          "decimals": 18,
++          "image": "https://assets.coingecko.com/coins/images/12559/standard/Avalanche_Circle_RedWhite_Trans.png?1696512369",
++          "price": 18.58
++        },
++        {
++          "address": "0x707026dC4DE1955061Da0677D135f3DBB4D86c4D",
++          "symbol": "USDA",
++          "coingeckoId": "tether",
++          "decimals": 6,
++          "image": "https://assets.coingecko.com/coins/images/325/large/Tether.png?1668148663",
++          "price": 1.001
++        },
++        {
++          "address": "0x34E7C009C5568D6d66E8CcaEaEb17DE819F2d179",
++          "symbol": "USDB",
++          "coingeckoId": "tether",
++          "decimals": 6,
++          "image": "https://assets.coingecko.com/coins/images/6319/large/USD_Coin_icon.png?1547042389",
++          "price": 1.001
++        },
++        {
++          "address": "0xBbc2ccB51C6d0e77bFc48f78f786D0360573Cc77",
++          "symbol": "YT",
++          "coingeckoId": "tether",
++          "decimals": 18,
++          "image": "https://assets-wallet.hn.smartosc.com/images/1718181605987-nft-3.jpg",
++          "price": 1.001
++        },
++        {
++          "address": "0x1287146b3E4223EE733B9dA14b79066F28BDc01F",
++          "symbol": "PVP",
++          "coingeckoId": "tether",
++          "decimals": 18,
++          "image": "https://assets-wallet.hn.smartosc.com/images/1721386011151-604px-Star_coin.png",
++          "price": 1.001
++        }
++      ]
++    },
++    {
++      "name": "loyalty-testnet",
++      "id": 2945,
++      "Tokens": [
++        {
++          "address": "0x0000000000000000000000000000000000000000",
++          "symbol": "SLB",
++          "coingeckoId": "xcad-network",
++          "decimals": 18,
++          "image": "https://assets.coingecko.com/coins/images/15410/large/woofy.png?1622566328",
++          "price": 18.58
++        },
++        {
++          "address": "0xE20086346D21A00a7610821159BA4dE4ADEB94EB",
++          "symbol": "CPT",
++          "coingeckoId": "xcad-network",
++          "decimals": 18,
++          "image": "https://assets-wallet.hn.smartosc.com/images/1721386011151-604px-Star_coin.png",
++          "price": 18.58
++        },
++        {
++          "address": "0x9C05C342c6D6614Ac00F67Ce9d14087C03501657",
++          "symbol": "LTP",
++          "coingeckoId": "xcad-network",
++          "decimals": 18,
++          "image": "https://sandbox-assets.smartloyalty.work/images/1727159421086-9.png",
++          "price": 18.58
++        }
++      ]
++    }
++  ]
++}

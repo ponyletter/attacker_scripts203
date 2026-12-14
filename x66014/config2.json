@@ -1,0 +1,48 @@
+{
+ "log": {
+  "loglevel": "warning"
+ },
+ "inbounds": [
+  {
+   "tag": "s2",
+   "listen": "127.0.0.1",
+   "port": 10819,
+   "protocol": "socks",
+   "settings": {
+    "auth": "noauth",
+    "udp": true
+   }
+  }
+ ],
+ "outbounds": [
+  {
+   "protocol": "vless",
+   "settings": {
+    "vnext": [
+     {
+      "address": "107.173.10.79",
+      "port": 5002,
+      "users": [
+       {
+        "id": "50189daa-cfc8-49f6-af77-634cbebcb87d",
+        "encryption": "none",
+        "flow": "xtls-rprx-vision"
+       }
+      ]
+     }
+    ]
+   },
+   "streamSettings": {
+    "network": "tcp",
+    "security": "reality",
+    "realitySettings": {
+     "serverName": "azure.microsoft.com",
+     "fingerprint": "chrome",
+     "publicKey": "kXLkFSYt2mipWckUcLMz_5PSI4VMjvABf8WkmMqTRF4",
+     "shortId": "5fea83",
+     "spiderX": "/"
+    }
+   }
+  }
+ ]
+}

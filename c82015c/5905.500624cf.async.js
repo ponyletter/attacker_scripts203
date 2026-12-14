@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkapifox_renderer=self.webpackChunkapifox_renderer||[]).push([["5905"],{37512:function(e,a,n){n.r(a),n.d(a,{default:()=>i});var s=n(838e3),r=n(838487),c=n.n(r),t=n(641486);function i(e){return(0,s.jsx)("span",{className:c()("material-icons-sharp",e.className),style:(0,t.useMemo)(()=>({"--material-content":`"${e.iconName}"`}),[e.iconName])})}}}]);

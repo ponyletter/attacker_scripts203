@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkapifox_renderer=self.webpackChunkapifox_renderer||[]).push([["78452"],{546207:function(e,r,s){s.r(r),s.d(r,{default:()=>a});class a extends Array{map(e){let r=[];return this.forEach((s,a,n)=>{r.push(e(s,a,n))}),r}}}}]);

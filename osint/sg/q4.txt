@@ -1,0 +1,36 @@
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":209,"skipped":[],"trace":"https://console.cloud.google.com/traces/list?tid=ae0f939d35f422e8ef5761873d88cb2a\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":5009,"skipped":[],"trace":"https://console.cloud.google.com/traces/list?tid=ae0f939d35f422e8ef5761873d88cb2a\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":10009,"skipped":[],"trace":"https://console.cloud.google.com/traces/list?tid=ae0f939d35f422e8ef5761873d88cb2a\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":15009,"skipped":[],"trace":"https://console.cloud.google.com/traces/list?tid=ae0f939d35f422e8ef5761873d88cb2a\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":20010,"skipped":[],"trace":"https://console.cloud.google.com/traces/list?tid=ae0f939d35f422e8ef5761873d88cb2a\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":25010,"skipped":[],"trace":"https://console.cloud.google.com/traces/list?tid=ae0f939d35f422e8ef5761873d88cb2a\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":25245,"skipped":[{"reason":"shard-match-limit","title":"result limit hit","message":"Not all results have been returned due to hitting a match limit. Sourcegraph has limits for the number of results returned from a line, document and repository.","severity":"info","suggested":{"title":"increase limit","queryExpression":"count:1000"}}],"trace":"https://console.cloud.google.com/traces/list?tid=ae0f939d35f422e8ef5761873d88cb2a\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":25446,"skipped":[{"reason":"shard-match-limit","title":"result limit hit","message":"Not all results have been returned due to hitting a match limit. Sourcegraph has limits for the number of results returned from a line, document and repository.","severity":"info","suggested":{"title":"increase limit","queryExpression":"count:1000"}}],"trace":"https://console.cloud.google.com/traces/list?tid=ae0f939d35f422e8ef5761873d88cb2a\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":25646,"skipped":[{"reason":"shard-match-limit","title":"result limit hit","message":"Not all results have been returned due to hitting a match limit. Sourcegraph has limits for the number of results returned from a line, document and repository.","severity":"info","suggested":{"title":"increase limit","queryExpression":"count:1000"}}],"trace":"https://console.cloud.google.com/traces/list?tid=ae0f939d35f422e8ef5761873d88cb2a\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":true,"matchCount":0,"durationMs":25689,"skipped":[{"reason":"shard-match-limit","title":"result limit hit","message":"Not all results have been returned due to hitting a match limit. Sourcegraph has limits for the number of results returned from a line, document and repository.","severity":"info","suggested":{"title":"increase limit","queryExpression":"count:1000"}}],"trace":"https://console.cloud.google.com/traces/list?tid=ae0f939d35f422e8ef5761873d88cb2a\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: alert
+data: {"title":"Timed out while searching","description":"We weren't able to find any results in 26s.","proposedQueries":[{"description":"query with longer timeout","query":"timeout:52s context:global patterntype:literal count:20 fork:yes archived:yes SP1ABZHX4VKG0BTQ8NTBJ591W7AK67C33KR76QD27 patternType:literal"}]}
+
+event: done
+data: {}
+

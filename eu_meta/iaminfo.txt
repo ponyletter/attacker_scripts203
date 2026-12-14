@@ -1,0 +1,2 @@
+TARGET=http://169.254.169.254/latest/meta-data/iam/info
+Failed to get access token: {"Code":"Success","LastUpdated":"2026-12-11T20:43:03Z","InstanceProfileArn":"arn:aws:iam::341063044727:instance-profile/apidog-eu-prod-ec2-role","InstanceProfileId":"AIPAU62HRBZ3ZMF5UIIAI"}

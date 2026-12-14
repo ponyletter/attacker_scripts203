@@ -1,0 +1,30 @@
+event: filters
+data: [{"value":"archived:yes","label":"Include archived repos","count":31209,"exhaustive":false,"kind":"utility"},{"value":"fork:yes","label":"Include forked repos","count":282,"exhaustive":false,"kind":"utility"}]
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":209,"skipped":[{"reason":"repository-fork","title":"282 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=12de7aa9b942521f258138e392f31c51\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":5009,"skipped":[{"reason":"repository-fork","title":"282 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=12de7aa9b942521f258138e392f31c51\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":10009,"skipped":[{"reason":"repository-fork","title":"282 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=12de7aa9b942521f258138e392f31c51\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: filters
+data: [{"value":"archived:yes","label":"Include archived repos","count":31209,"exhaustive":false,"kind":"utility"},{"value":"fork:yes","label":"Include forked repos","count":282,"exhaustive":false,"kind":"utility"},{"value":"type:file","label":"Code","count":1,"exhaustive":false,"kind":"type"},{"value":"lang:javascript","label":"JavaScript","count":1,"exhaustive":false,"kind":"lang"},{"value":"repo:^github\\.com/DefiLlama/yield-server$","label":"github.com/DefiLlama/yield-server","count":1,"exhaustive":false,"kind":"repo"}]
+
+event: matches
+data: [{"type":"content","path":"src/adaptors/zest-v2/index.js","repositoryID":57887008,"repository":"github.com/DefiLlama/yield-server","repoStars":174,"repoLastFetched":"2026-12-10T23:59:26.4909Z","branches":[""],"commit":"7a448bd6a0aa9e56f33d6f01559d34617ab528ac","hunks":null,"lineMatches":[{"line":"const DEPLOYER = 'SP1A27KFY4XERQCCRCARCYD1CC5N7M6688BSYADJ7';","lineNumber":13,"offsetAndLengths":[[18,41]]}],"language":"JavaScript"}]
+
+event: progress
+data: {"done":false,"matchCount":1,"durationMs":10627,"skipped":[{"reason":"repository-fork","title":"282 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=12de7aa9b942521f258138e392f31c51\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: filters
+data: [{"value":"archived:yes","label":"Include archived repos","count":31209,"exhaustive":true,"kind":"utility"},{"value":"fork:yes","label":"Include forked repos","count":282,"exhaustive":true,"kind":"utility"},{"value":"type:file","label":"Code","count":1,"exhaustive":true,"kind":"type"},{"value":"lang:javascript","label":"JavaScript","count":1,"exhaustive":true,"kind":"lang"},{"value":"repo:^github\\.com/DefiLlama/yield-server$","label":"github.com/DefiLlama/yield-server","count":1,"exhaustive":true,"kind":"repo"}]
+
+event: progress
+data: {"done":true,"repositoriesCount":1,"matchCount":1,"durationMs":10946,"skipped":[{"reason":"backend-missing","title":"1 backend unavailable","message":"Some results may be missing because some search backends were down or overloaded. This is likely transient, so retry your search.","severity":"warn"},{"reason":"repository-fork","title":"282 forked","message":"By default we exclude forked repositories. Include them with `fork:yes` in your query.","severity":"info","suggested":{"title":"include forked","queryExpression":"fork:yes"}},{"reason":"excluded-archive","title":"31k archived","message":"By default we exclude archived repositories. Include them with `archived:yes` in your query.","severity":"info","suggested":{"title":"include archived","queryExpression":"archived:yes"}}],"trace":"https://console.cloud.google.com/traces/list?tid=12de7aa9b942521f258138e392f31c51\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: done
+data: {}
+

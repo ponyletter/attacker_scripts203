@@ -1,0 +1,10 @@
+TASKS 4000 workers 8
+progress 558/4000 30s 18.3/s waf=0
+progress 909/4000 61s 15.0/s waf=8
+progress 1250/4000 151s 8.3/s waf=16
+progress 1826/4000 181s 10.1/s waf=24
+progress 2631/4000 301s 8.7/s waf=32
+progress 3350/4000 421s 8.0/s waf=48
+progress 3660/4000 451s 8.1/s waf=56
+progress 4064/4000 539s 7.5/s waf=64
+DONE {'n': 4064, 'ok': 0, 'waf': 64} elapsed 540s stop False

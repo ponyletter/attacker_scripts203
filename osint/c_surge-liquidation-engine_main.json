@@ -1,0 +1,828 @@
+[
+  {
+    "sha": "c2d1717e5b7e5566042b8a5395400e9d2d33a9d9",
+    "node_id": "C_kwDOVlBBDdoAKGMyZDE3MTdlNWI3ZTU1NjYwNDJiOGE1Mzk1NDAwZTlkMmQzM2E5ZDk",
+    "commit": {
+      "author": {
+        "name": "heimdall-surge[bot]",
+        "email": "348086818+heimdall-surge[bot]@users.noreply.github.com",
+        "date": "2026-11-30T13:49:34Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-30T13:49:34Z"
+      },
+      "message": "Buy batches from the lane that holds the USDC (#5)\n\n* Buy batches from the lane that holds the USDC\n\nBatchBuyer.run() pulls its budget from the sender's key, but the batch buy\npath always sent from lane 0 and sized the budget from the sum across all\nlanes. On signet (4 lanes) lane 0 holds about 1 USDC, so every batch\nreverted with TransferFromFailed. The batch now goes out from the lane with\nthe largest USDC balance, with that lane's nonce, BatchBuyer and allowance,\nand the budget and the list of auctions are capped at that lane's balance.\nWith one lane (mainnet) this is lane 0 and the total, as before.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_011jnLhGbTbgCgXRAgm4Uaqt\n\n* Batch buy: advance the cursor on a reused nonce, reseed after approve\n\nA chunk that reused a rolled-back nonce left the cursor on it, so the next\nchunk took the same nonce again. An approval mined outside the cursor, so\nthe first run() after it collided. With several lanes a single auction now\nalso goes through BatchBuyer, so it is bought from a funded lane instead of\nlane 0.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_011jnLhGbTbgCgXRAgm4Uaqt\n\n* Batch buy: leave out lanes whose last balance read failed\n\nA failed read kept the old balance, which may already be spent, and the\nlane could still be picked and over-budgeted. Single lane unchanged.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_011jnLhGbTbgCgXRAgm4Uaqt\n\n---------\n\nCo-authored-by: heimdall-surge[bot] <348086818+heimdall-surge[bot]@users.noreply.github.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "05b38bb136bebbb5a24268298825c4f0146d5451",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/trees/05b38bb136bebbb5a24268298825c4f0146d5451"
+      },
+      "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/commits/c2d1717e5b7e5566042b8a5395400e9d2d33a9d9",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDX7uCRC1aQ7uu5UhlAAAKKUQACmwGnoidq8kPu3VrcdIWUDu\nyly0D3unIFMX49JWwXE+aQixSpWlTpARs2hBTLBOTAhbTFl53NovE5abSOx1z9jS\niSpYd3ouUqGROlqmQym+FwpE5R689aRQ9khNUEMGN0/pm/fltfntR1S3XL8jnZKT\nD2Q2EBbXKhtB638uPnxiPUm0Z2Z2g9M1Gn9gwedn+WQT3mtN4Fx7crD5INrSycJx\nqYxdiT0enJ+cPcyEwE3xO37L2ttt+ELHe/0GZ2ML/QqLgGwykUOStvpr7LwXgBou\n+I0FyObmm/L4GII2u26aEZtuBHXLocCxqnSpdkY2BUEFp+JtiPDLQNXq6biCDEKL\nul2jC/TqI76RyQBUH5fqV5jAQAiE0lXHA9/gfJRv0pbA/4xx1pHPGNxfxF+Ox/zV\noPCClr3FymbkMi5VgGEthZwYRRzcZDrTTIpUtWPYyyRWPtepUBUBmCIodBncN6WX\nhUj5s8Q24EHEiv0GNWlh5f4tHQGgLXJhMI1p4xBFvMINtpT6Ut/uuHf6tsjFXapU\nEF3EAix4z3qacrKzNIkrmKMZ1v94IQcuieI9HFg0I/AgQhM2/+BWU+hREpAC7SBZ\nmWbrSax5AIlYXvgnvpm1kXq2svMxwYmRPCrva7/KYCOHwNYJlG5R0oQHoGPOYz+e\nQSJQU3PnxT6ifI+EUp0r\n=T+jF\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 05b38bb136bebbb5a24268298825c4f0146d5451\nparent c74a805a69419426d7665abb5da3a93c29ec68e7\nauthor heimdall-surge[bot] <348086818+heimdall-surge[bot]@users.noreply.github.com> 1796046574 +0000\ncommitter GitHub <noreply@github.com> 1796046574 +0000\n\nBuy batches from the lane that holds the USDC (#5)\n\n* Buy batches from the lane that holds the USDC\n\nBatchBuyer.run() pulls its budget from the sender's key, but the batch buy\npath always sent from lane 0 and sized the budget from the sum across all\nlanes. On signet (4 lanes) lane 0 holds about 1 USDC, so every batch\nreverted with TransferFromFailed. The batch now goes out from the lane with\nthe largest USDC balance, with that lane's nonce, BatchBuyer and allowance,\nand the budget and the list of auctions are capped at that lane's balance.\nWith one lane (mainnet) this is lane 0 and the total, as before.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_011jnLhGbTbgCgXRAgm4Uaqt\n\n* Batch buy: advance the cursor on a reused nonce, reseed after approve\n\nA chunk that reused a rolled-back nonce left the cursor on it, so the next\nchunk took the same nonce again. An approval mined outside the cursor, so\nthe first run() after it collided. With several lanes a single auction now\nalso goes through BatchBuyer, so it is bought from a funded lane instead of\nlane 0.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_011jnLhGbTbgCgXRAgm4Uaqt\n\n* Batch buy: leave out lanes whose last balance read failed\n\nA failed read kept the old balance, which may already be spent, and the\nlane could still be picked and over-budgeted. Single lane unchanged.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_011jnLhGbTbgCgXRAgm4Uaqt\n\n---------\n\nCo-authored-by: heimdall-surge[bot] <348086818+heimdall-surge[bot]@users.noreply.github.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+        "verified_at": "2026-11-30T13:49:34Z"
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/c2d1717e5b7e5566042b8a5395400e9d2d33a9d9",
+    "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/c2d1717e5b7e5566042b8a5395400e9d2d33a9d9",
+    "comments_url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/c2d1717e5b7e5566042b8a5395400e9d2d33a9d9/comments",
+    "author": {
+      "login": "heimdall-surge[bot]",
+      "id": 348086818,
+      "node_id": "BOT_kgDOFL9iIg",
+      "avatar_url": "https://avatars.githubusercontent.com/in/5474125?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/heimdall-surge%5Bbot%5D",
+      "html_url": "https://github.com/apps/heimdall-surge",
+      "followers_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "c74a805a69419426d7665abb5da3a93c29ec68e7",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/c74a805a69419426d7665abb5da3a93c29ec68e7",
+        "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/c74a805a69419426d7665abb5da3a93c29ec68e7"
+      }
+    ]
+  },
+  {
+    "sha": "c74a805a69419426d7665abb5da3a93c29ec68e7",
+    "node_id": "C_kwDOVlBBDdoAKGM3NGE4MDVhNjk0MTk0MjZkNzY2NWFiYjVkYTNhOTNjMjllYzY4ZTc",
+    "commit": {
+      "author": {
+        "name": "heimdall-surge[bot]",
+        "email": "348086818+heimdall-surge[bot]@users.noreply.github.com",
+        "date": "2026-11-30T12:52:37Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-30T12:52:37Z"
+      },
+      "message": "Add deploy/release.sh: deploy main to the VM and record it (#4)\n\n* Add deploy/release.sh: deploy main to the VM and record it\n\nThe engine was deployed by hand (git pull, restart), so #surge-releases never\nsaw a release. release.sh fast-forwards the VM checkout to a commit on main,\nrefuses a dirty checkout, runs npm ci only when the lockfile changed, restarts\neach unit alone and waits for a poll, then writes liquidation-engine-commit and\n-dirty to the VM metadata for signer-monitor's release check.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* release.sh: fix review findings\n\nEscape the values passed to the VM. Reject an empty network list. Take a lock\nso two releases cannot overlap. Reinstall when node_modules was not built from\nthis lockfile (a failed install is redone), with every engine unit stopped and\ninstalled as root like bootstrap.sh. Match the health check on the unit's\ninvocation id (tsx logs from a child process), and read the log whole so grep\ncannot cut journalctl short under pipefail.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* SETUP.md: name the signer-monitor change that posts the release\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* release.sh: restart units stopped for an install even after a failed attempt\n\nThe units stopped for npm ci are written to /run/surge-engine-release.stopped\nbefore they are stopped, and the ones outside this release are started again\nonly after an install succeeds. A failed npm ci followed by a retry no longer\nleaves signet stopped.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* release.sh: keep the restore record until every restart passes\n\nA failed restart of a unit in this release now leaves the record, so a\nretry with fewer networks still starts the units the install stopped.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_011jnLhGbTbgCgXRAgm4Uaqt\n\n---------\n\nCo-authored-by: heimdall-surge[bot] <348086818+heimdall-surge[bot]@users.noreply.github.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "7ac0e6d313fe60e6b3b776834f82862f3b3f0e07",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/trees/7ac0e6d313fe60e6b3b776834f82862f3b3f0e07"
+      },
+      "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/commits/c74a805a69419426d7665abb5da3a93c29ec68e7",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrDXGVCRC1aQ7uu5UhlAAAnhUQAJh0dM5BUoy62et47AiFlDz/\ngBOJQT56dFIlOK9RhCtRXfYvL9EvD7qgLYsrtm49VIOQB9AmBB1OKRUa8QJMU2Bb\ncEqPHgYEoEwH4Df8MJQWEFORv6HW9Ak+l3rcQ8VnwLSkB924HLKMfGl9f6K+id+d\n/6HmdSOMjsA8nXgmXX2cwpKr0YByvYvNP8KdEFaUpt6nBZc1fkvrY+z6KK5TKdKc\nK69Dnn6+mLEicsMqCit0SyHBfkrMS2fWw0K87IzP5N/7Gi2O+PvJy61xYGH3+hxw\nH/k0JzYERc6e8qh3yEDwZCCs32L+j8rT3n5or/Ls8PcNdVYRep2xVzwrvyl0KAhN\nxW6JFiFFzP0EdnP4uf6Gc9exhSpViQOI7oYOoTEFrAD4AxvAwaTqZI9f53jrcQ37\nApWauHDMM57kntGgNMGyTIhSRsZcmpce5rmdyLKMpHc3UKKKWF4Hmtf8fG2pWc9t\njYe04nDFKKkZJl/7UxVlRnn7w1I4eyS9c/CqCdC/rW6DtTGd+AE528XZksKaPdaw\nuM5oMkZwOAlA7Fhm8vfAqKzJhKtIL6BHJgIZP3IY9eSeGcwpT6MV9I+ecfToCyJA\ntk48UxW75sfbrLPfX+t1Wk7Aa8mqkJMLMK1Ve1uTbo0yWFfx+weTB3v7bMACKrJc\nhOaTvNOu5qeU+CBJVaLS\n=RoQX\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 7ac0e6d313fe60e6b3b776834f82862f3b3f0e07\nparent 9f7b647d6dd3fb234dfa25d766af82d6efd91913\nauthor heimdall-surge[bot] <348086818+heimdall-surge[bot]@users.noreply.github.com> 1796043157 +0000\ncommitter GitHub <noreply@github.com> 1796043157 +0000\n\nAdd deploy/release.sh: deploy main to the VM and record it (#4)\n\n* Add deploy/release.sh: deploy main to the VM and record it\n\nThe engine was deployed by hand (git pull, restart), so #surge-releases never\nsaw a release. release.sh fast-forwards the VM checkout to a commit on main,\nrefuses a dirty checkout, runs npm ci only when the lockfile changed, restarts\neach unit alone and waits for a poll, then writes liquidation-engine-commit and\n-dirty to the VM metadata for signer-monitor's release check.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* release.sh: fix review findings\n\nEscape the values passed to the VM. Reject an empty network list. Take a lock\nso two releases cannot overlap. Reinstall when node_modules was not built from\nthis lockfile (a failed install is redone), with every engine unit stopped and\ninstalled as root like bootstrap.sh. Match the health check on the unit's\ninvocation id (tsx logs from a child process), and read the log whole so grep\ncannot cut journalctl short under pipefail.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* SETUP.md: name the signer-monitor change that posts the release\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* release.sh: restart units stopped for an install even after a failed attempt\n\nThe units stopped for npm ci are written to /run/surge-engine-release.stopped\nbefore they are stopped, and the ones outside this release are started again\nonly after an install succeeds. A failed npm ci followed by a retry no longer\nleaves signet stopped.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* release.sh: keep the restore record until every restart passes\n\nA failed restart of a unit in this release now leaves the record, so a\nretry with fewer networks still starts the units the install stopped.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_011jnLhGbTbgCgXRAgm4Uaqt\n\n---------\n\nCo-authored-by: heimdall-surge[bot] <348086818+heimdall-surge[bot]@users.noreply.github.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+        "verified_at": "2026-11-30T12:52:37Z"
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/c74a805a69419426d7665abb5da3a93c29ec68e7",
+    "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/c74a805a69419426d7665abb5da3a93c29ec68e7",
+    "comments_url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/c74a805a69419426d7665abb5da3a93c29ec68e7/comments",
+    "author": {
+      "login": "heimdall-surge[bot]",
+      "id": 348086818,
+      "node_id": "BOT_kgDOFL9iIg",
+      "avatar_url": "https://avatars.githubusercontent.com/in/5474125?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/heimdall-surge%5Bbot%5D",
+      "html_url": "https://github.com/apps/heimdall-surge",
+      "followers_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "9f7b647d6dd3fb234dfa25d766af82d6efd91913",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/9f7b647d6dd3fb234dfa25d766af82d6efd91913",
+        "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/9f7b647d6dd3fb234dfa25d766af82d6efd91913"
+      }
+    ]
+  },
+  {
+    "sha": "9f7b647d6dd3fb234dfa25d766af82d6efd91913",
+    "node_id": "C_kwDOVlBBDdoAKDlmN2I2NDdkNmRkM2ZiMjM0ZGZhMjVkNzY2YWY4MmQ2ZWZkOTE5MTM",
+    "commit": {
+      "author": {
+        "name": "heimdall-surge[bot]",
+        "email": "348086818+heimdall-surge[bot]@users.noreply.github.com",
+        "date": "2026-11-25T15:00:17Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-25T15:00:17Z"
+      },
+      "message": "Find maturity auctions by NFT id, not only by health\n\ncheckDelinquency clears isActive before it opens the auction, so\ngetCollateralRatio returns 0 and listPositions drops the position. The\nengine never quoted or bought a maturity auction. Every 30s, multicall\ninLiquidation over every NFT id and feed the hits to the buy pass. The\nsweep runs even if the health scan fails, and a failed read leaves the\nlocal record as it was.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "f940ffecf8e8a6f7c5c72d9750dea62ad0596efd",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/trees/f940ffecf8e8a6f7c5c72d9750dea62ad0596efd"
+      },
+      "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/commits/9f7b647d6dd3fb234dfa25d766af82d6efd91913",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBvgBCRC1aQ7uu5UhlAAAyAkQADlyR3Ijd1dH0KLqGru6+JJg\nXxP/BBWcRhkcXnjEaIA/Xk3TMRX1/hkuIB+ZqbVPwEEwQeAqM1AYcmVAHYgoFIyc\nDbLeorKmJ4lsAgcNEM/YRPsxq8wsddaTm+HiWPePSbyrzIKzYFBVSorp0aKxsjcx\nHzyfJzNTSneFSMZPNWm2TN7ikZ8Wdpbeh2yHiQ3RqG1ULr7M65L6AZi1cmVWj23c\nyf033VNTPDnnG7Ero/56fcbMs2UEUkqDZZGeyR1iFL+RsDXAdZoqXhRkvIN9jMgt\nfK38kwYHaKlfCJvGZA0aRTY0nuQSS4Md/ox7UM49Nbr/voZ1GkuzXiR9Sp8DTP54\nWYuTI0X6M7tLwS0uwED/lPd8qmbLt6gch3ouMmeLTmqo7XG+Aj/aLP+FykReCw1x\np4op6aGXPB7OQB3UegWGOVRrMARSce9HyJqJQqW0oZ4nbv5Eka/lrYxJ32lyy1f5\noZI/HKM2UZ51Ii2tMlvV4PqnOpwsimZn6QIwMj2CtQl7veJZ8DDKR+k8AdOGb2EP\nFl2ORKm2wRcV5MuAntdiDrlE6HQQg16ZfT8X0wgmSayj5+NXhAqJhFtnMHvk2AG9\nKv2plSU8DGK40PrkEHkcldQemq6OeiTLlAW9uEkWmXv+TfjMdRCKX7eqS5Pa2y3o\nhlFiLan5P7GPXl7AR1WW\n=X2ZR\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree f940ffecf8e8a6f7c5c72d9750dea62ad0596efd\nparent 7c674b09c5e7afb6573a752ec154c1c11d1f68eb\nauthor heimdall-surge[bot] <348086818+heimdall-surge[bot]@users.noreply.github.com> 1795618817 +0000\ncommitter GitHub <noreply@github.com> 1795618817 +0000\n\nFind maturity auctions by NFT id, not only by health\n\ncheckDelinquency clears isActive before it opens the auction, so\ngetCollateralRatio returns 0 and listPositions drops the position. The\nengine never quoted or bought a maturity auction. Every 30s, multicall\ninLiquidation over every NFT id and feed the hits to the buy pass. The\nsweep runs even if the health scan fails, and a failed read leaves the\nlocal record as it was.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n",
+        "verified_at": "2026-11-25T15:00:18Z"
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/9f7b647d6dd3fb234dfa25d766af82d6efd91913",
+    "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/9f7b647d6dd3fb234dfa25d766af82d6efd91913",
+    "comments_url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/9f7b647d6dd3fb234dfa25d766af82d6efd91913/comments",
+    "author": {
+      "login": "heimdall-surge[bot]",
+      "id": 348086818,
+      "node_id": "BOT_kgDOFL9iIg",
+      "avatar_url": "https://avatars.githubusercontent.com/in/5474125?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/heimdall-surge%5Bbot%5D",
+      "html_url": "https://github.com/apps/heimdall-surge",
+      "followers_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "7c674b09c5e7afb6573a752ec154c1c11d1f68eb",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/7c674b09c5e7afb6573a752ec154c1c11d1f68eb",
+        "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/7c674b09c5e7afb6573a752ec154c1c11d1f68eb"
+      }
+    ]
+  },
+  {
+    "sha": "7c674b09c5e7afb6573a752ec154c1c11d1f68eb",
+    "node_id": "C_kwDOVlBBDdoAKDdjNjc0YjA5YzVlN2FmYjY1NzNhNzUyZWMxNTRjMWMxMWQxZjY4ZWI",
+    "commit": {
+      "author": {
+        "name": "heimdall-surge[bot]",
+        "email": "348086818+heimdall-surge[bot]@users.noreply.github.com",
+        "date": "2026-11-06T11:26:02Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-06T11:26:02Z"
+      },
+      "message": "Merge pull request #2 from surgecredit/docs/security-form\n\nSend vulnerability reports to the website form",
+      "tree": {
+        "sha": "537c0f7719d5e06e236ed9177b62c1e35d2ecdd4",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/trees/537c0f7719d5e06e236ed9177b62c1e35d2ecdd4"
+      },
+      "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/commits/7c674b09c5e7afb6573a752ec154c1c11d1f68eb",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7blKCRC1aQ7uu5UhlAAAURkQAF1w33Cf4btE6BOflbv1j2i0\n1vucA0hXmUUYS4yrsNNKp1kRrauc57XJJQvYxoV2yr9/9eZLMrQo9Lrx39/RKJsd\n6Rqw039P3lmE/n/ZD4DE6wrLM+Vrh84m9QgleDqwI5eVxgB5p3kx6ovCmc3B7RZP\n/OF9eFZmhZslkJ1Bk5Lxilkiy2VFCKUgQbOK5bh0h4aN+DUgvZ1xQjojD3oScOzM\nrxPQHOFM7MPD4feHo1gZBRodGsDQXKiDAVvKqLhQsrjITGijJrBuyLc19VIATHzB\nteq3xqIympiJTrcKKqRhwAnfEhAkkvMKBVmBm0KtgbIU4ZVoF/e0R6brdvV1Ly0q\njtV6SOJ/bq0IgFme/Ke5sxUywjRcSEK9NuBihjK8OIGpSzBqjad9Brw2/XnVCjvd\nEBX+2so9ovm8K3KoY/WZ+/eUhqFQfHqcivNC4gmmha8EmhZt7Z9rM6qXg/trJo98\nngvEEiXaQZfNPbXfbAuhCqnwnZxuJ40S1Xcu0VN1HWBlGWAdGjLbW4NLloLtHwsM\nDfzyEcMHu9bN3S+sL5Pu+5oRpWfbxcDXZGjX9E71y5f75hON7SviZ9jiyiHSL1Nv\n2VNLVcAByS9KjJODF8Vy39OGVyvuNFjrQqN9tNHL0ZM1NCUUth7yl73Pm1mkooy/\nU96+2zyr8uxc5gmlzW+Q\n=fIsX\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 537c0f7719d5e06e236ed9177b62c1e35d2ecdd4\nparent 323439738c43599ef19b989da82128b3d7c98953\nparent d55158446bba6d3168980e9ec45e319c9588c169\nauthor heimdall-surge[bot] <348086818+heimdall-surge[bot]@users.noreply.github.com> 1793964362 +0000\ncommitter GitHub <noreply@github.com> 1793964362 +0000\n\nMerge pull request #2 from surgecredit/docs/security-form\n\nSend vulnerability reports to the website form",
+        "verified_at": "2026-11-06T11:26:02Z"
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/7c674b09c5e7afb6573a752ec154c1c11d1f68eb",
+    "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/7c674b09c5e7afb6573a752ec154c1c11d1f68eb",
+    "comments_url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/7c674b09c5e7afb6573a752ec154c1c11d1f68eb/comments",
+    "author": {
+      "login": "heimdall-surge[bot]",
+      "id": 348086818,
+      "node_id": "BOT_kgDOFL9iIg",
+      "avatar_url": "https://avatars.githubusercontent.com/in/5474125?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/heimdall-surge%5Bbot%5D",
+      "html_url": "https://github.com/apps/heimdall-surge",
+      "followers_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "323439738c43599ef19b989da82128b3d7c98953",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/323439738c43599ef19b989da82128b3d7c98953",
+        "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/323439738c43599ef19b989da82128b3d7c98953"
+      },
+      {
+        "sha": "d55158446bba6d3168980e9ec45e319c9588c169",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/d55158446bba6d3168980e9ec45e319c9588c169",
+        "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/d55158446bba6d3168980e9ec45e319c9588c169"
+      }
+    ]
+  },
+  {
+    "sha": "d55158446bba6d3168980e9ec45e319c9588c169",
+    "node_id": "C_kwDOVlBBDdoAKGQ1NTE1ODQ0NmJiYTZkMzE2ODk4MGU5ZWM0NWUzMTljOTU4OGMxNjk",
+    "commit": {
+      "author": {
+        "name": "heimdall-surge[bot]",
+        "email": "348086818+heimdall-surge[bot]@users.noreply.github.com",
+        "date": "2026-11-06T11:09:51Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-06T11:09:51Z"
+      },
+      "message": "Send vulnerability reports to the website form",
+      "tree": {
+        "sha": "537c0f7719d5e06e236ed9177b62c1e35d2ecdd4",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/trees/537c0f7719d5e06e236ed9177b62c1e35d2ecdd4"
+      },
+      "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/commits/d55158446bba6d3168980e9ec45e319c9588c169",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7bV/CRC1aQ7uu5UhlAAAhIkQAA41n+Ytsh/KC4k8woTcuphT\nGbxitSpuu//ZNNhBJZL1TCHjEAKEQuYDp7C690PypqrJ1d9mfhOXGZvV+jszEutU\nhTG3Z4HEPIJOoMHpUgHDC8QURcx6t0ANrjjEzl7iDjsgXMch83VzSi7efjZ+DJPT\nCal40MoO0yN02zt0/Rf8pOGe7hE//+SCf15ngdNfO3yoSr0jDrf9KX7d+KevfZ1O\nDo9DGqnshIzbR3JsaG6RxkCdOQnsH0n0ylLvnhDMuaGazkLQYd7eXwsZCO0USiZW\nDezPqHZcTBtShfD/o7bsF2F5yZ50in+nFkgP1iNogWJIr2Bft9qf2j6lX7HFzF3h\n69KCtq0XrSPeAz1U4r4DlPKTtxIVyfHg2qkKmxO6z4iynI2DEo2WNFY0pc/rJRkr\n6EbsWkvq7X1/ohThwEnfbE4ewNF0qlAlg1PFjykiKqRFuLHnAj5l973hrtiVxp2f\n9UzeWqtXB2jEx1IMf5cllbdQWjnT/BGzDsT5HV2CP6PQBo4oef1snWsHIdAirDUM\n3cs9ZhxARvM1j+IULGDDGpJVKO1YIfkp+BlIz0O6AhQ816nItPQng/Os3hvXTVgi\nZJpHf2cirHerLvjaMyF45Z9lNjB55vIL7iLpSKgxu+ubpj65z/4ugqlrU3mCVZrW\nOOVllxFTLg6tr5hJI8cK\n=tNTT\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 537c0f7719d5e06e236ed9177b62c1e35d2ecdd4\nparent 323439738c43599ef19b989da82128b3d7c98953\nauthor heimdall-surge[bot] <348086818+heimdall-surge[bot]@users.noreply.github.com> 1793963391 +0000\ncommitter GitHub <noreply@github.com> 1793963391 +0000\n\nSend vulnerability reports to the website form",
+        "verified_at": "2026-11-06T11:09:51Z"
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/d55158446bba6d3168980e9ec45e319c9588c169",
+    "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/d55158446bba6d3168980e9ec45e319c9588c169",
+    "comments_url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/d55158446bba6d3168980e9ec45e319c9588c169/comments",
+    "author": {
+      "login": "heimdall-surge[bot]",
+      "id": 348086818,
+      "node_id": "BOT_kgDOFL9iIg",
+      "avatar_url": "https://avatars.githubusercontent.com/in/5474125?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/heimdall-surge%5Bbot%5D",
+      "html_url": "https://github.com/apps/heimdall-surge",
+      "followers_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "323439738c43599ef19b989da82128b3d7c98953",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/323439738c43599ef19b989da82128b3d7c98953",
+        "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/323439738c43599ef19b989da82128b3d7c98953"
+      }
+    ]
+  },
+  {
+    "sha": "323439738c43599ef19b989da82128b3d7c98953",
+    "node_id": "C_kwDOVlBBDdoAKDMyMzQzOTczOGM0MzU5OWVmMTliOTg5ZGE4MjEyOGIzZDdjOTg5NTM",
+    "commit": {
+      "author": {
+        "name": "heimdall-surge[bot]",
+        "email": "348086818+heimdall-surge[bot]@users.noreply.github.com",
+        "date": "2026-11-06T10:53:07Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-06T10:53:07Z"
+      },
+      "message": "Merge pull request #1 from surgecredit/docs/contributing-known-limits\n\nAdd contributing guide and known limitations",
+      "tree": {
+        "sha": "b03c988f4068c758c3167016d791b9e1dcc05176",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/trees/b03c988f4068c758c3167016d791b9e1dcc05176"
+      },
+      "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/commits/323439738c43599ef19b989da82128b3d7c98953",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7bGTCRC1aQ7uu5UhlAAAQDUQADTlOcFNR+KNfrM/jCKXwBiI\noq4BupencKqrhhGJecnLHAxtPh2o1HZejyxmORModd/pRrn+uIoFvUcLvK6cf8qO\nKswU4i7mwLNmhHEgEP0UY25bc/tzUJMED5jv8h+0OsvF/APcC7xVaEV78camBgI9\nZjkIkUHmON3dY4R9iVRauVeVa+mjOhgDCkzOU0Dl2Ibdc5NiHey0FN7V2rN37hum\nCH6YeMG0XJs2tU9ple2CtRbKR/pW531YvtzTPH2kY3EABADhn68lTvoFlDZ5vxm2\noIhXZe0uT5RXwyoHv4mR3SdXKmzrbOGoFfHjfkdDyUdvIom8w8UCayLa5HxbzW4L\nfAjHuk03xXI2y6y8TKczWCjXcfEtYDFwoJ0rRnon/5zj8+TBXKNrjGqOMkxCo8SQ\nxDe4JBeTJsZJwdBqNiO1WVX9G83MS/qh4QO6PEmp9Qgt3ylbXQ82RQoOPt/yZQko\nYPcTOJws2RjbsXPGNmrq3/3uyqJ3ZZoFQZ3coeJMGB0AHb/VeDKXfT3wgesdafal\nC9Qs8KQLZ434ZemMk1IFQt7nNmSLiruEzL3nDvMqWS8xBELqUv1bYC05Uiu7CvG3\nUcZjcC7iiCL2gUiaMcTzGK2xKJnfgDBtaGQdyzXQQnGtsaqsCkn8RYNycUAZm/Qp\nG9tLGFiMrewHDPqKgq3c\n=OoLK\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree b03c988f4068c758c3167016d791b9e1dcc05176\nparent e0a61d51d9c1e49f443c5912310e08972eb40677\nparent af35c1363b9d63fcbba668857c965c8e42c81b0a\nauthor heimdall-surge[bot] <348086818+heimdall-surge[bot]@users.noreply.github.com> 1793962387 +0000\ncommitter GitHub <noreply@github.com> 1793962387 +0000\n\nMerge pull request #1 from surgecredit/docs/contributing-known-limits\n\nAdd contributing guide and known limitations",
+        "verified_at": "2026-11-06T10:53:07Z"
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/323439738c43599ef19b989da82128b3d7c98953",
+    "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/323439738c43599ef19b989da82128b3d7c98953",
+    "comments_url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/323439738c43599ef19b989da82128b3d7c98953/comments",
+    "author": {
+      "login": "heimdall-surge[bot]",
+      "id": 348086818,
+      "node_id": "BOT_kgDOFL9iIg",
+      "avatar_url": "https://avatars.githubusercontent.com/in/5474125?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/heimdall-surge%5Bbot%5D",
+      "html_url": "https://github.com/apps/heimdall-surge",
+      "followers_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "e0a61d51d9c1e49f443c5912310e08972eb40677",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/e0a61d51d9c1e49f443c5912310e08972eb40677",
+        "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/e0a61d51d9c1e49f443c5912310e08972eb40677"
+      },
+      {
+        "sha": "af35c1363b9d63fcbba668857c965c8e42c81b0a",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/af35c1363b9d63fcbba668857c965c8e42c81b0a",
+        "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/af35c1363b9d63fcbba668857c965c8e42c81b0a"
+      }
+    ]
+  },
+  {
+    "sha": "af35c1363b9d63fcbba668857c965c8e42c81b0a",
+    "node_id": "C_kwDOVlBBDdoAKGFmMzVjMTM2M2I5ZDYzZmNiYmE2Njg4NTdjOTY1YzhlNDJjODFiMGE",
+    "commit": {
+      "author": {
+        "name": "heimdall-surge[bot]",
+        "email": "348086818+heimdall-surge[bot]@users.noreply.github.com",
+        "date": "2026-11-06T10:50:12Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-06T10:50:12Z"
+      },
+      "message": "Add contributing guide and known limitations",
+      "tree": {
+        "sha": "b03c988f4068c758c3167016d791b9e1dcc05176",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/trees/b03c988f4068c758c3167016d791b9e1dcc05176"
+      },
+      "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/commits/af35c1363b9d63fcbba668857c965c8e42c81b0a",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7bDkCRC1aQ7uu5UhlAAAWMMQADRO00pj1ONWls7wKmoAb8x8\nmzADCYl9jBj1o2UvE8NI3hhWj0qOgOJuH4TE6xd92ec7gqYU67PX86Ce9Km2RjaY\n/wffJqmeiZQLGgjQqsWZa5zHWT+KkU38CVVBcuL2TzN92s6bQDhVhMRXPlmof2Jd\nThYWeb5z+RUjmJMqD6BxczFWKm/rq84+EAxKyfaCoeBoGdpJ+N8CXMfR23fVNnqQ\nDsFrXr/B6Y6ILO1FtaqSX8PRMPnBRIKiZXRgeObkIhGEg18Lj5W7eULmJ9iPak6X\n/6FjOJKrw41MtSqstE6J6k9g/h2ggOWhMqtjOlReigypaGgQyoQx3gQW34C2AsOE\nd58umLH9tk5aAMfSU/cqRW1NEsK664MGWUy7+IMSSQSTcoareIBBwU49npWLBIVq\n5JZSdlBsi2/WxuP+vJ7lS2obm5JhFPAADH5g1zViHVok25kGUerkEnNZOvq/qgtf\nBe+UWb1s7R12uN6vABaj15aQmCEzOQQPvms/ZkWQs9jG7P+1VxcNdWcIfv8evxCt\nGMK/yj2h050vztGj8E2I+aaPknPMkSxnneEm4GWYiFq94iDXNlYy9pTKzReuh9GO\nXQYv2NV3wTBXmKqFduvyaX+JTLcPcRt+JjF21hAMuow+kPYo2jLfy15VtU+zZaG5\nj62AhEC0ntmDwc1mEdxb\n=Ujxp\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree b03c988f4068c758c3167016d791b9e1dcc05176\nparent e0a61d51d9c1e49f443c5912310e08972eb40677\nauthor heimdall-surge[bot] <348086818+heimdall-surge[bot]@users.noreply.github.com> 1793962212 +0000\ncommitter GitHub <noreply@github.com> 1793962212 +0000\n\nAdd contributing guide and known limitations",
+        "verified_at": "2026-11-06T10:50:13Z"
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/af35c1363b9d63fcbba668857c965c8e42c81b0a",
+    "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/af35c1363b9d63fcbba668857c965c8e42c81b0a",
+    "comments_url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/af35c1363b9d63fcbba668857c965c8e42c81b0a/comments",
+    "author": {
+      "login": "heimdall-surge[bot]",
+      "id": 348086818,
+      "node_id": "BOT_kgDOFL9iIg",
+      "avatar_url": "https://avatars.githubusercontent.com/in/5474125?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/heimdall-surge%5Bbot%5D",
+      "html_url": "https://github.com/apps/heimdall-surge",
+      "followers_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "e0a61d51d9c1e49f443c5912310e08972eb40677",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/e0a61d51d9c1e49f443c5912310e08972eb40677",
+        "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/e0a61d51d9c1e49f443c5912310e08972eb40677"
+      }
+    ]
+  },
+  {
+    "sha": "e0a61d51d9c1e49f443c5912310e08972eb40677",
+    "node_id": "C_kwDOVlBBDdoAKGUwYTYxZDUxZDljMWU0OWY0NDNjNTkxMjMxMGUwODk3MmViNDA2Nzc",
+    "commit": {
+      "author": {
+        "name": "heimdall-surge[bot]",
+        "email": "348086818+heimdall-surge[bot]@users.noreply.github.com",
+        "date": "2026-11-06T10:26:35Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-06T10:26:35Z"
+      },
+      "message": "Node security minimum, AGENTS.md, plain wording\n\nRequire Node 22.23.4+ or 24.22.1+ (18 and 20 are end-of-life). Add\nAGENTS.md and CLAUDE.md for coding agents. Replace em dashes in docs and\ncomments.",
+      "tree": {
+        "sha": "a353aec9bdaf6560bbf6632e991d59966d1aff16",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/trees/a353aec9bdaf6560bbf6632e991d59966d1aff16"
+      },
+      "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/commits/e0a61d51d9c1e49f443c5912310e08972eb40677",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7atbCRC1aQ7uu5UhlAAAeKUQAJiuT+aglMn0oojQYy7WBYCY\n49VMO9ldzuvVzA5SX7kZzNFrMz71On1g5nSUnAYqPm+NVtLloJViMyO7o+ZOykc1\nbnQBYjhhZKEY+a6gW+yE9smsVteXsB0YXUCEXaCrjAqzsQnM2FNEJVdjYotrlxot\nQ1LbDbyk9JSbG1S9KZ9CtGThrOva5tTvBISlOeFDsGdDH8VQyWG0eTdsGVG6+v3G\n98iJGKG0a/XFqrp1DlzRzSXDAquj0pnMvtmY8JdTp3v3/TTN7uwH57/7khLjixks\nKwElblWX3YG6WkKC9vidZBt2CC5e2jlP/KqRn4m2pt7J0fCGJ9vfQmgjtLTrJhTu\nRbmEkasPzFBsrWiS2x4EpsAPbzA4xYyjnjEpUX9IgxpgfZwZAj464RUIMQPudUXd\no66isIuJnZCY4Ugthtuj9Vn0flo6ucEV07BR6nmFabbkqGSgcUHoj1Tzaju3OmaO\nCPoMbGeAswQEIhK1i6doxuZJexkRFmmNtZHoN69azNSyCHjy1byRkTFcMoCz4w4s\nnGARXL/U0AQJkCDFStrke7SBHKHlO1+kuA1MpSQh2SdpnWGZq33/vJSItUQhCZua\n8vt2NxgmjJeA5r/rsF/k46XHPDIkkZTyipCqFBqNOjEl05raW2bUBxSV4FbLomgX\n/fnXVhwR+F4Rr+LrDZrh\n=Ta7S\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree a353aec9bdaf6560bbf6632e991d59966d1aff16\nparent bc503d71efa4c21a7c7c91fd0e3f46b7ed058f05\nauthor heimdall-surge[bot] <348086818+heimdall-surge[bot]@users.noreply.github.com> 1793960795 +0000\ncommitter GitHub <noreply@github.com> 1793960795 +0000\n\nNode security minimum, AGENTS.md, plain wording\n\nRequire Node 22.23.4+ or 24.22.1+ (18 and 20 are end-of-life). Add\nAGENTS.md and CLAUDE.md for coding agents. Replace em dashes in docs and\ncomments.",
+        "verified_at": "2026-11-06T10:26:35Z"
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/e0a61d51d9c1e49f443c5912310e08972eb40677",
+    "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/e0a61d51d9c1e49f443c5912310e08972eb40677",
+    "comments_url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/e0a61d51d9c1e49f443c5912310e08972eb40677/comments",
+    "author": {
+      "login": "heimdall-surge[bot]",
+      "id": 348086818,
+      "node_id": "BOT_kgDOFL9iIg",
+      "avatar_url": "https://avatars.githubusercontent.com/in/5474125?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/heimdall-surge%5Bbot%5D",
+      "html_url": "https://github.com/apps/heimdall-surge",
+      "followers_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "bc503d71efa4c21a7c7c91fd0e3f46b7ed058f05",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/bc503d71efa4c21a7c7c91fd0e3f46b7ed058f05",
+        "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/bc503d71efa4c21a7c7c91fd0e3f46b7ed058f05"
+      }
+    ]
+  },
+  {
+    "sha": "bc503d71efa4c21a7c7c91fd0e3f46b7ed058f05",
+    "node_id": "C_kwDOVlBBDdoAKGJjNTAzZDcxZWZhNGMyMWE3YzdjOTFmZDBlM2Y0NmI3ZWQwNThmMDU",
+    "commit": {
+      "author": {
+        "name": "heimdall-surge[bot]",
+        "email": "348086818+heimdall-surge[bot]@users.noreply.github.com",
+        "date": "2026-11-06T10:09:12Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-06T10:09:12Z"
+      },
+      "message": "Drop gitignore entries for scripts that are not in this repo",
+      "tree": {
+        "sha": "36418423f7c8a25331bb27b2353fd8a79b81c819",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/trees/36418423f7c8a25331bb27b2353fd8a79b81c819"
+      },
+      "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/commits/bc503d71efa4c21a7c7c91fd0e3f46b7ed058f05",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7adICRC1aQ7uu5UhlAAA+a0QAEPDIP1C5xiAGULGtlNo0xwY\n4lvKXBdtCVcAOYfY3rMpuTnNd/QRHsSJXW3iAO27x04g/PX0HV5Xr5edMwuY+GbK\nkHBu7ISrjWlnXtsVhUvbJI10Bu23+OK0uKoiSf2lIee+3aENeTrltFQvEfTAhxru\nGms/6robw4u9MVMv5cr0gFyYBGdIQ2B0+cQl+rtpKLCyC3r0kI/ncD/3E14Hbp73\nMM2SXQNp5Te62H2tSLf8Fgyg7nPpZrv5a11n3aFOSlVRlfifBvKHv0mpfp49WJ/V\naJCDV577jNDhVlFzWkOTURF18zVShKPXqoxmG516g//rGipQTbSgrwGaPTi4dbkZ\nMjoHeoQS3k04gIv6m9TqNGxqFk4bVMNTh16+BNbPjtRc9j3Lyv+g18DmL65fm70F\nfolDVWlV2V/GMjPST2Zr48Ukjh10zubKEde8baUKVATuu59OSxq65g9+pB/tDlqJ\nZepw1FpqF92hDQTB3Jn6C3UGCRJKQDwPC/zJgrk1JRr5lVPk94XY+6I9o9C2CFR3\nEEqFRUp9oVvoairF82KuJVxhbru02okJEPl5gD3WF3gKS45mAwJq8kXOjCypViYO\nNAJjBuHuaSgagdRnXOftzGU9hW6AK0RhLXx4W1a/7h/mX2cZjqy1UXagjYV75xcJ\nwyFDciWjzmsUNImGSJSo\n=dsEO\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 36418423f7c8a25331bb27b2353fd8a79b81c819\nparent e773db412c0d3f8f797808ee93e5179fe4b610d6\nauthor heimdall-surge[bot] <348086818+heimdall-surge[bot]@users.noreply.github.com> 1793959752 +0000\ncommitter GitHub <noreply@github.com> 1793959752 +0000\n\nDrop gitignore entries for scripts that are not in this repo",
+        "verified_at": "2026-11-06T10:09:13Z"
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/bc503d71efa4c21a7c7c91fd0e3f46b7ed058f05",
+    "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/bc503d71efa4c21a7c7c91fd0e3f46b7ed058f05",
+    "comments_url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/bc503d71efa4c21a7c7c91fd0e3f46b7ed058f05/comments",
+    "author": {
+      "login": "heimdall-surge[bot]",
+      "id": 348086818,
+      "node_id": "BOT_kgDOFL9iIg",
+      "avatar_url": "https://avatars.githubusercontent.com/in/5474125?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/heimdall-surge%5Bbot%5D",
+      "html_url": "https://github.com/apps/heimdall-surge",
+      "followers_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "e773db412c0d3f8f797808ee93e5179fe4b610d6",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/e773db412c0d3f8f797808ee93e5179fe4b610d6",
+        "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/e773db412c0d3f8f797808ee93e5179fe4b610d6"
+      }
+    ]
+  },
+  {
+    "sha": "e773db412c0d3f8f797808ee93e5179fe4b610d6",
+    "node_id": "C_kwDOVlBBDdoAKGU3NzNkYjQxMmMwZDNmOGY3OTc4MDhlZTkzZTUxNzlmZTRiNjEwZDY",
+    "commit": {
+      "author": {
+        "name": "heimdall-surge[bot]",
+        "email": "348086818+heimdall-surge[bot]@users.noreply.github.com",
+        "date": "2026-11-06T10:04:48Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-06T10:04:48Z"
+      },
+      "message": "Surge liquidation engine\n\nKeeper for Surge Credit liquidation auctions on Base: watches position\nhealth, opens auctions with checkHealth and buys them with USDC, directly\nor through the BatchBuyer contract. MIT licensed.",
+      "tree": {
+        "sha": "1c50edb7614becb3e7e264a3e115e5dd78ff6a31",
+        "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/trees/1c50edb7614becb3e7e264a3e115e5dd78ff6a31"
+      },
+      "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/git/commits/e773db412c0d3f8f797808ee93e5179fe4b610d6",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7aZACRC1aQ7uu5UhlAAAdYwQABQaXUnHaoIoTYd0PP8MACKs\nlmroiAHhTKevGq8l6nnChqFXdH88GlSaDeirpVwQc3YWDP/3mA0AV+6eiXPglMTH\n2QRKJeU6KTsSVOp3orBNuj780DJH58z/817sc8Xa/rjBQ5t9aCe396sKura7fEnF\nAmEB+JPA3YGXir/2JogXqzH/O6iCp4A51Aul4ojPLryZd2WMWJzflY9sFV+ENfws\nGj0pAw+J3qsqc0SJnvq/nnkn5gZ5WilBsBPNGTILUenN9fF5Zhz3A++iVgRrkZwc\nuQUP1buZYB8unJMdLfyvZU4Vpsb2WaD4ocFSOe6lnwJ4Z46899HAu0ubT+ScDFt2\nNnTE8fULiv4qeUHEzSOWGmlc5arwTp+xm7aO3iq2C0OyQNSZ0g/yYZ2E1YB1haiV\nV+QQB7Nx8JKVLpT7mrSRuoRMZxcAJWWs3qXjbTvdsPfCxQTswyVE2NkqMyMcxhQI\nSav/IaIJa0clCg5moUXDIPPjZSjnt0I2n+ARlxQdjr6Y4D73fh0Y2osm+kb+5Tk7\nUH3xb65C++TQ6/8acWr9aKJB7f7pafTSpn/DOC+PELUh5lkfXrwqDH5VM7hUoRs5\nuD8U4XUrRrGkxN2GIOav+HzDafDwkgpjsDBsLhN4QCLNptN/5OgUTj1n6XFE9mkH\n8EUynHt4nEKgqikdSwDL\n=+TxD\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 1c50edb7614becb3e7e264a3e115e5dd78ff6a31\nauthor heimdall-surge[bot] <348086818+heimdall-surge[bot]@users.noreply.github.com> 1793959488 +0000\ncommitter GitHub <noreply@github.com> 1793959488 +0000\n\nSurge liquidation engine\n\nKeeper for Surge Credit liquidation auctions on Base: watches position\nhealth, opens auctions with checkHealth and buys them with USDC, directly\nor through the BatchBuyer contract. MIT licensed.",
+        "verified_at": "2026-11-06T10:04:48Z"
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/e773db412c0d3f8f797808ee93e5179fe4b610d6",
+    "html_url": "https://github.com/surgecredit/surge-liquidation-engine/commit/e773db412c0d3f8f797808ee93e5179fe4b610d6",
+    "comments_url": "https://api.github.com/repos/surgecredit/surge-liquidation-engine/commits/e773db412c0d3f8f797808ee93e5179fe4b610d6/comments",
+    "author": {
+      "login": "heimdall-surge[bot]",
+      "id": 348086818,
+      "node_id": "BOT_kgDOFL9iIg",
+      "avatar_url": "https://avatars.githubusercontent.com/in/5474125?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/heimdall-surge%5Bbot%5D",
+      "html_url": "https://github.com/apps/heimdall-surge",
+      "followers_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 0
+cache-control: s-maxage=31536000, immutable
+content-disposition: inline; filename="main.9b06251a.js.map"
+content-type: application/json; charset=utf-8
+date: Fri, 11 Dec 2026 15:18:11 GMT
+etag: "82a1fba6f533394ba6baa487023a61d2"
+last-modified: Fri, 11 Dec 2026 15:18:11 GMT
+server: Vercel
+strict-transport-security: max-age=63072000
+x-vercel-cache: MISS
+x-vercel-id: cle1::h4gwc-1797002290843-12c8049c0de4
+content-length: 12536822
+

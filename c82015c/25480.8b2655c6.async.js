@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkapifox_renderer=self.webpackChunkapifox_renderer||[]).push([["25480"],{871675:function(e,n,i){i.d(n,{provideXmlSerializationContainer:()=>a});async function a(){return{xmlSerializationUtils:async()=>{let e=await Promise.all([i.e("46348"),i.e("81022")]).then(i.bind(i,731085)),n=await i.e("40784").then(i.bind(i,154067));return{...e,...n}}}}}}]);

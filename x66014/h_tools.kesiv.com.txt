@@ -1,0 +1,19 @@
+HTTP/2 200 
+date: Fri, 11 Dec 2026 03:37:58 GMT
+content-type: text/html; charset=utf-8
+alt-svc: h3=":443"; ma=86400
+cache-control: no-store
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-security-policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: same-origin
+set-cookie: vpsc_session=eyJjc3JmIjogInlfS3J5TWJIUy16U3Q4cE5wZjd2NDZDVlRmT2pEazF0dGZBX1pPVGVvTHcifQ==.axtwFg.z4Zco1CXHRUnZMgTwj4xIDoW03Y; path=/; Max-Age=43200; httponly; samesite=strict; secure
+vary: Accept-Encoding
+via: 1.1 Caddy
+x-content-type-options: nosniff
+x-frame-options: DENY
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=rVCzdLR6Gw4yw3ah4e4p8YF12d7oqTotyFgphSKl8nYKhnqT3DYcEh6v2IMCb9q6a4WRiwWZgahy60wf89FkTWeiMp%2B0sGc%2FVxwcuS1I5G0I50%2B6b9RgUcem41P2k33eqyw%3D"}]}
+server: cloudflare
+cf-ray: a68174294c7b8189-LAX
+

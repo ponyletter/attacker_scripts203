@@ -1,0 +1,19 @@
+=== gh cli ===
+/usr/bin/gh
+github.com
+  ✓ Logged in to github.com account ponyletter (/root/.config/gh/hosts.yml)
+  - Active account: true
+  - Git operations protocol: ssh
+  - Token: gho_************************************
+  - Token scopes: 'gist', 'read:org', 'repo'
+=== psbdmp dns ===
+NX
+{"Status":0,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"psbdmp.ws","type":1}],"Authority":[{"name":"psbdmp.ws","type":6,"TTL":913,"data":"art.ns.cloudflare.com. dns.cloudflare.com. 2421997394 10000 2400 604800 1800"}]}
+=== ghhtml rerun ===
+ghhtml rc=2 size=86
+python3: can't open file '/root/osint/ghhtml.py': [Errno 2] No such file or directory
+=== bing control ===
+NO_RESULTS "SP1A27KFY4XERQCCRCARCYD1CC5N7M6688BSYADJ7"
+NO_RESULTS "0x8888888199b2df864bf678259607d6d5ebb4e3ce"
+NO_RESULTS site:pastebin.com "0xfc53bc0a"
+NO_RESULTS site:gist.github.com "SP1A27KFY4XERQ"

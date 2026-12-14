@@ -1,0 +1,5 @@
+# Nmap 7.80 scan initiated Sat Dec 12 00:49:14 2026 as: nmap -sS -Pn -n -p- --max-rate 120 --max-retries 1 --host-timeout 25m -oN /root/dw85574/syn_185.127.230.24.nmap 185.127.230.24
+Nmap scan report for 185.127.230.24
+Host is up.
+Skipping host 185.127.230.24 due to host timeout
+# Nmap done at Sat Dec 12 01:14:14 2026 -- 1 IP address (1 host up) scanned in 1500.56 seconds

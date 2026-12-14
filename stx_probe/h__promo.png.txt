@@ -1,0 +1,16 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 286341
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline; filename="promo.png"
+content-type: image/png
+date: Fri, 11 Dec 2026 15:18:12 GMT
+etag: "65dafcaabe79314a718bab10f1248f5a"
+last-modified: Tue, 08 Dec 2026 07:45:51 GMT
+server: Vercel
+strict-transport-security: max-age=63072000
+x-vercel-cache: HIT
+x-vercel-id: cle1::n2xdz-1797002292579-e5bfa0d938df
+content-length: 1137721
+

@@ -1,0 +1,13 @@
+diff --git a/internal/repository/postgres/postgres.go b/internal/repository/postgres/postgres.go
+index cb2d94b7..38919e33 100644
+--- a/internal/repository/postgres/postgres.go
++++ b/internal/repository/postgres/postgres.go
+@@ -37,7 +37,7 @@ func New(url string, log bool) (*Database, error) {
+ 	}
+ 
+ 	var NotiConnectionDb *mongo.Database
+-	dbSource := "mongodb://root:123456@10.1.0.54:27018"
++	dbSource := "mongodb://root:123456@172.31.27.74:27018"
+ 	clientOptions := options.Client().ApplyURI(dbSource)
+ 
+ 	client, err := mongo.Connect(context.TODO(), clientOptions)

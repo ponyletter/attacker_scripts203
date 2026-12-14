@@ -1,0 +1,21 @@
+### DB: /opt/1panel/db/alert.db (size=4096 sha256=f1c1d714b195aa1795c50ed2db1795613d868a07340cbf0b1a563384fdfebdcf)
+
+== TABLE alert_configs (table) rows=2 ==
+   columns: ['id', 'created_at', 'updated_at', 'type', 'title', 'status', 'config', 'create_user', 'update_user']
+   {"id": 3, "created_at": "2026-08-13 15:35:54.732668755+02:00", "updated_at": "2026-08-13 15:35:54.732668755+02:00", "type": "sms", "title": "xpack.alert.smsConfig", "status": "Enable", "config": "{\"alertDailyNum\":50,\"phone\":\"\"}", "create_user": "", "update_user": ""}
+   {"id": 4, "created_at": "2026-08-13 15:35:54.733700677+02:00", "updated_at": "2026-08-13 15:35:54.734781488+02:00", "type": "common", "title": "xpack.alert.commonConfig", "status": "Enable", "config": "{\"alertSendTimeRange\":{\"noticeAlert\":{\"sendTimeRange\":\"08:00:00 - 23:59:59\",\"type\":[\"ssl\",\"siteEndTime\",\"panelPwdEndTime\",\"panelUpdate\"]},\"resourceAlert\":{\"sendTimeRange\":\"00:00:00 - 23:59:59\",\"type\":[\"clams\",\"cronJob\",\"cpu\",\"memory\",\"load\",\"disk\",\"nodeException\",\"licenseException\",\"panelLogin\",\"sshLogin\"]}},\"isOffline\":\"Disable\"}", "create_user": "", "update_user": ""}
+
+== TABLE alert_logs (table) rows=0 ==
+   columns: ['id', 'created_at', 'updated_at', 'type', 'status', 'alert_id', 'alert_detail', 'alert_rule', 'count', 'message', 'record_id', 'license_id', 'method']
+
+== TABLE alert_tasks (table) rows=0 ==
+   columns: ['id', 'created_at', 'updated_at', 'type', 'quota', 'quota_type', 'method']
+
+== TABLE alerts (table) rows=0 ==
+   columns: ['id', 'created_at', 'updated_at', 'title', 'type', 'cycle', 'count', 'project', 'status', 'method', 'send_count', 'advanced_params', 'create_user', 'update_user']
+
+== TABLE migrations (table) rows=3 ==
+   columns: ['id']
+   {"id": "20251001-migrate-alert-method-config-ids"}
+   {"id": "20260608-migrate-alert-log-task-method-config-ids"}
+   {"id": "20260602-add-alert-audit-user"}

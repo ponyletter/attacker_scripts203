@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkapifox_renderer=self.webpackChunkapifox_renderer||[]).push([["33766"],{340837:function(e,i,n){n.r(i),n.d(i,{defaultOptions:()=>r});let r={failOnInvalidTypes:!1,failOnInvalidFormat:!1,ignoreMissingRefs:!0,enableBigInt:!1,ignoreProperties:[],sortProperties:!0,defaultMinItems:1,defaultMaxItems:3,refDepthMin:1,refDepthMax:1}}}]);

@@ -1,0 +1,42 @@
+### DB: /root/dashboard_remote.db (size=131072 sha256=ee64eeca20c7dd29166e7df125248fed59a7b2d54898609cdc942c45a134e8c2)
+
+== TABLE customer_sessions (table) rows=1 ==
+   columns: ['token', 'customer_id', 'expires_at']
+   {"token": "k0HqiUkrmyKS6WP8MXaAr5rwA1N-bRjs9zS3As2xias", "customer_id": 1, "expires_at": 1793600078.8084815}
+
+== TABLE customers (table) rows=1 ==
+   columns: ['id', 'phone', 'password_hash', 'name', 'profile_json', 'credit_balance', 'is_active', 'created_at']
+   {"id": 1, "phone": "15116672657", "password_hash": "scrypt$NelyvpJqqUfoEkMFIaYiuA==$gDeraZSsjT+yBG18bu0iQOLg+/1WY5a2cB64rdsHGgGnHsr7hFUVDCYjlpOPb7IIwwRmyUOEDxO0zCPehowyqA==", "name": "15116672657", "profile_json": "{}", "credit_balance": 50, "is_active": 1, "created_at": 1791008060.7361593}
+
+== TABLE deliverables (table) rows=0 ==
+   columns: ['id', 'project_id', 'type', 'original_filename', 'storage_key', 'public_url', 'file_size', 'uploaded_at']
+
+== TABLE job_events (table) rows=0 ==
+   columns: ['id', 'job_id', 'ts', 'type', 'payload']
+
+== TABLE jobs (table) rows=0 ==
+   columns: ['id', 'user_id', 'topic', 'category', 'audience', 'duration', 'notes', 'slug', 'project_dir', 'prompt', 'template_version', 'model', 'reasoning_effort', 'codex_session_id', 'pid', 'attempts', 'status', 'stage', 'detail', 'report_json', 'validator_json', 'exit_code', 'error', 'pending_prompt', 'created_at', 'started_at', 'finished_at', 'materials_json', 'r2_json', 'r2_status', 'r2_error', 'publish_json', 'customer_project_id']
+
+== TABLE materials (table) rows=0 ==
+   columns: ['id', 'project_id', 'original_filename', 'stored_filename', 'storage_key', 'file_size', 'mime_type', 'uploaded_at']
+
+== TABLE projects (table) rows=0 ==
+   columns: ['id', 'customer_id', 'title', 'industry', 'video_count', 'notes', 'request_json', 'status', 'credits_charged', 'render_job_id', 'generation_error', 'created_at', 'submitted_at', 'completed_at']
+
+== TABLE redemption_codes (table) rows=0 ==
+   columns: ['id', 'code', 'credits', 'max_uses', 'used_count', 'is_active', 'expires_at', 'created_by', 'created_at', 'note']
+
+== TABLE redemptions (table) rows=0 ==
+   columns: ['id', 'code_id', 'customer_id', 'credits_added', 'redeemed_at']
+
+== TABLE sessions (table) rows=0 ==
+   columns: ['token', 'user_id', 'expires_at']
+
+== TABLE settings (table) rows=0 ==
+   columns: ['key', 'value']
+
+== TABLE users (table) rows=3 ==
+   columns: ['id', 'username', 'password_hash', 'created_at', 'role', 'profile_json']
+   {"id": 1, "username": "rootsugar", "password_hash": "scrypt$UvR0KEZZcOXWzIGSXJw3rQ==$8xursYKflIVAA2I2RGJwCUveihUxKF1l6e90MXe2prkMPawFs+z2/ORi/7TyRiNsPYXZDa+ErEq2Mum8rJmDUg==", "created_at": 1790989482.0500836, "role": "admin", "profile_json": "{\"prefs\": {\"scope\": \"all\"}}"}
+   {"id": 2, "username": "15116672650", "password_hash": "scrypt$UoxxhG1OgvfAhP5643bSmg==$TqknrmxQqpExt91luu0O4nkAtU/S6C0su329dGbGZE+mf0zufdGUqQILoyWxg1lJMZFRaK6Sm4b2LGrKhy/JTw==", "created_at": 1790992540.9070919, "role": "member", "profile_json": null}
+   {"id": 3, "username": "13657468889", "password_hash": "scrypt$emZUJV2PO+8BPu4r0naiVw==$5xpUmewjr+EFtTPjsGc5EnKO4O/TLie90IqFCI0cCDhqr7PjoeUAawRQ8WmTOdFFMe/doju4LBv0Y9WlJh9D5w==", "created_at": 1791001660.6678622, "role": "member", "profile_json": null}

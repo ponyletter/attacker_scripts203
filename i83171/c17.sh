@@ -1,0 +1,3 @@
+H=ubuntu@52.76.109.171
+K=/root/i83171/loyalty.pem
+timeout 40 ssh -i $K -o BatchMode=yes -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o ConnectTimeout=15 $H 'echo "== host"; hostname; id; echo "== home"; ls /home/ubuntu 2>/dev/null | head -30; echo "== docker"; sudo -n docker ps --format "{{.Names}} {{.Image}}" 2>/dev/null | head -20; echo "== search"; sudo -n grep -rIl -E "EOA_CIPHER|be-smartcontract-wallet|smart-wallet" /home /opt /srv /var/www /etc/nginx 2>/dev/null | head -15; echo "== env"; sudo -n grep -rIl "EOA_CIPHER_KEY" /home /opt /srv /var/www 2>/dev/null | head -5' 2>&1 | tail -30

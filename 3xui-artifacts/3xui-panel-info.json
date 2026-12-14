@@ -1,0 +1,16 @@
+{
+  "server": {
+    "host": "xui.tg-cc755.cn",
+    "ip": "107.173.10.79",
+    "ssh_user": "root",
+    "ssh_port": 22,
+    "system": "Ubuntu 20.04 x86_64"
+  },
+  "panel": {
+    "url": "https://web3xui.tg-cc755.cn/1c9541b86f5b58dbbad1829f",
+    "username": "admin_e265ce20",
+    "password": "1a165fd838d07f92d498684ab85b8b94",
+    "port": 15194,
+    "web_base_path": "/1c9541b86f5b58dbbad1829f/"
+  }
+}

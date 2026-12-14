@@ -1,0 +1,16 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 314
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline; filename="asset-manifest.json"
+content-type: application/json; charset=utf-8
+date: Fri, 11 Dec 2026 15:23:23 GMT
+etag: "4148c8af43a7bc1566d0a14f71827cc4"
+last-modified: Fri, 11 Dec 2026 15:18:09 GMT
+server: Vercel
+strict-transport-security: max-age=63072000
+x-vercel-cache: HIT
+x-vercel-id: cle1::9csjx-1797002603496-7189cb005884
+content-length: 13731
+

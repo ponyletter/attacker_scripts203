@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/root/statusrx3/oob8290.py", line 5, in <module>
+    s.bind(('0.0.0.0',8290)); s.listen(50)
+OSError: [Errno 98] Address already in use

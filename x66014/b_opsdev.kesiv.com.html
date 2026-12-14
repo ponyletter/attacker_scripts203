@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Ops Console</title>
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/ops.css?v=1795607980">
+</head>
+<body>
+  <header class="top">
+    <strong class="brand">Ops</strong>
+    <nav id="tabs" class="tabs" hidden></nav>
+    <span class="grow"></span>
+    <button id="lang" type="button" class="ghost">中文</button>
+    <button id="logout" type="button" class="ghost" hidden></button>
+  </header>
+  <main id="view" class="view"></main>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="reauth"><form method="dialog" id="reauth-form"><h3 id="reauth-title">2FA</h3><input id="reauth-code" inputmode="numeric" autocomplete="one-time-code" maxlength="6"><div class="row"><button value="cancel" type="submit" id="reauth-cancel">Cancel</button><button value="ok" class="primary" type="submit" id="reauth-ok">OK</button></div></form></dialog>
+  <script src="/static/js/ops-relay.js?v=1795607980"></script>
+  <script src="/static/js/ops-vm.js?v=1795607980"></script>
+  <script src="/static/js/ops-cards.js?v=1795607980"></script>
+  <script src="/static/js/ops-sms.js?v=1795607980"></script>
+  <script src="/static/js/ops.js?v=1795607980"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a681741f1830446c',t:'MTc5Njk2MDI3Ng=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a681741f1830446c',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

@@ -1,0 +1,32 @@
+MAP 1140
+HIT ('10129', 82143, ['saml-sso', 'samlSso'])
+HIT ('11113', 141591, ['fetchSecrets', 'HASHICORP_VAULT'])
+HIT ('15216', 42420, ['samlSso'])
+PROGRESS 150
+HIT ('25046', 5254, ['samlSso'])
+HIT ('25300', 26838, ['saml-sso', 'samlSso'])
+HIT ('25655', 8206, ['samlSso'])
+HIT ('33794', 320737, ['fetchSecrets', 'HASHICORP_VAULT', '326388:function', 'samlSso'])
+PROGRESS 300
+PROGRESS 450
+HIT ('5013', 23012, ['saml-sso', 'samlSso'])
+HIT ('53957', 56576, ['samlSso'])
+PROGRESS 600
+HIT ('599', 2120673, ['saml-sso'])
+HIT ('67927', 8019, ['saml-sso'])
+HIT ('70195', 7683, ['samlSso'])
+PROGRESS 750
+HIT ('77623', 13701, ['samlSso'])
+HIT ('78203', 612782, ['samlSso'])
+HIT ('81660', 56247, ['samlSso'])
+PROGRESS 900
+HIT ('83229', 11511, ['saml-sso', 'samlSso'])
+HIT ('87206', 20100, ['samlSso'])
+HIT ('8951', 5169, ['samlSso'])
+HIT ('92122', 2093, ['samlSso'])
+HIT ('92165', 16897, ['saml-sso', 'samlSso'])
+PROGRESS 1050
+HIT ('93996', 6609, ['samlSso'])
+HIT ('95019', 12499, ['saml-sso'])
+HIT ('95390', 259891, ['metadataUrl'])
+DONE 1140

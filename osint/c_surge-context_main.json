@@ -1,0 +1,122 @@
+[
+  {
+    "sha": "6d514b937133a5869f734a36098d20785bf80eb7",
+    "node_id": "C_kwDOVhmGgNoAKDZkNTE0YjkzNzEzM2E1ODY5ZjczNGEzNjA5OGQyMDc4NWJmODBlYjc",
+    "commit": {
+      "author": {
+        "name": "Michael Borglin",
+        "email": "enterprise@Michaels-MacBook-Pro-2.local",
+        "date": "2026-11-04T19:14:16Z"
+      },
+      "committer": {
+        "name": "Michael Borglin",
+        "email": "enterprise@Michaels-MacBook-Pro-2.local",
+        "date": "2026-11-04T19:14:16Z"
+      },
+      "message": "docs: BORROW-SDK-PROTOTYPING, the brief for an agent prototyping Surge Borrow in an existing wallet or exchange (installs the surge-borrow skill; signet only, experimental)\n\nCo-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "796988c918a9f3c8787891099a5315eca9bd7161",
+        "url": "https://api.github.com/repos/surgecredit/surge-context/git/trees/796988c918a9f3c8787891099a5315eca9bd7161"
+      },
+      "url": "https://api.github.com/repos/surgecredit/surge-context/git/commits/6d514b937133a5869f734a36098d20785bf80eb7",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/surge-context/commits/6d514b937133a5869f734a36098d20785bf80eb7",
+    "html_url": "https://github.com/surgecredit/surge-context/commit/6d514b937133a5869f734a36098d20785bf80eb7",
+    "comments_url": "https://api.github.com/repos/surgecredit/surge-context/commits/6d514b937133a5869f734a36098d20785bf80eb7/comments",
+    "author": null,
+    "committer": null,
+    "parents": [
+      {
+        "sha": "00304fe6795fc85d3633882370c2044dcfbece16",
+        "url": "https://api.github.com/repos/surgecredit/surge-context/commits/00304fe6795fc85d3633882370c2044dcfbece16",
+        "html_url": "https://github.com/surgecredit/surge-context/commit/00304fe6795fc85d3633882370c2044dcfbece16"
+      }
+    ]
+  },
+  {
+    "sha": "00304fe6795fc85d3633882370c2044dcfbece16",
+    "node_id": "C_kwDOVhmGgNoAKDAwMzA0ZmU2Nzk1ZmM4NWQzNjMzODgyMzcwYzIwNDRkY2ZiZWNlMTY",
+    "commit": {
+      "author": {
+        "name": "Yash Belavadi",
+        "email": "yashu.arc@gmail.com",
+        "date": "2026-11-03T20:06:07Z"
+      },
+      "committer": {
+        "name": "Yash Belavadi",
+        "email": "yashu.arc@gmail.com",
+        "date": "2026-11-03T20:06:07Z"
+      },
+      "message": "Surge public context: infrastructure, LPs, risk framework, regulation",
+      "tree": {
+        "sha": "fd7a7e3e3ddcf814685109ecaa79afef70d6d741",
+        "url": "https://api.github.com/repos/surgecredit/surge-context/git/trees/fd7a7e3e3ddcf814685109ecaa79afef70d6d741"
+      },
+      "url": "https://api.github.com/repos/surgecredit/surge-context/git/commits/00304fe6795fc85d3633882370c2044dcfbece16",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/surge-context/commits/00304fe6795fc85d3633882370c2044dcfbece16",
+    "html_url": "https://github.com/surgecredit/surge-context/commit/00304fe6795fc85d3633882370c2044dcfbece16",
+    "comments_url": "https://api.github.com/repos/surgecredit/surge-context/commits/00304fe6795fc85d3633882370c2044dcfbece16/comments",
+    "author": {
+      "login": "yashuarc",
+      "id": 1325338,
+      "node_id": "MDQ6VXNlcjEzMjUzMzg=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1325338?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yashuarc",
+      "html_url": "https://github.com/yashuarc",
+      "followers_url": "https://api.github.com/users/yashuarc/followers",
+      "following_url": "https://api.github.com/users/yashuarc/following{/other_user}",
+      "gists_url": "https://api.github.com/users/yashuarc/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/yashuarc/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/yashuarc/subscriptions",
+      "organizations_url": "https://api.github.com/users/yashuarc/orgs",
+      "repos_url": "https://api.github.com/users/yashuarc/repos",
+      "events_url": "https://api.github.com/users/yashuarc/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/yashuarc/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "yashuarc",
+      "id": 1325338,
+      "node_id": "MDQ6VXNlcjEzMjUzMzg=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1325338?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/yashuarc",
+      "html_url": "https://github.com/yashuarc",
+      "followers_url": "https://api.github.com/users/yashuarc/followers",
+      "following_url": "https://api.github.com/users/yashuarc/following{/other_user}",
+      "gists_url": "https://api.github.com/users/yashuarc/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/yashuarc/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/yashuarc/subscriptions",
+      "organizations_url": "https://api.github.com/users/yashuarc/orgs",
+      "repos_url": "https://api.github.com/users/yashuarc/repos",
+      "events_url": "https://api.github.com/users/yashuarc/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/yashuarc/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+
+    ]
+  }
+]

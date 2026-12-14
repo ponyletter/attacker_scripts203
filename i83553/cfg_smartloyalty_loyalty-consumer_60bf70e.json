@@ -1,0 +1,63 @@
+{
+ "architecture": "amd64",
+ "config": {
+  "Env": [
+   "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+  ],
+  "Cmd": [
+   "bash"
+  ],
+  "WorkingDir": "/consumer",
+  "Labels": {
+   "git.branch": "staging_v2",
+   "git.commit.author": "\"Viet Cuong\"",
+   "git.commit.message": "\"feat: increase to 10second for delay queue \"",
+   "git.commit.sha": "60bf70ea9feb608d5ae396da15177f271d5cf56d",
+   "git.commit.short": "60bf70e",
+   "git.environment": "develop",
+   "org.opencontainers.image.created": "2026-01-22T14:24:32+07:00",
+   "org.opencontainers.image.revision": "60bf70ea9feb608d5ae396da15177f271d5cf56d",
+   "org.opencontainers.image.source": "https://github.com/cuonglv-smartosc/loyalty-be-mobile",
+   "service": "loyalty-consumer"
+  }
+ },
+ "created": "2026-01-22T07:27:16.129857035Z",
+ "history": [
+  {
+   "created": "2026-01-12T00:00:00Z",
+   "created_by": "# debian.sh --arch 'amd64' out/ 'trixie' '@1768176000'",
+   "comment": "debuerreotype 0.17"
+  },
+  {
+   "created": "2026-01-19T04:31:35.748252119Z",
+   "created_by": "RUN /bin/sh -c apt-get update && apt-get install -y --no-install-recommends ca-certificates     && update-ca-certificates     && rm -rf /var/lib/apt/lists/* # buildkit",
+   "comment": "buildkit.dockerfile.v0"
+  },
+  {
+   "created": "2026-01-22T07:27:16.113845229Z",
+   "created_by": "COPY /go/app/bin/consumer /go/app/config.yml /consumer/ # buildkit",
+   "comment": "buildkit.dockerfile.v0"
+  },
+  {
+   "created": "2026-01-22T07:27:16.122858247Z",
+   "created_by": "COPY /go/app/pkg/notification/resources/smart-wallet-fcm-key.json /consumer/pkg/notification/resources/smart-wallet-fcm-key.json # buildkit",
+   "comment": "buildkit.dockerfile.v0"
+  },
+  {
+   "created": "2026-01-22T07:27:16.129857035Z",
+   "created_by": "WORKDIR /consumer",
+   "comment": "buildkit.dockerfile.v0"
+  }
+ ],
+ "os": "linux",
+ "rootfs": {
+  "type": "layers",
+  "diff_ids": [
+   "sha256:da7213941eca995ecec09e85fe1affcac44194792b48cbacdd3c0d9038bbaf9e",
+   "sha256:d249fdb741c33f588f081ba4d080f708110337c652e2874578d766fe73dc634f",
+   "sha256:286f3ead4a38c7171270fbe7bd2f85a36f2a8dfd5d02c9dee0bba33573b4bcec",
+   "sha256:34f5a696a44e845b3cfc481e6d9abe0599e4b0b1078a4af2fc79685085af8714",
+   "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  ]
+ }
+}

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkapifox_renderer=self.webpackChunkapifox_renderer||[]).push([["44637"],{426636:function(e,n,a){a.r(n),a.d(n,{default:()=>c});var s=a(838e3),r=a(838487),t=a.n(r);function c(e){return(0,s.jsx)("span",{className:t()("solar_outline",e.className),style:{"--content":`"${e.iconName}"`}})}}}]);

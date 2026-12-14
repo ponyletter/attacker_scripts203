@@ -1,0 +1,16 @@
+HTTP/2 200 
+date: Sat, 12 Dec 2026 09:10:30 GMT
+content-type: text/html; charset=UTF-8
+vary: Accept-Encoding
+strict-transport-security: max-age=31536000
+alt-svc: h3=":443"; ma=86400
+vary: Accept-Encoding
+set-cookie: PHPSESSID=md8g1rdqvjgohhtjpgbn3splin; path=/
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+set-cookie: server_name_session=fa2c408a9e58f1da7863d12601ea2cb0; Max-Age=86400; httponly; path=/
+strict-transport-security: max-age=31536000
+alt-svc: quic=":443"; h3=":443"; h3-29=":443"; h3-27=":443";h3-25=":443"; h3-T050=":443"; h3-Q050=":443";h3-Q049=":443";h3-Q048=":443"; h3-Q046=":443"; h3-Q043=":443"
+server: nginx
+

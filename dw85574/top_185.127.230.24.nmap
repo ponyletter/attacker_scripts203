@@ -1,0 +1,6 @@
+# Nmap 7.80 scan initiated Sat Dec 12 00:32:33 2026 as: nmap -sT -Pn -n --top-ports 1000 --max-rate 120 --max-retries 1 -oN /root/dw85574/top_185.127.230.24.nmap 185.127.230.24
+Nmap scan report for 185.127.230.24
+Host is up.
+All 1000 scanned ports on 185.127.230.24 are filtered
+
+# Nmap done at Sat Dec 12 00:35:55 2026 -- 1 IP address (1 host up) scanned in 201.59 seconds

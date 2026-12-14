@@ -1,0 +1,39 @@
+diff --git a/.env b/.env
+index e29ab49..0fd460a 100644
+--- a/.env
++++ b/.env
+@@ -3,27 +3,27 @@ PORT=8080
+ 
+ # Swagger config
+ SWAGGER_SCHEMA=https
+-SWAGGER_HOST=be-sc-wallet.hn.smartosc.com/shopify
++SWAGGER_HOST=sandbox_smart-loyalty_be.hn.smartosc.com/shopify
+ 
+ SHOPIFY_API_KEY=99644f3084786de56660eada16a42eb7
+ SHOPIFY_API_SECRET=c6a464bff243d88c0aef43f587c4d89b
+ SHOPIFY_SCOPES=write_orders,read_orders,read_customers
+-SHOPIFY_APP_URL=https://be-sc-wallet.hn.smartosc.com/shopify
++SHOPIFY_APP_URL=https://sandbox-smart-loyalty-shopify.smartloyalty.work/shopify
+ SHOPIFY_TOKEN=shpua_a94398377d781206e6a0cfe0909c8203
+ 
+ DB_DRIVER=postgres
+-DB_HOST=10.1.0.54
++DB_HOST=172.31.27.74
+ DB_PORT=15432
+ DB_USER=postgres
+ DB_PASSWORD=v8hlDV0yMAHHlIurYupj
+ DB_NAME=golang
+ DB_SSL_MODE=disable
+ 
+-REDIS_HOST=10.1.0.54
++REDIS_HOST=172.31.27.74
+ REDIS_PORT=6379
+ 
+-WALLET_SERVICE_ADDRESS=10.1.0.54
++WALLET_SERVICE_ADDRESS=172.31.27.74
+ WALLET_SERVICE_PORT=8080
+ 
+ X_ECOMMERCE_KEY=X-ECOMMERCE-KEY
+-X_ECOMMERCE_SECRET=X-ECOMMERCE-SECRET
+\ No newline at end of file
++X_ECOMMERCE_SECRET=X-ECOMMERCE-SECRET

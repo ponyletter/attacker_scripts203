@@ -1,0 +1,45 @@
+=== GET /api/web/parties
+[200 9344 ct=application/json]
+{"pagination":{"has_next":true,"next_cursor":1004626859},"parties":[{"id":1004636041,"address":"wallet_1036097ac3c3::12204c89524f2ccea7dfb83dcf1aa6508118f6baddb800020ed45df4f66c189a9f14","hosted_on":"PAR::Cancore-mainnet-1::1220076a94e0a7f0256a32ffab227db7788d8075677d8afcdaa8386df8f2fa659906","multi
+=== GET /api/web/stats
+[200 507027 ct=application/json]
+{"durations":{"get_chain_stat":251297,"get_daily_snapshot":762883,"get_featured_app_count":1832,"get_history":1142,"get_validator_count":2213644,"latest_rounds":62938609,"latest_tx":4463710},"total_cc":"40198385563.8553533846","total_reward":"19049434134.6342402811","cc_price":"0.069","cc_price_prov
+=== GET /api/web/validators
+[200 1379559 ct=application/json]
+{"count":1611,"validators":[{"id":"z__app__prod__property__validator::122016a49a3f5b4525128439e09a929ccd7296a2eb80d2f65409d06fddf2d6fa4e8d","sponsor":"Cumberland-1::12201aa8a23046d5740c9edd58f7e820c83e7f5c58f25551f955f3252d3a04240860","dso":"DSO::1220b1431ef217342db44d516bb9befde802be7d8899637d29089
+=== GET /api/web/network-config
+[404 24 ct=application/json]
+{"message":"Not Found"} 
+=== GET /api/web/plans
+[404 24 ct=application/json]
+{"message":"Not Found"} 
+=== GET /api/web/livez
+[404 24 ct=application/json]
+{"message":"Not Found"} 
+=== GET /api/web/parties/DSO::1220b1431ef217342db44d516bb9befde802be7d8899637d290895fa58880f19accc
+[404 30 ct=application/json]
+{"message":"Party not found"} 
+=== GET /api/web/parties/DSO::1220b1431ef217342db44d516bb9befde802be7d8899637d290895fa58880f19accc/pnl
+[404 30 ct=application/json]
+{"message":"Party not found"} 
+=== GET /api/web/agent-proxy
+[404 24 ct=application/json]
+{"message":"Not Found"} 
+=== GET /api/agent-proxy
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== GET /api/web/search?q=CC
+[200 5300 ct=application/json]
+{"validators":[{"id":"wolfedgelabs-mainnet-2::1220b43e4bb9e423ba07cbcc0f5ef0d4e9ebe5d2623cb277d30e6478b179ee0ca9c3","sponsor":"","dso":"","last_active_at":null,"first_round":0,"last_round":0,"miss_round":0,"version":"","contact":"","metadata_last_update":null,"created_at":"0001-01-01T00:00:00Z","tem
+=== GET /api/web/tokens/list
+[200 2395 ct=application/json]
+{"tokens":[{"name":"CC","logo_url":"/tokens/canton.png","is_cc":true,"price":"0.069","price_provider":"coinmarketcap","activity_count_7r":0,"participant_count":0},{"name":"HECTO","logo_url":"/tokens/hecto.png","is_cc":false,"price_provider":null,"activity_count_7r":0,"participant_count":0},{"name":"
+=== GET /api/web/svs
+[200 29581 ct=application/json]
+{"count":89,"super_validators":[{"id":"Bitgo-mainnetValidator-1::1220339ffe631ef7d0296d957d467186b6693e89b8fa654e9acfaa2b4f53437310ff","sv_id":44,"name":"Bitgo-mainnetValidator-1","url":"","migration_id":0,"available_after":"2026-12-11T07:01:50.503346Z","join_at_round":0,"weight":28667,"hosted_on":"
+=== GET /api/web/realtime/rps
+[200 29718 ct=application/json]
+{"data":[{"timestamp":"2026-12-11T06:59:00Z","tx_count":7},{"timestamp":"2026-12-11T06:59:01Z","tx_count":4},{"timestamp":"2026-12-11T06:59:02Z","tx_count":3},{"timestamp":"2026-12-11T06:59:03Z","tx_count":18},{"timestamp":"2026-12-11T06:59:05Z","tx_count":6},{"timestamp":"2026-12-11T06:59:06Z","tx_
+=== GET /api/web/transfers
+[200 9168 ct=application/json]
+{"pagination":{"has_next":true,"has_previous":false,"next_cursor":4350946920,"previous_cursor":4350947288},"transfers":[{"id":4350947288,"created_at":"2026-12-11T07:08:53.145674Z","round":125362,"amount":5.2057,"sender_address":"rocky-mm_CSOL-MOD-01::12206b61ddfd1191c383591c965e72e45031ff8aa39df994e

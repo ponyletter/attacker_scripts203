@@ -1,0 +1,18 @@
+2026-12-13T02:43:31 GET /self9010 from 127.0.0.1
+  HEADERS: Host: 127.0.0.1:9010 | User-Agent: curl/7.68.0 | Accept: */*
+  BODY: b''
+2026-12-13T02:47:40 GET /selftest90746 from 127.0.0.1
+  HEADERS: Host: 127.0.0.1:9010 | User-Agent: curl/7.68.0 | Accept: */*
+  BODY: b''
+2026-12-13T02:47:50 GET /selftest90746 from 127.0.0.1
+  HEADERS: Host: 127.0.0.1:9010 | User-Agent: curl/7.68.0 | Accept: */*
+  BODY: b''
+2026-12-13T02:48:03 GET /ping_from_container from 82.29.54.153
+  HEADERS: Host: 204.44.67.184:9010 | User-Agent: curl/7.88.1 | Accept: */* | Proxy-Connection: Keep-Alive | Accept-Encoding: gzip
+  BODY: b''
+2026-12-13T02:48:05 GET /ping_via_clash from 82.29.54.153
+  HEADERS: Host: clash.tg-cc755.cn:9010 | User-Agent: curl/7.88.1 | Accept: */* | Proxy-Connection: Keep-Alive | Accept-Encoding: gzip
+  BODY: b''
+2026-12-13T02:48:07 GET /ping_noproxy from 209.248.3.145
+  HEADERS: Host: 204.44.67.184:9010 | User-Agent: curl/7.88.1 | Accept: */*
+  BODY: b''

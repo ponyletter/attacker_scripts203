@@ -1,0 +1,15 @@
+HTTP/2 401 
+access-control-allow-credentials: true
+access-control-allow-headers: Origin, X-Requested-With, Content-Type, Accept, Authorization
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, OPTIONS
+access-control-allow-origin: *
+access-control-max-age: 3600
+alt-svc: h3=":443"; ma=2592000
+content-type: application/json
+date: Fri, 11 Dec 2026 06:46:31 GMT
+referrer-policy: strict-origin-when-cross-origin
+strict-transport-security: max-age=31536000;
+via: 1.1 Caddy
+x-content-type-options: nosniff
+content-length: 43
+

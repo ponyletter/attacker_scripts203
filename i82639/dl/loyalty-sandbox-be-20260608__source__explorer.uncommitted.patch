@@ -1,0 +1,114 @@
+diff --git a/docker-compose/docker-compose.yml b/docker-compose/docker-compose.yml
+index 6e56ac3..4eab48c 100644
+--- a/docker-compose/docker-compose.yml
++++ b/docker-compose/docker-compose.yml
+@@ -6,15 +6,15 @@ services:
+       file: ./services/redis.yml
+       service: redis-db
+ 
+-  # db-init:
+-  #   extends:
+-  #     file: ./services/db.yml
+-  #     service: db-init
++  db-init:
++    extends:
++      file: ./services/db.yml
++      service: db-init
+ 
+   db:
+-    # depends_on:
+-    # db-init:
+-    # condition: service_completed_successfully
++    depends_on:
++      db-init:
++        condition: service_completed_successfully
+     extends:
+       file: ./services/db.yml
+       service: db
+diff --git a/docker-compose/proxy/default.conf.template b/docker-compose/proxy/default.conf.template
+index 20565bf..324d96a 100644
+--- a/docker-compose/proxy/default.conf.template
++++ b/docker-compose/proxy/default.conf.template
+@@ -5,7 +5,7 @@ map $http_upgrade $connection_upgrade {
+ }
+ 
+ server {
+-    listen       80;
++    listen       8088;
+     server_name  localhost;
+     proxy_http_version 1.1;
+ 
+@@ -33,7 +33,7 @@ server {
+     }
+ }
+ server {
+-    listen       8080;
++    listen       8089;
+     server_name  localhost;
+     proxy_http_version 1.1;
+     proxy_hide_header Access-Control-Allow-Origin;
+@@ -45,7 +45,7 @@ server {
+   
+ }
+ server {
+-    listen       8081;
++    listen       8090;
+     server_name  localhost;
+     proxy_http_version 1.1;
+     proxy_hide_header Access-Control-Allow-Origin;
+@@ -56,4 +56,4 @@ server {
+     add_header 'Access-Control-Allow-Headers' 'DNT,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range,Authorization,x-csrf-token' always;
+ 
+    
+-}
+\ No newline at end of file
++}
+diff --git a/docker-compose/proxy/microservices.conf.template b/docker-compose/proxy/microservices.conf.template
+index daeba44..61eb845 100644
+--- a/docker-compose/proxy/microservices.conf.template
++++ b/docker-compose/proxy/microservices.conf.template
+@@ -5,7 +5,7 @@ map $http_upgrade $connection_upgrade {
+ }
+ 
+ server {
+-    listen       8080;
++    listen       8089;
+     server_name  localhost;
+     proxy_http_version 1.1;
+     proxy_hide_header Access-Control-Allow-Origin;
+@@ -17,7 +17,7 @@ server {
+ 
+ }
+ server {
+-    listen       8081;
++    listen       8090;
+     server_name  localhost;
+     proxy_http_version 1.1;
+     proxy_hide_header Access-Control-Allow-Origin;
+@@ -27,4 +27,4 @@ server {
+     add_header 'Access-Control-Allow-Methods' 'PUT, GET, POST, OPTIONS, DELETE, PATCH' always;
+     add_header 'Access-Control-Allow-Headers' 'DNT,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Range,Authorization,x-csrf-token' always;
+ 
+-}
+\ No newline at end of file
++}
+diff --git a/docker-compose/services/nginx.yml b/docker-compose/services/nginx.yml
+index dbc33b4..260ddf8 100644
+--- a/docker-compose/services/nginx.yml
++++ b/docker-compose/services/nginx.yml
+@@ -12,9 +12,9 @@ services:
+       BACK_PROXY_PASS: ${BACK_PROXY_PASS:-http://backend:4000}
+       FRONT_PROXY_PASS: ${FRONT_PROXY_PASS:-http://frontend:3000}
+     ports:
+-      - target: 80
+-        published: 80
+-      - target: 8080
+-        published: 8080
+-      - target: 8081
+-        published: 8081
++      - target: 8088
++        published: 8088
++      - target: 8089
++        published: 8089
++      - target: 8090
++        published: 8090

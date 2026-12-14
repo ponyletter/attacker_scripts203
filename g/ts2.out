@@ -1,0 +1,19 @@
+url https://wallet.looptech.io/create-account
+TEXT >>> Sign Up |  | Already have an account? | Sign In |  | EMAIL ADDRESS | Continue | or | Continue with Google | Continue with Google |  | By signing up, you agree to Terms and Conditions | (opens in a new tab) |  and Privacy Policy | (opens in a new tab)
+controls [{"tag": "A", "type": "", "name": "", "id": "", "txt": "Sign In", "href": "https://wallet.looptech.io/sign-in"}, {"tag": "INPUT", "type": "email", "name": "email", "id": "«r0»", "txt": "", "href": ""}, {"tag": "INPUT", "type": "hidden", "name": "inviteCode", "id": "", "txt": "", "href": ""}, {"tag": "BUTTON", "type": "submit", "name": "", "id": "", "txt": "Continue", "href": ""}, {"tag": "BUTTON", "type": "button", "name": "", "id": "", "txt": "Continue with Google", "href": ""}, {"tag": "INPUT", "type": "hidden", "name": "cf-turnstile-response", "id": "cf-chl-widget-jjbqt_response", "txt": "", "href": ""}, {"tag": "A", "type": "", "name": "", "id": "", "txt": "Terms and Conditions (opens in a new tab", "href": "https://wallet.looptech.io/terms"}, {"tag": "A", "type": "", "name": "", "id": "", "txt": "Privacy Policy (opens in a new tab)", "href": "https://wallet.looptech.io/privacy"}]
+poll 0 {"inputLen": 0, "tsLen": 0, "nf": 1, "cf": 0}
+poll 1 {"inputLen": 0, "tsLen": 0, "nf": 1, "cf": 0}
+poll 2 {"inputLen": 0, "tsLen": 0, "nf": 1, "cf": 0}
+poll 3 {"inputLen": 0, "tsLen": 0, "nf": 1, "cf": 0}
+poll 4 {"inputLen": 0, "tsLen": 0, "nf": 1, "cf": 0}
+poll 5 {"inputLen": 0, "tsLen": 0, "nf": 1, "cf": 0}
+poll 6 {"inputLen": 0, "tsLen": 0, "nf": 1, "cf": 0}
+poll 7 {"inputLen": 0, "tsLen": 0, "nf": 1, "cf": 0}
+poll 8 {"inputLen": 0, "tsLen": 0, "nf": 1, "cf": 0}
+poll 9 {"inputLen": 0, "tsLen": 0, "nf": 1, "cf": 0}
+poll 10 {"inputLen": 0, "tsLen": 0, "nf": 1, "cf": 0}
+poll 11 {"inputLen": 0, "tsLen": 0, "nf": 1, "cf": 0}
+poll 12 {"inputLen": 0, "tsLen": 0, "nf": 1, "cf": 0}
+poll 13 {"inputLen": 0, "tsLen": 0, "nf": 1, "cf": 0}
+shot /root/g/ts2.png
+final text Sign Up |  | Already have an account? | Sign In |  | EMAIL ADDRESS | Continue | or | Continue with Google | Continue with Google |  | By signing up, you agree to Terms and Conditions | (opens in a new tab) |  and Privacy Policy | (opens in a new tab)

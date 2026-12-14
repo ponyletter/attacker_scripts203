@@ -1,0 +1,11 @@
+# Nmap 7.80 scan initiated Sat Dec 12 00:30:06 2026 as: nmap -sT -Pn -n --top-ports 1000 --max-rate 120 --max-retries 1 -oN /root/dw85574/top_185.127.230.20.nmap 185.127.230.20
+Nmap scan report for 185.127.230.20
+Host is up (0.10s latency).
+Not shown: 996 filtered ports
+PORT     STATE  SERVICE
+4001/tcp open   newoak
+4002/tcp open   mlchat-proxy
+9000/tcp open   cslistener
+9001/tcp closed tor-orport
+
+# Nmap done at Sat Dec 12 00:31:00 2026 -- 1 IP address (1 host up) scanned in 54.15 seconds

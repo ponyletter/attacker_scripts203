@@ -1,0 +1,7 @@
+attached https://accounts.google.com/lifecycle/steps/signup/emailsignup?TL=ACai2WA5TqPtH0blcF7XYj40bAmje7no8MzRvtGC0X_6vjVcBKhvpv
+page txt Loading | Use your existing email | Enter the email address you want to use for your Google Account | Email address | You’ll need to confirm that this email belongs to you | Get a Gmail address instead | Next | English (United States) | Help | Privacy | Terms | Use your existing email Enter the email address you want to use for your Google Account
+email input {'x': 918.5, 'y': 326.5}
+email val mn5e9ba20d32@euploading.com
+=== after email url https://accounts.google.com/lifecycle/steps/signup/verifyemail?TL=ACai2WA5TqPtH0blcF7XYj40bAmje7no8MzRvtGC0X_6vjVcBKhvpvkee3kLN8lF
+=== after email txt Loading | Verify your email address | Enter the code we sent to mn5e9ba20d32@euploading.com. Check your spam folder if you don't see an email. | Enter code | Next | Back | English (United States) | Help | Privacy | Terms | Verify your email address
+=== inputs [{"id": "code", "name": "code", "type": "tel", "aria": "Enter code"}]

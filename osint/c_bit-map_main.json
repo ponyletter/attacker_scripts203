@@ -1,0 +1,654 @@
+[
+  {
+    "sha": "c9f01abc4e46bf396b44dbcc9f582d6efb837d87",
+    "node_id": "C_kwDOQLOvRNoAKGM5ZjAxYWJjNGU0NmJmMzk2YjQ0ZGJjYzlmNTgyZDZlZmI4MzdkODc",
+    "commit": {
+      "author": {
+        "name": "heimdall-surge[bot]",
+        "email": "348086818+heimdall-surge[bot]@users.noreply.github.com",
+        "date": "2026-11-09T03:39:56Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-09T03:39:56Z"
+      },
+      "message": "Bump next to 16.4.5 for the October security advisories (#1)\n\nFixes GHSA-xqc2-xf4c-x3h3 (React Server Components RCE), GHSA-2464-fhr4-w9xw\n(image optimization RCE) and GHSA-p3m5-59mp-jv5r (Server Actions DoS).\n\nCo-authored-by: heimdall-surge[bot] <348086818+heimdall-surge[bot]@users.noreply.github.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "716354944f9c5828996e9570461d816c89292c47",
+        "url": "https://api.github.com/repos/surgecredit/bit-map/git/trees/716354944f9c5828996e9570461d816c89292c47"
+      },
+      "url": "https://api.github.com/repos/surgecredit/bit-map/git/commits/c9f01abc4e46bf396b44dbcc9f582d6efb837d87",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq8UCMCRC1aQ7uu5UhlAAAawAQAII772OQr2UJ0snZf7aQXHuV\nKK5RLFQ64C6E0vC2c3ovreum/MVn16Ro5l0WS5u7MEbfzxFbVocG3tmW6sKnut13\nU9m+690RFnY0obJiRGj3RgDUafcYV7ZywmeOd6NvqphEoGEqRQqO3/bg/ORVTy2R\ndeYdycRHy0Zf9ErWq20EZvP7WGn/vXuDv0W30t1KUCX2ssHYqP2KxIE64CN9JlRV\n7MzQ6HuVvaaQ5Rg+uNp31L/bUsKPj6W7afFQtRIjOuWuqSDjA9I3QeOGi8xwFCW4\n+2D7iqLwLY1DT4nUYfRzKij7wUE2gpWzY/b6Iv/b/GWcwJVExrf0/K6pw6pLXrka\n0cmz7pVh/0MMlkLsrx/YZ8G2GLuB/JIwd7Kel18TzbdWCg4dCIzypsGtzo6KNA2D\nv7OAsqSjH5FrtB/h+5Ff5CJFKlTdir0YOJOCfszYn+svIBeuUEwSJZoTFSEJ02pd\nuMvnpir68Da3cMzb2Xi0bf170zAIYq0J8VHkM8OngJBxDYoju9iph3EXkRNif/EI\nwQX1qpsnyV3tr9mTsFx8DzjHeNgKIeb0/kPDS307SzNC6sDv0/FE4cUgu9x8ECjb\nB0Rkh/lXLhDxDxezVldvCGtBPLb+lawaZMq2fN6Pmuvr/bfevOXLct/PmwqiToFR\ndQJuaAU5NzfOB4/an72q\n=AGRb\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 716354944f9c5828996e9570461d816c89292c47\nparent 40c588558cb802ece3f575ab1592c25b661f8525\nauthor heimdall-surge[bot] <348086818+heimdall-surge[bot]@users.noreply.github.com> 1794195596 +0000\ncommitter GitHub <noreply@github.com> 1794195596 +0000\n\nBump next to 16.4.5 for the October security advisories (#1)\n\nFixes GHSA-xqc2-xf4c-x3h3 (React Server Components RCE), GHSA-2464-fhr4-w9xw\n(image optimization RCE) and GHSA-p3m5-59mp-jv5r (Server Actions DoS).\n\nCo-authored-by: heimdall-surge[bot] <348086818+heimdall-surge[bot]@users.noreply.github.com>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+        "verified_at": "2026-11-09T03:39:56Z"
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/bit-map/commits/c9f01abc4e46bf396b44dbcc9f582d6efb837d87",
+    "html_url": "https://github.com/surgecredit/bit-map/commit/c9f01abc4e46bf396b44dbcc9f582d6efb837d87",
+    "comments_url": "https://api.github.com/repos/surgecredit/bit-map/commits/c9f01abc4e46bf396b44dbcc9f582d6efb837d87/comments",
+    "author": {
+      "login": "heimdall-surge[bot]",
+      "id": 348086818,
+      "node_id": "BOT_kgDOFL9iIg",
+      "avatar_url": "https://avatars.githubusercontent.com/in/5474125?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/heimdall-surge%5Bbot%5D",
+      "html_url": "https://github.com/apps/heimdall-surge",
+      "followers_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/followers",
+      "following_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/following{/other_user}",
+      "gists_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/subscriptions",
+      "organizations_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/orgs",
+      "repos_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/repos",
+      "events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/heimdall-surge%5Bbot%5D/received_events",
+      "type": "Bot",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "40c588558cb802ece3f575ab1592c25b661f8525",
+        "url": "https://api.github.com/repos/surgecredit/bit-map/commits/40c588558cb802ece3f575ab1592c25b661f8525",
+        "html_url": "https://github.com/surgecredit/bit-map/commit/40c588558cb802ece3f575ab1592c25b661f8525"
+      }
+    ]
+  },
+  {
+    "sha": "40c588558cb802ece3f575ab1592c25b661f8525",
+    "node_id": "C_kwDOQLOvRNoAKDQwYzU4ODU1OGNiODAyZWNlM2Y1NzVhYjE1OTJjMjViNjYxZjg1MjU",
+    "commit": {
+      "author": {
+        "name": "Punith B M",
+        "email": "punith@designstring.com",
+        "date": "2025-11-02T11:15:15Z"
+      },
+      "committer": {
+        "name": "Punith B M",
+        "email": "punith@designstring.com",
+        "date": "2025-11-02T11:15:15Z"
+      },
+      "message": "fix: mobile compatible",
+      "tree": {
+        "sha": "df2a22141efc0fd9e95f5a2d61433daa15696bb4",
+        "url": "https://api.github.com/repos/surgecredit/bit-map/git/trees/df2a22141efc0fd9e95f5a2d61433daa15696bb4"
+      },
+      "url": "https://api.github.com/repos/surgecredit/bit-map/git/commits/40c588558cb802ece3f575ab1592c25b661f8525",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/bit-map/commits/40c588558cb802ece3f575ab1592c25b661f8525",
+    "html_url": "https://github.com/surgecredit/bit-map/commit/40c588558cb802ece3f575ab1592c25b661f8525",
+    "comments_url": "https://api.github.com/repos/surgecredit/bit-map/commits/40c588558cb802ece3f575ab1592c25b661f8525/comments",
+    "author": {
+      "login": "punithbm",
+      "id": 13044958,
+      "node_id": "MDQ6VXNlcjEzMDQ0OTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13044958?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/punithbm",
+      "html_url": "https://github.com/punithbm",
+      "followers_url": "https://api.github.com/users/punithbm/followers",
+      "following_url": "https://api.github.com/users/punithbm/following{/other_user}",
+      "gists_url": "https://api.github.com/users/punithbm/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/punithbm/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/punithbm/subscriptions",
+      "organizations_url": "https://api.github.com/users/punithbm/orgs",
+      "repos_url": "https://api.github.com/users/punithbm/repos",
+      "events_url": "https://api.github.com/users/punithbm/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/punithbm/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "punithbm",
+      "id": 13044958,
+      "node_id": "MDQ6VXNlcjEzMDQ0OTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13044958?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/punithbm",
+      "html_url": "https://github.com/punithbm",
+      "followers_url": "https://api.github.com/users/punithbm/followers",
+      "following_url": "https://api.github.com/users/punithbm/following{/other_user}",
+      "gists_url": "https://api.github.com/users/punithbm/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/punithbm/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/punithbm/subscriptions",
+      "organizations_url": "https://api.github.com/users/punithbm/orgs",
+      "repos_url": "https://api.github.com/users/punithbm/repos",
+      "events_url": "https://api.github.com/users/punithbm/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/punithbm/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "59e7b138745d34db20758f56c55b79343648d7fb",
+        "url": "https://api.github.com/repos/surgecredit/bit-map/commits/59e7b138745d34db20758f56c55b79343648d7fb",
+        "html_url": "https://github.com/surgecredit/bit-map/commit/59e7b138745d34db20758f56c55b79343648d7fb"
+      }
+    ]
+  },
+  {
+    "sha": "59e7b138745d34db20758f56c55b79343648d7fb",
+    "node_id": "C_kwDOQLOvRNoAKDU5ZTdiMTM4NzQ1ZDM0ZGIyMDc1OGY1NmM1NWI3OTM0MzY0OGQ3ZmI",
+    "commit": {
+      "author": {
+        "name": "Punith B M",
+        "email": "punith@designstring.com",
+        "date": "2025-11-02T08:52:26Z"
+      },
+      "committer": {
+        "name": "Punith B M",
+        "email": "punith@designstring.com",
+        "date": "2025-11-02T08:52:26Z"
+      },
+      "message": "fix: logo update",
+      "tree": {
+        "sha": "a67d62ec082a8c03814a12e6243847397d740206",
+        "url": "https://api.github.com/repos/surgecredit/bit-map/git/trees/a67d62ec082a8c03814a12e6243847397d740206"
+      },
+      "url": "https://api.github.com/repos/surgecredit/bit-map/git/commits/59e7b138745d34db20758f56c55b79343648d7fb",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/bit-map/commits/59e7b138745d34db20758f56c55b79343648d7fb",
+    "html_url": "https://github.com/surgecredit/bit-map/commit/59e7b138745d34db20758f56c55b79343648d7fb",
+    "comments_url": "https://api.github.com/repos/surgecredit/bit-map/commits/59e7b138745d34db20758f56c55b79343648d7fb/comments",
+    "author": {
+      "login": "punithbm",
+      "id": 13044958,
+      "node_id": "MDQ6VXNlcjEzMDQ0OTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13044958?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/punithbm",
+      "html_url": "https://github.com/punithbm",
+      "followers_url": "https://api.github.com/users/punithbm/followers",
+      "following_url": "https://api.github.com/users/punithbm/following{/other_user}",
+      "gists_url": "https://api.github.com/users/punithbm/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/punithbm/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/punithbm/subscriptions",
+      "organizations_url": "https://api.github.com/users/punithbm/orgs",
+      "repos_url": "https://api.github.com/users/punithbm/repos",
+      "events_url": "https://api.github.com/users/punithbm/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/punithbm/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "punithbm",
+      "id": 13044958,
+      "node_id": "MDQ6VXNlcjEzMDQ0OTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13044958?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/punithbm",
+      "html_url": "https://github.com/punithbm",
+      "followers_url": "https://api.github.com/users/punithbm/followers",
+      "following_url": "https://api.github.com/users/punithbm/following{/other_user}",
+      "gists_url": "https://api.github.com/users/punithbm/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/punithbm/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/punithbm/subscriptions",
+      "organizations_url": "https://api.github.com/users/punithbm/orgs",
+      "repos_url": "https://api.github.com/users/punithbm/repos",
+      "events_url": "https://api.github.com/users/punithbm/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/punithbm/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "3f955411e4232323ba6eecefb75ef99d95cf9e82",
+        "url": "https://api.github.com/repos/surgecredit/bit-map/commits/3f955411e4232323ba6eecefb75ef99d95cf9e82",
+        "html_url": "https://github.com/surgecredit/bit-map/commit/3f955411e4232323ba6eecefb75ef99d95cf9e82"
+      }
+    ]
+  },
+  {
+    "sha": "3f955411e4232323ba6eecefb75ef99d95cf9e82",
+    "node_id": "C_kwDOQLOvRNoAKDNmOTU1NDExZTQyMzIzMjNiYTZlZWNlZmI3NWVmOTlkOTVjZjllODI",
+    "commit": {
+      "author": {
+        "name": "Punith B M",
+        "email": "punith@designstring.com",
+        "date": "2025-11-02T08:08:48Z"
+      },
+      "committer": {
+        "name": "Punith B M",
+        "email": "punith@designstring.com",
+        "date": "2025-11-02T08:08:48Z"
+      },
+      "message": "fix: logo update",
+      "tree": {
+        "sha": "5142d7679ebec0bb8a4863a48d5cf22e05cc0d71",
+        "url": "https://api.github.com/repos/surgecredit/bit-map/git/trees/5142d7679ebec0bb8a4863a48d5cf22e05cc0d71"
+      },
+      "url": "https://api.github.com/repos/surgecredit/bit-map/git/commits/3f955411e4232323ba6eecefb75ef99d95cf9e82",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/bit-map/commits/3f955411e4232323ba6eecefb75ef99d95cf9e82",
+    "html_url": "https://github.com/surgecredit/bit-map/commit/3f955411e4232323ba6eecefb75ef99d95cf9e82",
+    "comments_url": "https://api.github.com/repos/surgecredit/bit-map/commits/3f955411e4232323ba6eecefb75ef99d95cf9e82/comments",
+    "author": {
+      "login": "punithbm",
+      "id": 13044958,
+      "node_id": "MDQ6VXNlcjEzMDQ0OTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13044958?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/punithbm",
+      "html_url": "https://github.com/punithbm",
+      "followers_url": "https://api.github.com/users/punithbm/followers",
+      "following_url": "https://api.github.com/users/punithbm/following{/other_user}",
+      "gists_url": "https://api.github.com/users/punithbm/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/punithbm/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/punithbm/subscriptions",
+      "organizations_url": "https://api.github.com/users/punithbm/orgs",
+      "repos_url": "https://api.github.com/users/punithbm/repos",
+      "events_url": "https://api.github.com/users/punithbm/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/punithbm/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "punithbm",
+      "id": 13044958,
+      "node_id": "MDQ6VXNlcjEzMDQ0OTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13044958?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/punithbm",
+      "html_url": "https://github.com/punithbm",
+      "followers_url": "https://api.github.com/users/punithbm/followers",
+      "following_url": "https://api.github.com/users/punithbm/following{/other_user}",
+      "gists_url": "https://api.github.com/users/punithbm/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/punithbm/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/punithbm/subscriptions",
+      "organizations_url": "https://api.github.com/users/punithbm/orgs",
+      "repos_url": "https://api.github.com/users/punithbm/repos",
+      "events_url": "https://api.github.com/users/punithbm/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/punithbm/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "10bb4eedbdb545e1982687098ca52e5d725ffc57",
+        "url": "https://api.github.com/repos/surgecredit/bit-map/commits/10bb4eedbdb545e1982687098ca52e5d725ffc57",
+        "html_url": "https://github.com/surgecredit/bit-map/commit/10bb4eedbdb545e1982687098ca52e5d725ffc57"
+      }
+    ]
+  },
+  {
+    "sha": "10bb4eedbdb545e1982687098ca52e5d725ffc57",
+    "node_id": "C_kwDOQLOvRNoAKDEwYmI0ZWVkYmRiNTQ1ZTE5ODI2ODcwOThjYTUyZTVkNzI1ZmZjNTc",
+    "commit": {
+      "author": {
+        "name": "harshavnaik",
+        "email": "harsha@blocktheory.com",
+        "date": "2025-10-31T12:42:26Z"
+      },
+      "committer": {
+        "name": "harshavnaik",
+        "email": "harsha@blocktheory.com",
+        "date": "2025-10-31T12:42:26Z"
+      },
+      "message": "map updated",
+      "tree": {
+        "sha": "f592988a864a480cf2ee3bd78c96ea57156bdb16",
+        "url": "https://api.github.com/repos/surgecredit/bit-map/git/trees/f592988a864a480cf2ee3bd78c96ea57156bdb16"
+      },
+      "url": "https://api.github.com/repos/surgecredit/bit-map/git/commits/10bb4eedbdb545e1982687098ca52e5d725ffc57",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/bit-map/commits/10bb4eedbdb545e1982687098ca52e5d725ffc57",
+    "html_url": "https://github.com/surgecredit/bit-map/commit/10bb4eedbdb545e1982687098ca52e5d725ffc57",
+    "comments_url": "https://api.github.com/repos/surgecredit/bit-map/commits/10bb4eedbdb545e1982687098ca52e5d725ffc57/comments",
+    "author": {
+      "login": "0xharsha",
+      "id": 16958403,
+      "node_id": "MDQ6VXNlcjE2OTU4NDAz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16958403?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/0xharsha",
+      "html_url": "https://github.com/0xharsha",
+      "followers_url": "https://api.github.com/users/0xharsha/followers",
+      "following_url": "https://api.github.com/users/0xharsha/following{/other_user}",
+      "gists_url": "https://api.github.com/users/0xharsha/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/0xharsha/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/0xharsha/subscriptions",
+      "organizations_url": "https://api.github.com/users/0xharsha/orgs",
+      "repos_url": "https://api.github.com/users/0xharsha/repos",
+      "events_url": "https://api.github.com/users/0xharsha/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/0xharsha/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "0xharsha",
+      "id": 16958403,
+      "node_id": "MDQ6VXNlcjE2OTU4NDAz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16958403?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/0xharsha",
+      "html_url": "https://github.com/0xharsha",
+      "followers_url": "https://api.github.com/users/0xharsha/followers",
+      "following_url": "https://api.github.com/users/0xharsha/following{/other_user}",
+      "gists_url": "https://api.github.com/users/0xharsha/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/0xharsha/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/0xharsha/subscriptions",
+      "organizations_url": "https://api.github.com/users/0xharsha/orgs",
+      "repos_url": "https://api.github.com/users/0xharsha/repos",
+      "events_url": "https://api.github.com/users/0xharsha/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/0xharsha/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "1a2b6ba6086f097adb55471b4a90f37ba7e1d8d1",
+        "url": "https://api.github.com/repos/surgecredit/bit-map/commits/1a2b6ba6086f097adb55471b4a90f37ba7e1d8d1",
+        "html_url": "https://github.com/surgecredit/bit-map/commit/1a2b6ba6086f097adb55471b4a90f37ba7e1d8d1"
+      }
+    ]
+  },
+  {
+    "sha": "1a2b6ba6086f097adb55471b4a90f37ba7e1d8d1",
+    "node_id": "C_kwDOQLOvRNoAKDFhMmI2YmE2MDg2ZjA5N2FkYjU1NDcxYjRhOTBmMzdiYTdlMWQ4ZDE",
+    "commit": {
+      "author": {
+        "name": "harshavnaik",
+        "email": "harsha@blocktheory.com",
+        "date": "2025-10-29T10:38:39Z"
+      },
+      "committer": {
+        "name": "harshavnaik",
+        "email": "harsha@blocktheory.com",
+        "date": "2025-10-29T10:38:39Z"
+      },
+      "message": "map issues fixed",
+      "tree": {
+        "sha": "9ce1447697350f26640dca78af477add76dc3409",
+        "url": "https://api.github.com/repos/surgecredit/bit-map/git/trees/9ce1447697350f26640dca78af477add76dc3409"
+      },
+      "url": "https://api.github.com/repos/surgecredit/bit-map/git/commits/1a2b6ba6086f097adb55471b4a90f37ba7e1d8d1",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/bit-map/commits/1a2b6ba6086f097adb55471b4a90f37ba7e1d8d1",
+    "html_url": "https://github.com/surgecredit/bit-map/commit/1a2b6ba6086f097adb55471b4a90f37ba7e1d8d1",
+    "comments_url": "https://api.github.com/repos/surgecredit/bit-map/commits/1a2b6ba6086f097adb55471b4a90f37ba7e1d8d1/comments",
+    "author": {
+      "login": "0xharsha",
+      "id": 16958403,
+      "node_id": "MDQ6VXNlcjE2OTU4NDAz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16958403?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/0xharsha",
+      "html_url": "https://github.com/0xharsha",
+      "followers_url": "https://api.github.com/users/0xharsha/followers",
+      "following_url": "https://api.github.com/users/0xharsha/following{/other_user}",
+      "gists_url": "https://api.github.com/users/0xharsha/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/0xharsha/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/0xharsha/subscriptions",
+      "organizations_url": "https://api.github.com/users/0xharsha/orgs",
+      "repos_url": "https://api.github.com/users/0xharsha/repos",
+      "events_url": "https://api.github.com/users/0xharsha/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/0xharsha/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "0xharsha",
+      "id": 16958403,
+      "node_id": "MDQ6VXNlcjE2OTU4NDAz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16958403?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/0xharsha",
+      "html_url": "https://github.com/0xharsha",
+      "followers_url": "https://api.github.com/users/0xharsha/followers",
+      "following_url": "https://api.github.com/users/0xharsha/following{/other_user}",
+      "gists_url": "https://api.github.com/users/0xharsha/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/0xharsha/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/0xharsha/subscriptions",
+      "organizations_url": "https://api.github.com/users/0xharsha/orgs",
+      "repos_url": "https://api.github.com/users/0xharsha/repos",
+      "events_url": "https://api.github.com/users/0xharsha/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/0xharsha/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "b6602acac926f0fe7b33cd555dc2c2a589744bbb",
+        "url": "https://api.github.com/repos/surgecredit/bit-map/commits/b6602acac926f0fe7b33cd555dc2c2a589744bbb",
+        "html_url": "https://github.com/surgecredit/bit-map/commit/b6602acac926f0fe7b33cd555dc2c2a589744bbb"
+      }
+    ]
+  },
+  {
+    "sha": "b6602acac926f0fe7b33cd555dc2c2a589744bbb",
+    "node_id": "C_kwDOQLOvRNoAKGI2NjAyYWNhYzkyNmYwZmU3YjMzY2Q1NTVkYzJjMmE1ODk3NDRiYmI",
+    "commit": {
+      "author": {
+        "name": "Punith B M",
+        "email": "punith@designstring.com",
+        "date": "2025-10-29T06:32:05Z"
+      },
+      "committer": {
+        "name": "Punith B M",
+        "email": "punith@designstring.com",
+        "date": "2025-10-29T06:32:05Z"
+      },
+      "message": "fix: map view integration",
+      "tree": {
+        "sha": "e4f6ce2af2b4c5e580e37eaf4f34f184c70275dc",
+        "url": "https://api.github.com/repos/surgecredit/bit-map/git/trees/e4f6ce2af2b4c5e580e37eaf4f34f184c70275dc"
+      },
+      "url": "https://api.github.com/repos/surgecredit/bit-map/git/commits/b6602acac926f0fe7b33cd555dc2c2a589744bbb",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/bit-map/commits/b6602acac926f0fe7b33cd555dc2c2a589744bbb",
+    "html_url": "https://github.com/surgecredit/bit-map/commit/b6602acac926f0fe7b33cd555dc2c2a589744bbb",
+    "comments_url": "https://api.github.com/repos/surgecredit/bit-map/commits/b6602acac926f0fe7b33cd555dc2c2a589744bbb/comments",
+    "author": {
+      "login": "punithbm",
+      "id": 13044958,
+      "node_id": "MDQ6VXNlcjEzMDQ0OTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13044958?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/punithbm",
+      "html_url": "https://github.com/punithbm",
+      "followers_url": "https://api.github.com/users/punithbm/followers",
+      "following_url": "https://api.github.com/users/punithbm/following{/other_user}",
+      "gists_url": "https://api.github.com/users/punithbm/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/punithbm/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/punithbm/subscriptions",
+      "organizations_url": "https://api.github.com/users/punithbm/orgs",
+      "repos_url": "https://api.github.com/users/punithbm/repos",
+      "events_url": "https://api.github.com/users/punithbm/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/punithbm/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "punithbm",
+      "id": 13044958,
+      "node_id": "MDQ6VXNlcjEzMDQ0OTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13044958?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/punithbm",
+      "html_url": "https://github.com/punithbm",
+      "followers_url": "https://api.github.com/users/punithbm/followers",
+      "following_url": "https://api.github.com/users/punithbm/following{/other_user}",
+      "gists_url": "https://api.github.com/users/punithbm/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/punithbm/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/punithbm/subscriptions",
+      "organizations_url": "https://api.github.com/users/punithbm/orgs",
+      "repos_url": "https://api.github.com/users/punithbm/repos",
+      "events_url": "https://api.github.com/users/punithbm/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/punithbm/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "92257d72f721e78c18280ae00eeed66c635948b3",
+        "url": "https://api.github.com/repos/surgecredit/bit-map/commits/92257d72f721e78c18280ae00eeed66c635948b3",
+        "html_url": "https://github.com/surgecredit/bit-map/commit/92257d72f721e78c18280ae00eeed66c635948b3"
+      }
+    ]
+  },
+  {
+    "sha": "92257d72f721e78c18280ae00eeed66c635948b3",
+    "node_id": "C_kwDOQLOvRNoAKDkyMjU3ZDcyZjcyMWU3OGMxODI4MGFlMDBlZWVkNjZjNjM1OTQ4YjM",
+    "commit": {
+      "author": {
+        "name": "Punith B M",
+        "email": "punith@designstring.com",
+        "date": "2025-10-23T05:33:10Z"
+      },
+      "committer": {
+        "name": "Punith B M",
+        "email": "punith@designstring.com",
+        "date": "2025-10-23T05:33:10Z"
+      },
+      "message": "feat:initial commit",
+      "tree": {
+        "sha": "2df766a17a2c16f20849c509d66e24c97ca7bf2c",
+        "url": "https://api.github.com/repos/surgecredit/bit-map/git/trees/2df766a17a2c16f20849c509d66e24c97ca7bf2c"
+      },
+      "url": "https://api.github.com/repos/surgecredit/bit-map/git/commits/92257d72f721e78c18280ae00eeed66c635948b3",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/surgecredit/bit-map/commits/92257d72f721e78c18280ae00eeed66c635948b3",
+    "html_url": "https://github.com/surgecredit/bit-map/commit/92257d72f721e78c18280ae00eeed66c635948b3",
+    "comments_url": "https://api.github.com/repos/surgecredit/bit-map/commits/92257d72f721e78c18280ae00eeed66c635948b3/comments",
+    "author": {
+      "login": "punithbm",
+      "id": 13044958,
+      "node_id": "MDQ6VXNlcjEzMDQ0OTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13044958?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/punithbm",
+      "html_url": "https://github.com/punithbm",
+      "followers_url": "https://api.github.com/users/punithbm/followers",
+      "following_url": "https://api.github.com/users/punithbm/following{/other_user}",
+      "gists_url": "https://api.github.com/users/punithbm/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/punithbm/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/punithbm/subscriptions",
+      "organizations_url": "https://api.github.com/users/punithbm/orgs",
+      "repos_url": "https://api.github.com/users/punithbm/repos",
+      "events_url": "https://api.github.com/users/punithbm/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/punithbm/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "punithbm",
+      "id": 13044958,
+      "node_id": "MDQ6VXNlcjEzMDQ0OTU4",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13044958?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/punithbm",
+      "html_url": "https://github.com/punithbm",
+      "followers_url": "https://api.github.com/users/punithbm/followers",
+      "following_url": "https://api.github.com/users/punithbm/following{/other_user}",
+      "gists_url": "https://api.github.com/users/punithbm/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/punithbm/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/punithbm/subscriptions",
+      "organizations_url": "https://api.github.com/users/punithbm/orgs",
+      "repos_url": "https://api.github.com/users/punithbm/repos",
+      "events_url": "https://api.github.com/users/punithbm/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/punithbm/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+
+    ]
+  }
+]

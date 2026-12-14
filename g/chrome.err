@@ -1,0 +1,235 @@
+[1265526:1267477:1212/025817.494982:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Warning: Vulkan shaderUniform*ArrayDynamicIndexing required.
+ - While initializing adapter (backend=BackendType::Vulkan)
+    at InitializeImpl (../../third_party/dawn/src/dawn/native/vulkan/PhysicalDeviceVk.cpp:253)
+
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797073100.639898 1269794 environment.cc:526] Selected adapter: SwiftShader Device (Subzero), arch=swiftshader, vendor=google, backend=Vulkan, adapterType=CPU / Software
+[1269794:1269794:1212/025820.787985:ERROR:services/on_device_model/ml/chrome_ml.cc:101] Terminating On-Device Model Service: Failed creation: Failed to create device:
+Required limit (14336) is greater than the supported limit (8192).
+ - While validating maxTextureDimension2D
+ - While validating required limits
+
+[1265526:1265526:1212/025820.923200:ERROR:services/on_device_model/public/cpp/service_client.cc:37] Unexpected on_device_model service disconnect; reason: 0, description: 
+
+DevTools listening on ws://127.0.0.1:9561/devtools/browser/aa8d8f12-da36-4fe2-9776-7b45e78cd389
+[1270348:1270416:1212/025929.528423:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -100
+[1269758:1269758:1212/030012.068666:ERROR:components/webapps/browser/web_contents/web_app_url_loader.cc:180] Error loading about:blank page took too long to load.
+[1270348:1270416:1212/030021.011702:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -100
+[1212/030032.064397:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030034.964509:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030040.967321:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942ef58000
+[1212/030042.681313:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.727346:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942edfc000
+[1212/030042.989361:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.989489:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942edcd000
+[1212/030042.989591:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.991120:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942ed95000
+[1212/030042.991234:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.991319:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942ebbc000
+[1212/030042.991393:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.991450:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942eb93000
+[1212/030042.991499:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.991539:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942eb5d000
+[1212/030042.991604:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.991650:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942eb02000
+[1212/030042.991714:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.991757:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942ea6e000
+[1212/030042.991820:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.991861:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942ea41000
+[1212/030042.991967:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.992014:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942ea16000
+[1212/030042.992078:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.992120:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e9cf000
+[1212/030042.994612:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.994691:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e8da000
+[1212/030042.994757:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.994796:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e8c4000
+[1212/030042.994855:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.994897:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e78a000
+[1212/030042.994948:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.994993:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e771000
+[1212/030042.995043:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.995084:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e650000
+[1212/030042.995144:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.995209:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e603000
+[1212/030042.995296:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.995348:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e5d7000
+[1212/030042.995410:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.995456:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e486000
+[1212/030042.995513:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.995553:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e481000
+[1212/030042.995643:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.995686:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e47c000
+[1212/030042.995749:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030042.997099:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e474000
+[1212/030043.004097:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.004211:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e465000
+[1212/030043.004788:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.004838:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e430000
+[1212/030043.004887:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.004916:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e40b000
+[1212/030043.004964:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.004992:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942f194000
+[1212/030043.005041:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.005091:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e221000
+[1212/030043.005205:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.005259:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e1ae000
+[1212/030043.005314:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.005351:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e1a2000
+[1212/030043.005406:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.005443:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e19b000
+[1212/030043.005497:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.005538:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e194000
+[1212/030043.005620:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.005674:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e18e000
+[1212/030043.005726:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.005765:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e170000
+[1212/030043.006021:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.006069:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e110000
+[1212/030043.006127:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.006188:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e0e5000
+[1212/030043.006246:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.006286:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e0c8000
+[1212/030043.006346:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.006380:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942e01a000
+[1212/030043.006432:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.006476:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942dfcf000
+[1212/030043.006535:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.006575:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942dfc1000
+[1212/030043.006629:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.006822:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942df9d000
+[1212/030043.007073:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.007162:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942ddd8000
+[1212/030043.007234:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.007309:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942ddd2000
+[1212/030043.007373:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.007419:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942ddc8000
+[1212/030043.007517:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.007718:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942ddb1000
+[1212/030043.007811:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.007844:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942dd95000
+[1212/030043.007885:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.007922:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942dcf4000
+[1212/030043.007974:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.008013:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942dca8000
+[1212/030043.008069:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.008103:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942dbed000
+[1212/030043.008170:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.008220:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942dbb5000
+[1212/030043.008277:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.008321:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942dbb0000
+[1212/030043.008382:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.008426:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942dba1000
+[1212/030043.008481:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.008516:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d997000
+[1212/030043.008569:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.008612:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d97a000
+[1212/030043.008657:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.008696:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d96f000
+[1212/030043.008754:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.008793:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d865000
+[1212/030043.008849:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.008889:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d812000
+[1212/030043.008946:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.008992:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d782000
+[1212/030043.009577:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.009628:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d778000
+[1212/030043.009672:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.009701:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d751000
+[1212/030043.009745:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.009785:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d729000
+[1212/030043.009832:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.009870:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d602000
+[1212/030043.009940:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.009981:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d532000
+[1212/030043.010041:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.010079:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d502000
+[1212/030043.010142:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.010203:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d4fb000
+[1212/030043.010265:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.010305:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d4d9000
+[1212/030043.010358:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.010398:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d3b4000
+[1212/030043.010451:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.010497:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d391000
+[1212/030043.010559:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.010737:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d211000
+[1212/030043.010806:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.010845:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d1fa000
+[1212/030043.011036:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.011075:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d1c1000
+[1212/030043.011112:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.011138:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d189000
+[1212/030043.011202:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.011232:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d102000
+[1212/030043.011295:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.011329:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d0e9000
+[1212/030043.011364:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.011391:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d0e0000
+[1212/030043.011431:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.011462:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d0d5000
+[1212/030043.011510:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.011555:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d0a9000
+[1212/030043.011606:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.011644:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942d084000
+[1212/030043.011694:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.011733:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f942699f000
+[1212/030043.011784:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.011848:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f9425466000
+[1212/030043.011899:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.011947:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f94231bd000
+[1212/030043.011997:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.012048:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f94231b3000
+[1212/030043.012101:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.012145:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f94230e2000
+[1212/030043.099244:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.293378:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f9422d2b000
+[1212/030043.293466:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.293477:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f9422d13000
+[1212/030043.293495:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.293502:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f9422ca9000
+[1212/030043.293517:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.293524:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f9422c94000
+[1212/030043.293538:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.293545:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f94202bc000
+[1212/030043.293559:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.293563:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:542] no module mappings 0x7f9420293000
+[1212/030043.330454:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.330498:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.330514:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.330529:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.330542:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.330555:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.330568:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.335210:ERROR:third_party/crashpad/crashpad/util/linux/ptracer.cc:454] ptrace: No such process (3)
+[1212/030043.353666:ERROR:third_party/crashpad/crashpad/util/linux/ptracer.cc:480] Unexpected registers size 0 != 216
+[1212/030043.353725:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:400] Couldn't initialize main thread.
+[1212/030043.368447:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/030043.368479:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_snapshot_linux.cc:78] Couldn't read exception info
+[1212/030043.446173:ERROR:third_party/crashpad/crashpad/util/linux/scoped_ptrace_attach.cc:45] ptrace: No such process (3)
+[1270348:1270416:1212/030222.394350:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -100
+[1270348:1270416:1212/031015.460876:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -100
+[1270348:1270416:1212/031158.832891:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -101
+[1265526:1267477:1212/031430.780760:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[1265526:1267477:1212/032055.036279:ERROR:google_apis/gcm/engine/registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[1267517:1267629:1212/064413.985198:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -101
+[1265526:1267477:1212/065843.005705:ERROR:google_apis/gcm/engine/connection_factory_impl.cc:435] Failed to connect to MCS endpoint with error -101
+[1265526:1265526:1212/173442.962589:ERROR:content/browser/gpu/gpu_process_host.cc:1130] GPU process exited unexpectedly: exit_code=9
+[1265526:1265526:1212/174750.038345:ERROR:content/browser/gpu/gpu_process_host.cc:1130] GPU process exited unexpectedly: exit_code=9
+[1212/174930.743736:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/174931.530294:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/174931.530387:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/174931.530401:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/174931.530414:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/174931.530446:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/174931.530460:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/174931.530472:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/174931.557335:ERROR:third_party/crashpad/crashpad/util/linux/ptracer.cc:454] ptrace: No such process (3)
+[1212/174931.940350:ERROR:third_party/crashpad/crashpad/util/linux/ptracer.cc:480] Unexpected registers size 0 != 216
+[1212/174931.962643:WARNING:third_party/crashpad/crashpad/snapshot/linux/process_reader_linux.cc:400] Couldn't initialize main thread.
+[1212/174932.168790:ERROR:third_party/crashpad/crashpad/util/process/process_memory.cc:43] short read
+[1212/174932.171377:ERROR:third_party/crashpad/crashpad/snapshot/linux/process_snapshot_linux.cc:78] Couldn't read exception info
+[1212/174932.191948:ERROR:third_party/crashpad/crashpad/util/linux/scoped_ptrace_attach.cc:45] ptrace: No such process (3)
+Killed
+Killed

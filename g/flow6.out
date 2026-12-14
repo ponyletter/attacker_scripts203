@@ -1,0 +1,14 @@
+attached https://accounts.google.com/lifecycle/steps/signup/verifyemail?TL=ACai2WA5TqPtH0blcF7XYj40bAmje7no8MzRvtGC0X_6vjVcBKhvpvkee3kLN8lF
+start txt Loading | Verify your email address | Enter the code we sent to mn5e9ba20d32@euploading.com. Check your spam folder if you don't see an email. | Enter code | Next | Back | English (United States) | Help | Privacy | Terms | Verify your email address
+code input {'x': 918.5, 'y': 377.5}
+code val 278695
+=== STAGE 0 url https://accounts.google.com/lifecycle/steps/signup/password?TL=ACai2WA5TqPtH0blcF7XYj40bAmje7no8MzRvtGC0X_6vjV
+txt Loading | Verify your email address | Enter the code we sent to mn5e9ba20d32@euploading.com. Check your spam folder if you don't see an email. | Enter code | Next | Back | English (United States) | Help | Privacy | Terms | Create a strong password Create a strong password with a mix of letters, numbers and symbols
+inputs [{"id": "code", "name": "code", "type": "tel", "aria": "Enter code", "val": "278695"}, {"id": "c27", "name": "Passwd", "type": "password", "aria": "Password", "val": ""}, {"id": "c28", "name": "PasswdAgain", "type": "password", "aria": "Confirm", "val": ""}, {"id": "", "name": "", "type": "checkbox", "aria": null, "val": "on"}]
+shot /root/g/stage0.png
+filling passwords 2
+=== STAGE 1 url https://accounts.google.com/lifecycle/steps/signup/crossflowverification/initial?TL=ACai2WA5TqPtH0blcF7XYj40bA
+txt Loading | Create a strong password | Create a strong password with a mix of letters, numbers and symbols | Password | Password | Password | Confirm | Confirm | Confirm | Show password | Next | English (United States) | Help | Privacy | Terms | Verify some info before creating an account Google needs to verify some info about your device or phone number before you can continue. This helps keep you and others safe online by preventing abuse from computer programs or bots.
+inputs [{"id": "c27", "name": "Passwd", "type": "password", "aria": "Password", "val": "QtMuperWNZID1!7x"}, {"id": "c28", "name": "PasswdAgain", "type": "password", "aria": "Confirm", "val": "QtMuperWNZID1!7x"}, {"id": "", "name": "", "type": "checkbox", "aria": null, "val": "on"}]
+shot /root/g/stage1.png
+PHONE_GATE

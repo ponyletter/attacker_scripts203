@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="htmx-config" content='{"includeIndicatorStyles": false}'>
+<title>VPS Console</title>
+<link rel="stylesheet" href="/static/app.css?v=77594c5">
+<link rel="icon" href="data:,">
+<script src="/static/htmx.min.js?v=2.0.4" defer></script>
+<script src="/static/app.js?v=77594c5" defer></script>
+</head>
+<body hx-headers='{"X-CSRF-Token": "y_KryMbHS-zSt8pNpf7v46CVTfOjDk1ttfA_ZOTeoLw"}'>
+<header class="top">
+  <a class="brand" href="/">VPS Console</a>
+  <nav class="lang">
+    <a href="/lang/zh?next=/">中文</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <h1>Check a VPS before you deploy</h1>
+  <p class="lead">Test SSH, system, routes to China and blocking in one go, then get a ready prompt for the deploy skill.</p>
+  <a class="btn primary" href="/login">Log in</a>
+</section>
+<section class="cards">
+  <div class="card"><h3>Check</h3><p>Server facts, ports, versions, return routes, GFW blocking, Cloudflare and proxy tests.</p></div>
+  <div class="card"><h3>Prompt</h3><p>Pick protocols and a save location, get a prompt and config for vps-deploy-skill.</p></div>
+  <div class="card"><h3>Convert</h3><p>Turn links and subscriptions into a Mihomo config, share links and QR codes.</p></div>
+</section>
+
+</main>
+<footer class="foot">
+  
+  <span class="muted">v77594c5</span>
+</footer>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a68174294c7b8189',t:'MTc5Njk2MDI3Nw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a68174294c7b8189',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

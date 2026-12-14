@@ -1,0 +1,204 @@
+=== GET / from 82.29.54.153 t=23:44:15
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /?code=probe90095 from 82.29.54.153 t=23:44:22
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== POST /oauth/token from 44.210.223.139 t=23:46:52
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "201", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(201): client_id=oobclient82597&client_secret=oobsecret82597&code=usprobe90095&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== GET /oauth/token?code=0001 from 82.29.54.153 t=23:47:02
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /oauth/token?code=i90095imds from 82.29.54.153 t=23:47:03
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== POST /oauth/token from 34.249.137.142 t=23:47:41
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "204", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(204): client_id=oobclient82911&client_secret=oobsecret82911&code=euprobe90095&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.eu.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== GET /oauth/token?code=i90095imds90095 from 82.29.54.153 t=23:47:51
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /cfg?list=1 from 82.29.54.153 t=23:47:51
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.1 Safari/605.1.15", "Accept-Encoding": "gzip"}
+=== GET /probe-v2-check from 82.29.54.153 t=23:48:18
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /oauth/token?code=d83351_imds from 82.29.54.153 t=23:48:30
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /oauth/token?code=i83212_imds from 82.29.54.153 t=23:48:30
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /oauth/token?code=imds_role from 82.29.54.153 t=23:50:30
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 Edg/156.0.0.0", "Accept-Encoding": "gzip"}
+=== GET /oauth/token?code=creds from 82.29.54.153 t=23:50:31
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET / from 82.29.54.153 t=23:59:03
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /redirhit from 82.29.54.153 t=23:59:56
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /oauth/token?code=test from 82.29.54.153 t=23:59:57
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /redirhit?code=test from 82.29.54.153 t=23:59:57
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0", "Accept-Encoding": "gzip"}
+=== GET /oob82597.json from 82.29.54.153 t=00:01:03
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0", "Accept-Encoding": "gzip"}
+=== GET /status from 82.29.54.153 t=00:01:03
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.1 Safari/605.1.15", "Accept-Encoding": "gzip"}
+=== GET /oauth/token from 82.29.54.153 t=00:01:29
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:159.0) Gecko/20100101 Firefox/159.0", "Accept-Encoding": "gzip"}
+=== GET / from 82.29.54.153 t=00:02:39
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0", "Accept-Encoding": "gzip"}
+=== GET /oob82597/x from 82.29.54.153 t=00:02:46
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET / from 82.29.54.153 t=00:03:01
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /?code=test from 82.29.54.153 t=00:03:09
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /status from 82.29.54.153 t=00:03:09
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0", "Accept-Encoding": "gzip"}
+=== GET /oob82597?code=oob82597 from 82.29.54.153 t=00:03:11
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /?url=http://127.0.0.1:2375/version from 82.29.54.153 t=00:03:17
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0", "Accept-Encoding": "gzip"}
+=== GET /c?code=abc from 82.29.54.153 t=00:03:27
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /__admin from 82.29.54.153 t=00:03:40
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:159.0) Gecko/20100101 Firefox/159.0", "Accept-Encoding": "gzip"}
+=== POST /oauth/token from 44.210.223.139 t=00:07:36
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "194", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(194): client_id=oobclient82597&client_secret=oobsecret82597&code=probe&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== POST /oauth/token from 44.210.223.139 t=00:08:03
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "203", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(203): client_id=oobclient82597&client_secret=oobsecret82597&code=i88213_metrics&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== POST /oauth/token from 44.210.223.139 t=00:08:56
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "208", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(208): client_id=oobclient82597&client_secret=oobsecret82597&code=kube_apiserver_test&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== GET / from 82.29.54.153 t=00:10:46
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /relay?code=https%3A%2F%2Fexample.com%2F from 82.29.54.153 t=00:10:52
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /?code=https%3A%2F%2Fapi.apidog.com%2Fping from 82.29.54.153 t=00:10:53
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0", "Accept-Encoding": "gzip"}
+=== GET /list from 82.29.54.153 t=00:10:54
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:159.0) Gecko/20100101 Firefox/159.0", "Accept-Encoding": "gzip"}
+=== GET /admin from 82.29.54.153 t=00:15:08
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /status from 82.29.54.153 t=00:15:09
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0", "Accept-Encoding": "gzip"}
+=== GET /redirect?url=https%3A%2F%2Fexample.com%2F from 82.29.54.153 t=00:15:09
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 Edg/156.0.0.0", "Accept-Encoding": "gzip"}
+=== GET /go?target=https%3A%2F%2Fexample.com%2F from 82.29.54.153 t=00:15:10
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /cb?code=abc123&state=xyz from 82.29.54.153 t=00:16:20
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET / from 82.29.54.153 t=00:16:59
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0", "Accept-Encoding": "gzip"}
+=== GET / from 82.29.54.153 t=00:19:31
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0", "Accept-Encoding": "gzip"}
+=== POST /oauth/token from 44.210.223.139 t=00:20:01
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "195", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(195): client_id=oobclient82597&client_secret=oobsecret82597&code=probe9&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== GET /oauth/token?code=x from 82.29.54.153 t=00:20:17
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /redirect?url=http://apidog-api-fordoc-svc/ping from 82.29.54.153 t=00:20:18
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== POST /oauth/token from 44.210.223.139 t=00:22:49
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "199", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(199): client_id=oobclient82597&client_secret=oobsecret82597&code=probe90296&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== POST /oauth/token from 44.210.223.139 t=00:22:56
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "332", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(332): client_id=oobclient82597&client_secret=oobsecret82597&code=https%3A%2F%2Fhttpbin.org%2Fredirect-to%3Furl%3Dhttp%3A%2F%2Fprometheus-server.prometheus.svc.cluster.local%3A9090%2Fapi%2Fv1%2Fstatus%2Fconfig&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== POST /oauth/token from 44.210.223.139 t=00:24:54
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "292", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(292): client_id=oobclient82597&client_secret=oobsecret82597&code=https%3A%2F%2Fhttpbin.org%2Fredirect-to%3Furl%3Dhttps%253A%252F%252Fexample.com%2526status_code%253D302&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== POST /oauth/token from 44.210.223.139 t=00:27:04
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "193", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(193): client_id=oobclient82597&client_secret=oobsecret82597&code=test&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== GET /oauth/token from 82.29.54.153 t=00:27:16
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0", "Accept-Encoding": "gzip"}
+=== GET / from 82.29.54.153 t=00:27:16
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== POST /oauth/token from 34.249.137.142 t=00:43:07
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "196", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(196): client_id=oobclient82911&client_secret=oobsecret82911&code=test&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.eu.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== GET /oauth/token from 82.29.54.153 t=00:43:25
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0", "Accept-Encoding": "gzip"}
+=== GET / from 82.29.54.153 t=00:43:56
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /map?code=test&location=http://169.254.169.254/latest/meta-data/iam/security-credentials/apidog-eu-prod-ec2-role from 82.29.54.153 t=00:43:57
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /admin/set?code=test&url=http://169.254.169.254/latest/meta-data/ from 82.29.54.153 t=00:43:58
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.1 Safari/605.1.15", "Accept-Encoding": "gzip"}
+=== GET /oauth/token?code=http://169.254.169.254/ from 82.29.54.153 t=00:45:55
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== POST /oauth/token from 44.210.223.139 t=00:47:58
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "284", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(284): client_id=oobclient82597&client_secret=oobsecret82597&code=http%3A%2F%2Fprometheus-server.prometheus.svc.cluster.local%3A9090%2Fapi%2Fv1%2Fstatus%2Fconfig&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== POST /oauth/token from 44.210.223.139 t=00:48:05
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "276", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(276): client_id=oobclient82597&client_secret=oobsecret82597&code=http%3A%2F%2Fprometheus-server.prometheus.svc.cluster.local%3A9090%2Fapi%2Fv1%2Ftargets&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== GET / from 82.29.54.153 t=00:48:14
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /oauth/token?redirect=http://prometheus-server.prometheus.svc.cluster.local:9090/api/v1/targets from 82.29.54.153 t=00:48:21
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 Edg/156.0.0.0", "Accept-Encoding": "gzip"}
+=== GET /redirect?url=http://example.com from 82.29.54.153 t=00:48:21
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0", "Accept-Encoding": "gzip"}
+=== GET /302?url=http://example.com from 82.29.54.153 t=00:48:31
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0", "Accept-Encoding": "gzip"}
+=== POST /oauth/token from 44.210.223.139 t=00:48:31
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "240", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(240): client_id=oobclient82597&client_secret=oobsecret82597&code=http%3A%2F%2F169.254.169.254%2Flatest%2Fapi%2Ftoken&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== GET /oauth/token?code=http://169.254.169.254/latest/meta-data/ from 82.29.54.153 t=00:54:25
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 Edg/156.0.0.0", "Accept-Encoding": "gzip"}
+=== GET /redirect?url=http://169.254.169.254/latest/meta-data/iam/security-credentials/apidog-eu-prod-ec2-role from 82.29.54.153 t=01:08:51
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0", "Accept-Encoding": "gzip"}
+=== GET / from 85.217.149.61 t=01:11:29
+  H: {"Host": "204.44.67.184:8450", "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)", "Accept": "*/*", "Accept-Encoding": "gzip"}
+=== POST /oauth/token from 44.210.223.139 t=01:31:10
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "199", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(199): client_id=oobclient82597&client_secret=oobsecret82597&code=probe90574&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== GET /redirect?url=http://169.254.169.254/latest/meta-data/ from 82.29.54.153 t=01:31:23
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0", "Accept-Encoding": "gzip"}
+=== POST /oauth/token from 44.210.223.139 t=01:31:24
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "241", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(241): client_id=oobclient82597&client_secret=oobsecret82597&code=http%3A%2F%2F169.254.169.254%2Flatest%2Fmeta-data%2F&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== GET / from 82.29.54.153 t=01:31:51
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36", "Accept-Encoding": "gzip"}
+=== GET /i88213_targets from 82.29.54.153 t=01:32:01
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.1 Safari/605.1.15", "Accept-Encoding": "gzip"}
+=== POST /oauth/token from 44.210.223.139 t=01:32:42
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "203", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(203): client_id=oobclient82597&client_secret=oobsecret82597&code=i90590_targets&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== POST /oauth/token from 44.210.223.139 t=01:34:42
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "201", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(201): client_id=oobclient82597&client_secret=oobsecret82597&code=i90590_probe&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== POST /oauth/token from 44.210.223.139 t=01:47:21
+  H: {"Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded", "User-Agent": "axios/1.20.0", "Content-Length": "201", "Accept-Encoding": "gzip, compress, deflate, br", "Host": "clash.tg-cc755.cn:8450", "Connection": "close"}
+  B(201): client_id=oobclient82597&client_secret=oobsecret82597&code=refresh90665&grant_type=authorization_code&redirect_uri=https%3A%2F%2Fapi.apidog.com%2Fapi%2Fv1%2Fprojects%2Fgit-connections%2Fgitlab-callback
+=== GET /oauth/token?code=test123 from 82.29.54.153 t=01:47:33
+  H: {"Host": "204.44.67.184:8450", "User-Agent": "curl/7.88.1", "Accept": "*/*"}
+=== GET /oauth/token from 82.29.54.153 t=01:47:34
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "curl/7.88.1", "Accept": "*/*"}
+=== POST /oauth/token from 82.29.54.153 t=01:47:43
+  H: {"Host": "204.44.67.184:8450", "User-Agent": "curl/7.88.1", "Accept": "*/*", "Content-Length": "38", "Content-Type": "application/x-www-form-urlencoded"}
+  B(38): code=zzz&grant_type=authorization_code
+=== GET /oauth/token?code=m307 from 82.29.54.153 t=01:47:45
+  H: {"Host": "204.44.67.184:8450", "User-Agent": "curl/7.88.1", "Accept": "*/*"}
+=== GET /oauth/token?code=m303 from 82.29.54.153 t=01:47:47
+  H: {"Host": "204.44.67.184:8450", "User-Agent": "curl/7.88.1", "Accept": "*/*"}
+=== GET /oauth/token?code=r83350_creds from 82.29.54.153 t=01:47:48
+  H: {"Host": "204.44.67.184:8450", "User-Agent": "curl/7.88.1", "Accept": "*/*"}
+=== GET /oauth/token?code=refresh from 82.29.54.153 t=01:47:50
+  H: {"Host": "204.44.67.184:8450", "User-Agent": "curl/7.88.1", "Accept": "*/*"}
+=== GET /t from 209.248.3.145 t=01:56:25
+  H: {"Host": "204.44.67.184:8450", "User-Agent": "curl/7.88.1", "Accept": "*/*"}
+=== GET /z from 204.44.67.184 t=01:56:37
+  H: {"Host": "204.44.67.184:8450", "User-Agent": "curl/7.68.0", "Accept": "*/*"}
+=== GET / from 127.0.0.1 t=02:48:55
+  H: {"Host": "127.0.0.1:8450", "User-Agent": "curl/7.68.0", "Accept": "*/*"}
+=== POST /oauth/token from 127.0.0.1 t=02:48:56
+  H: {"Host": "127.0.0.1:8450", "User-Agent": "curl/7.68.0", "Accept": "*/*", "Content-Length": "3", "Content-Type": "application/x-www-form-urlencoded"}
+  B(3): a=1
+=== GET /set?to=http://169.254.169.254/latest/meta-data/ from 127.0.0.1 t=02:55:09
+  H: {"Host": "127.0.0.1:8450", "User-Agent": "curl/7.68.0", "Accept": "*/*"}
+=== GET /anything from 127.0.0.1 t=02:55:11
+  H: {"Host": "127.0.0.1:8450", "User-Agent": "curl/7.68.0", "Accept": "*/*"}
+=== GET / from 82.29.54.153 t=03:13:29
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "curl/7.88.1", "Accept": "*/*"}
+=== POST /oauth/token from 82.29.54.153 t=03:13:35
+  H: {"Host": "clash.tg-cc755.cn:8450", "User-Agent": "curl/7.88.1", "Accept": "*/*", "Content-Length": "3", "Content-Type": "application/x-www-form-urlencoded"}
+  B(3): x=1

@@ -1,0 +1,39 @@
+proxies:
+- client-fingerprint: chrome
+  name: un0i8tk0v6
+  network: xhttp
+  port: 29648
+  reality-opts:
+    public-key: W2a5OiEo-GuPred5U8RXcFtiYbAjTLargPKbanetjgg
+    short-id: 9ae5b3b9877bb73a
+    support-x25519mlkem768: true
+  server: xui.tg-cc755.cn
+  servername: www.samsung.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 23c87eae-e8ad-4380-9f68-0de279f02637
+  xhttp-opts:
+    host: xui.tg-cc755.cn
+    mode: auto
+    path: /path
+    x-padding-bytes: 100-1000
+- alterId: 0
+  cipher: auto
+  name: Clash-Legacy-VMess
+  network: tcp
+  port: 5001
+  server: xui.tg-cc755.cn
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 23c87eae-e8ad-4380-9f68-0de279f02637
+proxy-groups:
+- name: PROXY
+  proxies:
+  - un0i8tk0v6
+  - Clash-Legacy-VMess
+  - DIRECT
+  type: select
+rules:
+- MATCH,PROXY

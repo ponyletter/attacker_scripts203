@@ -1,0 +1,19 @@
+proxies:
+- alterId: 0
+  cipher: auto
+  name: Clash-Legacy-VMess
+  network: tcp
+  port: 5001
+  server: xui.tg-cc755.cn
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 23c87eae-e8ad-4380-9f68-0de279f02637
+proxy-groups:
+- name: PROXY
+  proxies:
+  - Clash-Legacy-VMess
+  - DIRECT
+  type: select
+rules:
+- MATCH,PROXY

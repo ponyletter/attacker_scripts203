@@ -1,0 +1,8 @@
+HTTP/2 302 
+server: openresty
+date: Sat, 12 Dec 2026 08:12:14 GMT
+content-length: 0
+vary: Origin
+access-control-allow-credentials: true
+location: /help/apidog.html
+

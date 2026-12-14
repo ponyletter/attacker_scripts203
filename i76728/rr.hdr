@@ -1,0 +1,19 @@
+HTTP/2 302 
+date: Fri, 11 Dec 2026 10:44:47 GMT
+content-type: text/html; charset=utf-8
+server: cloudflare
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+vary: Accept-Encoding,User-Agent
+location: /billing/login
+cf-cache-status: DYNAMIC
+set-cookie: WHMCS44HVsKZ63lvH=b1070edcfcb07146298eb73478cd3977; path=/; secure; HttpOnly
+set-cookie: __cflb=02DiuHkg8taermDWKgQXotRuS713gg36pA6SAJTDTv4ha; HttpOnly; SameSite=None; Secure; Path=/; Expires=Sat, 12 Dec 2026 09:44:47 GMT
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+cf-ray: a683e563287dbd06-ORD
+alt-svc: h3=":443"; ma=86400
+

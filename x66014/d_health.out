@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffd60a" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="referrer" content="same-origin" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Kesiv 客思维 — accounts, gift cards &amp; digital services</title>
+    <meta name="description" content="Kesiv 客思维: accounts, gift cards and digital services, delivered fast. 账号 · 卡密 · 数字服务，快速交付。" />
+    <meta property="og:site_name" content="Kesiv" />
+    <meta property="og:title" content="Kesiv 客思维" />
+    <meta property="og:description" content="Accounts, gift cards &amp; digital services — delivered fast" />
+    <script type="module" crossorigin src="/assets/index-C1OuCmkz.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/button-DfEsLjQ5.js">
+    <link rel="modulepreload" crossorigin href="/assets/pinia-Dv0IOlgj.js">
+    <link rel="modulepreload" crossorigin href="/assets/_plugin-vue_export-helper-Bv71Egh6.js">
+    <link rel="modulepreload" crossorigin href="/assets/api-DYcNvC50.js">
+    <link rel="modulepreload" crossorigin href="/assets/types-D8_YCt-B.js">
+    <link rel="modulepreload" crossorigin href="/assets/auth-Cyfzz9br.js">
+    <link rel="modulepreload" crossorigin href="/assets/site-C7dHdlW3.js">
+    <link rel="modulepreload" crossorigin href="/assets/merge-DU0DLXCh.js">
+    <link rel="stylesheet" crossorigin href="/assets/button-Bo9x9X1l.css">
+    <link rel="stylesheet" crossorigin href="/assets/api-Bl74f60W.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-B8CwUbPX.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>Kesiv needs JavaScript. 客思维 需要启用 JavaScript。</noscript>
+  </body>
+</html>

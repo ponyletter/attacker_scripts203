@@ -1,0 +1,37 @@
+{
+ "d_ssl_3": {
+  "http": 200,
+  "dt": 0.8,
+  "error": "getaddrinfo ENOTFOUND 172.18.0.3.sslip.io",
+  "raw": null,
+  "target": "http://172.18.0.3.sslip.io/"
+ },
+ "d_ssl_4": {
+  "http": 200,
+  "dt": 0.9,
+  "error": "getaddrinfo ENOTFOUND 172.18.0.4.sslip.io",
+  "raw": null,
+  "target": "http://172.18.0.4.sslip.io/"
+ },
+ "d_ssl_5": {
+  "http": 200,
+  "dt": 1.1,
+  "error": "getaddrinfo ENOTFOUND 172.18.0.5.sslip.io",
+  "raw": null,
+  "target": "http://172.18.0.5.sslip.io/"
+ },
+ "d_nip": {
+  "http": 200,
+  "dt": 0.9,
+  "error": "getaddrinfo ENOTFOUND 172.18.0.3.nip.io",
+  "raw": null,
+  "target": "http://172.18.0.3.nip.io/"
+ },
+ "d_ctrl": {
+  "http": 200,
+  "dt": 1.0,
+  "error": "getaddrinfo ENOTFOUND foo.172.18.0.3.sslip.io",
+  "raw": null,
+  "target": "http://foo.172.18.0.3.sslip.io/"
+ }
+}

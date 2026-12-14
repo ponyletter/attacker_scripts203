@@ -1,0 +1,8 @@
+# Nmap 7.80 scan initiated Fri Dec 11 23:27:52 2026 as: nmap -sT -Pn -n --max-rate 150 -T3 --max-retries 1 --host-timeout 2400s -p- -oN /root/dw84912/full_185.127.230.22.txt 185.127.230.22
+Nmap scan report for 185.127.230.22
+Host is up (0.10s latency).
+Not shown: 65534 filtered ports
+PORT    STATE SERVICE
+443/tcp open  https
+
+# Nmap done at Fri Dec 11 23:42:31 2026 -- 1 IP address (1 host up) scanned in 878.35 seconds

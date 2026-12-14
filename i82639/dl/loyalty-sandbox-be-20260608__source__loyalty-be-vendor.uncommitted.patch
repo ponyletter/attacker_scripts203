@@ -1,0 +1,228 @@
+diff --git a/.env.example b/.env.example
+index fc37c62..14f75fa 100755
+--- a/.env.example
++++ b/.env.example
+@@ -63,4 +63,4 @@ INDEXER_URL=https://sm-intro.hn.smartosc.com/indexer
+ PAYMENT_ENCRYPTION_KEY=b7Gk2PfM8qYx4LdVw2Zs9RfH1Nj3KhA5
+ 
+ MORALIS_BASE_URL=https://deep-index.moralis.io/api/v2.2
+-MORALIS_API_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub25jZSI6IjFjNTEwYTY4LTg5YTItNDE3ZS05MzQwLTlkM2M1ZTc4ZDY3NCIsIm9yZ0lkIjoiMzg4NjE3IiwidXNlcklkIjoiMzk5MzI2IiwidHlwZUlkIjoiZTU1YzFmN2YtZDEyZC00Y2ZlLThlMzAtYmQwMzc0OWFiOGZlIiwidHlwZSI6IlBST0pFQ1QiLCJpYXQiOjE3MTM0OTk1OTEsImV4cCI6NDg2OTI1OTU5MX0.mPrOob1nWHEoZVdmPGRDplf5726PRL5oNtjz5h6pY8M
+\ No newline at end of file
++MORALIS_API_KEY=eyJhbGciOiJIUzI0NiIsInR5cCI6IkpXVCJ9.eyJub25jZSI6IjFjNTEwYTY4LTg5YTItNDE3ZS05MzQwLTlkM2M1ZTc4ZDY3NCIsIm9yZ0lkIjoiMzg4NjE3IiwidXNlcklkIjoiMzk5MzI2IiwidHlwZUlkIjoiZTU1YzFmN2YtZDEyZC00Y2ZlLThlMzAtYmQwMzc0OWFiOGZlIiwidHlwZSI6IlBST0pFQ1QiLCJpYXQiOjE3MTM0OTk1OTEsImV4cCI6NDg2OTI1OTU5MX0.mPrOob1nWHEoZVdmPGRDplf5726PRL5oNtjz5h6pY8M
+diff --git a/constant/config.go b/constant/config.go
+index d62ac8c..41afdcb 100644
+--- a/constant/config.go
++++ b/constant/config.go
+@@ -85,4 +85,5 @@ const MaxConcurrentJobsDefault = 100
+ 
+ const ChainIdAvax = 1954
+ 
+-const ChainIdLoyaltyTestnet = 9966
+\ No newline at end of file
++const ChainIdLoyaltyTestnet = 2945
++
+diff --git a/internal/module/token/resources/supported_tokens.json b/internal/module/token/resources/supported_tokens.json
+old mode 100755
+new mode 100644
+index 62e5285..b08f0d5
+--- a/internal/module/token/resources/supported_tokens.json
++++ b/internal/module/token/resources/supported_tokens.json
+@@ -1,72 +1,94 @@
+ {
+-    "networks": [
+-      {
+-        "name": "avax",
+-        "id": 1954,
+-        "Tokens": [
+-          {
+-            "address": "0x0000000000000000000000000000000000000000",
+-            "symbol": "AVAX",
+-            "coingeckoId": "avalanche-2",
+-            "decimals": 18,
+-            "image": "https://assets.coingecko.com/coins/images/12559/standard/Avalanche_Circle_RedWhite_Trans.png?1696512369",
+-            "price": 18.58
+-          },
+-          {
+-            "address": "0x707026dC4DE1955061Da0677D135f3DBB4D86c4D",
+-            "symbol": "USDA",
+-            "coingeckoId": "tether",
+-            "decimals": 6,
+-            "image": "https://assets.coingecko.com/coins/images/325/large/Tether.png?1668148663",
+-            "price": 1.001
+-          },
+-          {
+-            "address": "0x34E7C009C5568D6d66E8CcaEaEb17DE819F2d179",
+-            "symbol": "USDB",
+-            "coingeckoId": "tether",
+-            "decimals": 6,
+-            "image": "https://assets.coingecko.com/coins/images/6319/large/USD_Coin_icon.png?1547042389",
+-            "price": 1.001
+-          },
+-          {
+-            "address": "0xBbc2ccB51C6d0e77bFc48f78f786D0360573Cc77",
+-            "symbol": "YT",
+-            "coingeckoId": "tether",
+-            "decimals": 18,
+-            "image": "https://assets-wallet.hn.smartosc.com/images/1718181605987-nft-3.jpg",
+-            "price": 1.001
+-          },
+-          {
+-            "address": "0x1287146b3E4223EE733B9dA14b79066F28BDc01F",
+-            "symbol": "PVP",
+-            "coingeckoId": "tether",
+-            "decimals": 18,
+-            "image": "https://assets-wallet.hn.smartosc.com/images/1721386011151-604px-Star_coin.png",
+-            "price": 1.001
+-          }
+-        ]
+-      },
+-      {
+-        "name": "loyalty-testnet",
+-        "id": 9966,
+-        "Tokens": [
+-          {
+-            "address": "0x0000000000000000000000000000000000000000",
+-            "symbol": "SLB",
+-            "coingeckoId": "xcad-network",
+-            "decimals": 18,
+-            "image": "https://assets.coingecko.com/coins/images/15410/large/woofy.png?1622566328",
+-            "price": 18.58
+-          },
+-          {
+-            "address": "0xE20086346D21A00a7610821159BA4dE4ADEB94EB",
+-            "symbol": "CPT",
+-            "coingeckoId": "xcad-network",
+-            "decimals": 18,
+-            "image": "https://assets-wallet.hn.smartosc.com/images/1721386011151-604px-Star_coin.png",
+-            "price": 18.58
+-          }
+-        ]
+-      }
+-    ]
+-  }
++  "networks": [
++    {
++      "name": "avax",
++      "id": 1954,
++      "Tokens": [
++        {
++          "address": "0x0000000000000000000000000000000000000000",
++          "symbol": "AVAX",
++          "coingeckoId": "avalanche-2",
++          "decimals": 18,
++          "image": "https://assets.coingecko.com/coins/images/12559/standard/Avalanche_Circle_RedWhite_Trans.png?1696512369",
++          "price": 18.58
++        },
++        {
++          "address": "0x707026dC4DE1955061Da0677D135f3DBB4D86c4D",
++          "symbol": "USDA",
++          "coingeckoId": "tether",
++          "decimals": 6,
++          "image": "https://assets.coingecko.com/coins/images/325/large/Tether.png?1668148663",
++          "price": 1.001
++        },
++        {
++          "address": "0x34E7C009C5568D6d66E8CcaEaEb17DE819F2d179",
++          "symbol": "USDB",
++          "coingeckoId": "tether",
++          "decimals": 6,
++          "image": "https://assets.coingecko.com/coins/images/6319/large/USD_Coin_icon.png?1547042389",
++          "price": 1.001
++        },
++        {
++          "address": "0xBbc2ccB51C6d0e77bFc48f78f786D0360573Cc77",
++          "symbol": "YT",
++          "coingeckoId": "tether",
++          "decimals": 18,
++          "image": "https://assets-wallet.hn.smartosc.com/images/1718181605987-nft-3.jpg",
++          "price": 1.001
++        },
++        {
++          "address": "0x1287146b3E4223EE733B9dA14b79066F28BDc01F",
++          "symbol": "PVP",
++          "coingeckoId": "tether",
++          "decimals": 18,
++          "image": "https://assets-wallet.hn.smartosc.com/images/1721386011151-604px-Star_coin.png",
++          "price": 1.001
++        }
++      ]
++    },
++    {
++      "name": "loyalty-testnet",
++      "id": 9966,
++      "Tokens": [
++        {
++          "address": "0x0000000000000000000000000000000000000000",
++          "symbol": "SLB",
++          "coingeckoId": "xcad-network",
++          "decimals": 18,
++          "image": "https://assets.coingecko.com/coins/images/15410/large/woofy.png?1622566328",
++          "price": 18.58
++        },
++        {
++          "address": "0xE20086346D21A00a7610821159BA4dE4ADEB94EB",
++          "symbol": "CPT",
++          "coingeckoId": "xcad-network",
++          "decimals": 18,
++          "image": "https://assets-wallet.hn.smartosc.com/images/1721386011151-604px-Star_coin.png",
++          "price": 18.58
++        }
++      ]
++    },
++    {
++      "name": "loyalty-sandbox",
++      "id": 2945,
++      "Tokens": [
++        {
++          "address": "0x0000000000000000000000000000000000000000",
++          "symbol": "SLB",
++          "coingeckoId": "xcad-network",
++          "decimals": 18,
++          "image": "https://assets.coingecko.com/coins/images/15410/large/woofy.png?1622566328",
++          "price": 18.58
++        },
++	{
++          "address": "0x9C05C342c6D6614Ac00F67Ce9d14087C03501657",
++          "symbol": "LTP",
++          "coingeckoId": "xcad-network",
++          "decimals": 18,
++          "image": "https://sandbox-assets.smartloyalty.work/images/1727159421086-9.png",
++          "price": 18.58
++        }
++      ]
++    }
++  ]
++}
+diff --git a/internal/module/user/repository/user.repository.go b/internal/module/user/repository/user.repository.go
+index b89ba51..533f54d 100644
+--- a/internal/module/user/repository/user.repository.go
++++ b/internal/module/user/repository/user.repository.go
+@@ -371,7 +371,6 @@ func (r *UserRepository) GetCustomersList(
+ 			"users.id AS user_id",
+ 			"users.email AS email",
+ 			"count(coupon_codes.owner_id) AS number_of_coupon",
+-			"users.shop_id AS shop_id",
+ 			"users.consumed_coupons as number_of_consumed_coupon",
+ 		).
+ 		Joins("LEFT JOIN users ON users.id = wallets.user_id").
+@@ -437,7 +436,7 @@ func (r *UserRepository) GetCustomersList(
+ 		NumberOfConsumedCoupon uint64    `json:"number_of_consumed_coupon"`
+ 	}
+ 	var total int64
+-	query = query.Group("wallets.address, tiers.name, users.latest_login, users.created_at, users.id, wallets.is_active, users.email, users.shop_id, users.consumed_coupons")
++	query = query.Group("wallets.address, tiers.name, users.latest_login, users.created_at, users.id, wallets.is_active, users.email, users.consumed_coupons")
+ 	query = query.Order("users.id")
+ 	if err := query.Count(&total).Error; err != nil {
+ 		return nil, 0, err
+diff --git a/internal/util/export.go b/internal/util/export.go
+index 6dce8f4..745d6db 100644
+--- a/internal/util/export.go
++++ b/internal/util/export.go
+@@ -91,6 +91,7 @@ func createMinioClient(bucketName string) (*minio.Client, error) {
+ 	accessKeyID := os.Getenv("MINIO_ACCESS_KEY")
+ 	secretAccessKey := os.Getenv("MINIO_SECRET_KEY")
+ 	useSSL := true
++	fmt.Println("endpoint: ", endpoint, " accessKeyID: ", accessKeyID, " secretAccessKey:", secretAccessKey)
+ 
+ 	minioClient, err := minio.New(endpoint, &minio.Options{
+ 		Creds:  credentials.NewStaticV4(accessKeyID, secretAccessKey, ""),

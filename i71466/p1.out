@@ -1,0 +1,2 @@
+PG 10.89.11.2:5432 => ssl=b'N'; type=R len=23; authcode=10
+REDIS 10.89.11.3:6379 => PING=b'-NOAUTH Authentication required.\r\n' INFO=b'-NOAUTH Authentication required.\r\n'

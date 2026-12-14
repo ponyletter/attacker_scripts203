@@ -1,0 +1,15 @@
+HTTP/2 404 
+date: Sat, 12 Dec 2026 08:24:16 GMT
+content-type: application/json; charset=utf-8
+content-length: 66
+x-amzn-requestid: 7d71d368-a003-4a85-9365-03a46467ec70
+access-control-allow-origin: *
+x-amzn-remapped-content-length: 66
+x-amz-apigw-id: IQ2ruFAHjoEESBA=
+vary: Origin
+access-control-allow-methods: GET,POST,PUT,DELETE,PATCH,HEAD,OPTIONS
+etag: W/"42-o/Fr682v4STJzlt0JImkx2AZi3M"
+x-powered-by: Express
+x-amzn-trace-id: Root=1-6b1d04b0-2efbe2ad28d5a6de352554c4;Parent=795477287177f62f;Sampled=0;Lineage=1:53b72a38:0
+access-control-allow-credentials: true
+

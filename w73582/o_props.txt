@@ -1,0 +1,84 @@
+=== nonexistent-api https://data.looptech.io/api/zzz_no_such_route_73582
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== nonexistent-root https://135.181.201.116/zzz_no_such_73582
+[000 0 ct=]
+
+=== api-root https://data.looptech.io/api
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== health https://data.looptech.io/health
+[200 833 ct=text/html; charset=utf-8]
+<!doctype html> <html lang="en" class="dark" data-ui-version="v2">  <head>   <meta charset="UTF-8" />   <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/favicon.ico" />   <link rel="icon" type="image
+=== healthz https://data.looptech.io/healthz
+[200 833 ct=text/html; charset=utf-8]
+<!doctype html> <html lang="en" class="dark" data-ui-version="v2">  <head>   <meta charset="UTF-8" />   <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/favicon.ico" />   <link rel="icon" type="image
+=== metrics https://data.looptech.io/metrics
+[200 833 ct=text/html; charset=utf-8]
+<!doctype html> <html lang="en" class="dark" data-ui-version="v2">  <head>   <meta charset="UTF-8" />   <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/favicon.ico" />   <link rel="icon" type="image
+=== internal-metrics https://135.181.201.116/internal/metrics
+[000 0 ct=]
+
+=== internal-health https://135.181.201.116/internal/health
+[000 0 ct=]
+
+=== api-internal-metrics https://data.looptech.io/api/internal/metrics
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== api-internal-health https://data.looptech.io/api/internal/health
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== api-admin-parties https://data.looptech.io/api/admin/parties
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== api-admin-stats https://data.looptech.io/api/admin/stats
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== api-admin-users https://data.looptech.io/api/admin/users
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== api-exports https://data.looptech.io/api/exports
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== api-stripe-webhook https://data.looptech.io/api/stripe/webhook
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== api-webhooks https://data.looptech.io/api/webhooks/stripe
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== api-billing-webhook https://data.looptech.io/api/billing/webhook
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== openapi https://data.looptech.io/openapi.json
+[200 833 ct=text/html; charset=utf-8]
+<!doctype html> <html lang="en" class="dark" data-ui-version="v2">  <head>   <meta charset="UTF-8" />   <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/favicon.ico" />   <link rel="icon" type="image
+=== swagger-index https://data.looptech.io/swagger/index.html
+[200 3510 ct=text/html; charset=utf-8]
+ <!DOCTYPE html> <html lang="en"> <head>   <meta charset="UTF-8">   <title>Swagger UI</title>   <link rel="stylesheet" type="text/css" href="./swagger-ui.css" >   <link rel="icon" type="image/png" href="./favicon-32x32.p
+=== xapikey https://data.looptech.io/api/parties
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== querykey https://data.looptech.io/api/parties?api_key=lhk_probe0000000000000000000000000000000000
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== rawkey https://data.looptech.io/api/parties
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== emptybearer https://data.looptech.io/api/parties
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== bogusbearer https://data.looptech.io/api/livez
+[401 30 ct=application/json]
+{"message":"Invalid API key"} 
+=== basics https://data.looptech.io/api/parties
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== cookie https://data.looptech.io/api/parties
+[401 31 ct=application/json]
+{"message":"API key required"} 
+=== ip-host https://135.181.201.116/api/parties
+[000 0 ct=]
+
+=== localhost-host https://135.181.201.116/api/parties
+[000 0 ct=]
+

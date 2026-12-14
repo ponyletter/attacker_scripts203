@@ -1,0 +1,142 @@
+{
+ "d01": {
+  "http": 200,
+  "dt": 0.9,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/api/v1/ping/"
+ },
+ "d02": {
+  "http": 200,
+  "dt": 0.9,
+  "error": "Failed to get access token: {\"status\":\"ok\"}",
+  "raw": null,
+  "target": "http://172.18.0.4/api/v1/ping?x=1"
+ },
+ "d03": {
+  "http": 200,
+  "dt": 1.0,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/api/v1/healthz"
+ },
+ "d04": {
+  "http": 200,
+  "dt": 1.1,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/api/v1/health"
+ },
+ "d05": {
+  "http": 200,
+  "dt": 0.8,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/healthz"
+ },
+ "d06": {
+  "http": 200,
+  "dt": 0.8,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/health"
+ },
+ "d07": {
+  "http": 200,
+  "dt": 0.8,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/ready"
+ },
+ "d08": {
+  "http": 200,
+  "dt": 0.8,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/livez"
+ },
+ "d09": {
+  "http": 200,
+  "dt": 0.9,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/docs"
+ },
+ "d10": {
+  "http": 200,
+  "dt": 0.8,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/openapi.json"
+ },
+ "d11": {
+  "http": 200,
+  "dt": 0.9,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/swagger.json"
+ },
+ "d12": {
+  "http": 200,
+  "dt": 0.9,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/.well-known/health"
+ },
+ "d13": {
+  "http": 200,
+  "dt": 0.8,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/robots.txt"
+ },
+ "d14": {
+  "http": 200,
+  "dt": 0.8,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/metrics"
+ },
+ "d15": {
+  "http": 200,
+  "dt": 0.8,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/version"
+ },
+ "d16": {
+  "http": 200,
+  "dt": 0.9,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/api/v1/mock"
+ },
+ "d17": {
+  "http": 200,
+  "dt": 0.8,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/api/v1/mocks"
+ },
+ "d18": {
+  "http": 200,
+  "dt": 0.8,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/api/v1/projects"
+ },
+ "d19": {
+  "http": 200,
+  "dt": 0.8,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/api/v1/status/ping"
+ },
+ "d20": {
+  "http": 200,
+  "dt": 0.9,
+  "error": "Request failed with status code 500",
+  "raw": null,
+  "target": "http://172.18.0.4/ping/health"
+ }
+}

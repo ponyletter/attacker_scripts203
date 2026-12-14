@@ -1,0 +1,31 @@
+url2 https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WD6Ej5yJK1cf41dFbQah2LIKqy7Lv6oaxlvbXGnDJPIUD1
+focus month True
+day focus day
+year focus year
+vals [{"id": "day", "val": "15"}, {"id": "year", "val": "1990"}]
+gender combo {'x': 918.5, 'y': 389}
+gender opt {'x': 918.5, 'y': 545}
+month text Month
+January
+gender text Gender
+Rather not say
+next2 {'x': 1090.7734375, 'y': 520}
+url3 https://accounts.google.com/lifecycle/steps/signup/username?TL=ACai2WD6Ej5yJK1cf41dFbQah2LIKqy7Lv6oaxlvbXGnDJPIUD18_Qj7jChOBw37&continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1&dsh=S-738041619%3A1796990356670019&flowEntry=SignUp&flowName=GlifWebSignIn&hl=en
+=== text ===
+Loading
+How you’ll sign in
+Create a Gmail address for signing in to your Google Account
+Username
+@gmail.com
+You can use letters, numbers & periods
+Next
+Use your existing email
+English (United States)
+Help
+Privacy
+Terms
+How you’ll sign in Create a Gmail address for signing in to your Google Account
+Maximum of 4 characters entered
+=== controls ===
+[{"tag": "INPUT", "id": "", "name": "Username", "type": "text", "aria": "Username", "txt": "", "val": ""}, {"tag": "BUTTON", "id": "", "name": "", "type": "button", "aria": null, "txt": "Next", "val": ""}, {"tag": "BUTTON", "id": "", "name": "", "type": "button", "aria": null, "txt": "Use your existing email", "val": ""}, {"tag": "DIV", "id": "", "aria": null, "txt": "English (United States)"}]
+shot /root/g/p6.png

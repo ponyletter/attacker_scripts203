@@ -1,0 +1,1 @@
+for sfx in "sess-abc123" "session-abc123" "abc123" ; do echo "=== suffix=$sfx ==="; for i in 1 2; do curl -s --max-time 20 -x "http://4c5f9a2c50b509c8a2ef__cr.us_session-abc123:ef23b2d0aff0fe26@gw.dataimpulse.com:823" https://api.ipify.org; echo; done; break; done

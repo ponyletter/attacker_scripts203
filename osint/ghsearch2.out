@@ -1,0 +1,59 @@
+### Q1 024e8daf0693ad298802462873bcb3b29d2cd4eb001c55dd58dea6a004d737770d
+{"items":[{"path":"docker/mainnet/sbtc-signer/signer-config.toml","repo":"stacks-sbtc/sbtc"},{"path":"apps/web/src/components/account/subgraphs/subgraph.fixtures.ts","repo":"ryanwaits/secondlayer"},{"path":"tests/fixtures/hiro/v3_tx_events_contract_call.json","repo":"pete-watters/stacks-mcp"}],"total":3}
+
+### Q2 02ce1efe968185ca9373fe0fce9e4d1a302d560201b549593830ca54f115318b9c
+{"items":[{"path":"docker/mainnet/sbtc-signer/signer-config.toml","repo":"stacks-sbtc/sbtc"},{"path":"apps/web/src/components/account/subgraphs/subgraph.fixtures.ts","repo":"ryanwaits/secondlayer"},{"path":"tests/fixtures/hiro/v3_tx_events_contract_call.json","repo":"pete-watters/stacks-mcp"}],"total":3}
+
+### Q3 031ceed24212c17b55088e0d0478e1445bb3714df22cfc2564180150a2a10a9bcd
+{"items":[{"path":"apps/web/src/components/account/subgraphs/subgraph.fixtures.ts","repo":"ryanwaits/secondlayer"}],"total":1}
+
+### Q4 03431638d7656f2b313776ab8e5fbffb994e0635cb53965d33cdb819384400286f
+{"items":[{"path":"docker/mainnet/sbtc-signer/signer-config.toml","repo":"stacks-sbtc/sbtc"},{"path":"apps/web/src/components/account/subgraphs/subgraph.fixtures.ts","repo":"ryanwaits/secondlayer"},{"path":"tests/fixtures/hiro/v3_tx_events_contract_call.json","repo":"pete-watters/stacks-mcp"}],"total":3}
+
+### Q5 0368d6742af52b9f7069570da3bdba120f7e760ea31c4bc0e5b96bba7a70f4d317
+{"items":[{"path":"docker/mainnet/sbtc-signer/signer-config.toml","repo":"stacks-sbtc/sbtc"},{"path":"apps/web/src/components/account/subgraphs/subgraph.fixtures.ts","repo":"ryanwaits/secondlayer"}],"total":2}
+
+### Q6 038fc9219584885958632f230f28ed71759a4df14684006e7185f4ab2e2938c7d2
+{"items":[{"path":"apps/web/src/components/account/subgraphs/subgraph.fixtures.ts","repo":"ryanwaits/secondlayer"}],"total":1}
+
+### Q7 0392d42b60390f4b1c64c1972bd1bb992cb669dd556c74ef1d8897438d80909ab9
+{"items":[{"path":"apps/web/src/components/account/subgraphs/subgraph.fixtures.ts","repo":"ryanwaits/secondlayer"}],"total":1}
+
+### Q8 03b5b8b594438c7101bbc5fb25d1b76c4643c713481031f7d06bde1f1668c8112d
+{"items":[{"path":"docker/mainnet/sbtc-signer/signer-config.toml","repo":"stacks-sbtc/sbtc"},{"path":"apps/web/src/components/account/subgraphs/subgraph.fixtures.ts","repo":"ryanwaits/secondlayer"}],"total":2}
+
+### Q9 03d92e4ee96a6046c1ffb054b776631fc631b987819c98ecd2e97c79bd887fc24a
+{"items":[{"path":"docker/mainnet/sbtc-signer/signer-config.toml","repo":"stacks-sbtc/sbtc"},{"path":"apps/web/src/components/account/subgraphs/subgraph.fixtures.ts","repo":"ryanwaits/secondlayer"}],"total":2}
+
+### Q10 03e18e1a807e76d307e78e4d8ef579871e4ee7ad6362c69bc3a4d002925bac1f05
+{"items":[{"path":"apps/web/src/components/account/subgraphs/subgraph.fixtures.ts","repo":"ryanwaits/secondlayer"}],"total":1}
+
+rate-wait
+### Q11 03ed8edbcbb26010ae3a992ea1e4fffab3805e1303edbd3c130307b4cbcd38a481
+{"items":[{"path":"docker/mainnet/sbtc-signer/signer-config.toml","repo":"stacks-sbtc/sbtc"},{"path":"apps/web/src/components/account/subgraphs/subgraph.fixtures.ts","repo":"ryanwaits/secondlayer"}],"total":2}
+
+### Q12 0x13e759035fac8590a471a25e81cf88f231104643
+{"items":[],"total":0}
+
+### Q13 0xe654bd6c3894adb469acb5b7f40b07cebba2d9a1
+{"items":[],"total":0}
+
+### Q14 0xf2ef122c41ec6eaf3c45cda6b99b5a7c621f23f5
+{"items":[],"total":0}
+
+### Q15 0xd65caf7b7e1b422801838aaa892428e68a99dd64
+{"items":[],"total":0}
+
+### Q16 SPZYYJNG83VASG6YXR15R8PK8C8KMQGSPF2HNPS0
+{"items":[{"path":"e2e/profile.ts","repo":"GraniteProtocol/core-v1"}],"total":1}
+
+### Q17 SP3BZKCHK73FFAPVVRSZXMQAVV371ER8MMWD6M06T
+{"items":[],"total":0}
+
+### Q18 "wagon pulse winner raise busy tooth"
+{"items":[{"path":"settings/Testnet.toml","repo":"Zest-Protocol/zest-audit"}],"total":1}
+
+### Q19 02d99ad0f0111a7e9aaa2ed22940efec98db0ece9b9475e61e1eec65a6e7f3af69
+{"items":[{"path":"registry/registry.py","repo":"romudille-bit/agentpay"},{"path":"apps/web/src/components/account/subgraphs/subgraph.fixtures.ts","repo":"ryanwaits/secondlayer"}],"total":2}
+
+DONE

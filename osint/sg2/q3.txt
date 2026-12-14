@@ -1,0 +1,60 @@
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":209,"skipped":[],"trace":"https://console.cloud.google.com/traces/list?tid=c7cd2c92763bf116d9fabcab3ab37caa\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":5009,"skipped":[],"trace":"https://console.cloud.google.com/traces/list?tid=c7cd2c92763bf116d9fabcab3ab37caa\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":0,"durationMs":10009,"skipped":[],"trace":"https://console.cloud.google.com/traces/list?tid=c7cd2c92763bf116d9fabcab3ab37caa\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: filters
+data: [{"value":"type:file","label":"Code","count":2,"exhaustive":false,"kind":"type"},{"value":"lang:markdown","label":"Markdown","count":2,"exhaustive":false,"kind":"lang"},{"value":"repo:^github\\.com/stacks-network/docs$","label":"github.com/stacks-network/docs","count":2,"exhaustive":false,"kind":"repo"},{"value":"repo:has.topic(blockchain)","label":"blockchain","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(clarity)","label":"clarity","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(decentralized)","label":"decentralized","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(docs)","label":"docs","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(documentation)","label":"documentation","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(smart-contracts)","label":"smart-contracts","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(stacks)","label":"stacks","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(web3)","label":"web3","count":2,"exhaustive":false,"kind":"repo topic"}]
+
+event: matches
+data: [{"type":"content","path":"docs/learn/bridging/usdcx/contracts/README.md","repositoryID":40189755,"repository":"github.com/stacks-network/docs","repoStars":184,"repoLastFetched":"2026-12-10T23:14:00.879686Z","branches":[""],"commit":"3b3332ffee09a3b4df2f3ef8ac187f6b421c8ee0","hunks":null,"lineMatches":[{"line":"\u003ctable\u003e\u003cthead\u003e\u003ctr\u003e\u003cth width=\"103.1875\"\u003eNetwork\u003c/th\u003e\u003cth\u003eUSDC token contract\u003c/th\u003e\u003cth\u003exReserve contract\u003c/th\u003e\u003c/tr\u003e\u003c/thead\u003e\u003ctbody\u003e\u003ctr\u003e\u003ctd\u003eMainnet\u003c/td\u003e\u003ctd\u003e\u003ca href=\"https://etherscan.io/token/0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48\"\u003e0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48\u003c/a\u003e\u003c/td\u003e\u003ctd\u003e\u003ca href=\"https://etherscan.io/address/0x8888888199b2Df864bf678259607d6D5EBb4e3Ce\"\u003e0x8888888199b2Df864bf678259607d6D5EBb4e3Ce\u003c/a\u003e\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003eTestnet\u003c/td\u003e\u003ctd\u003e\u003ca href=\"https://sepolia.etherscan.io/token/0x1c7D4B196Cb0C7B01d743Fbc6116a902379C7238\"\u003e0x1c7D4B196Cb0C7B01d743Fbc6116a902379C7238\u003c/a\u003e\u003c/td\u003e\u003ctd\u003e\u003ca href=\"https://sepolia.etherscan.io/address/0x008888878f94C0d87defdf0B07f46B93C1934442\"\u003e0x008888878f94C0d87defdf0B07f46B93C1934442\u003c/a\u003e\u003c/td\u003e\u003c/tr\u003e\u003c/tbody\u003e\u003c/table\u003e","lineNumber":12,"offsetAndLengths":[[322,42],[366,42]]}],"language":"Markdown"}]
+
+event: progress
+data: {"done":false,"matchCount":2,"durationMs":10625,"skipped":[],"trace":"https://console.cloud.google.com/traces/list?tid=c7cd2c92763bf116d9fabcab3ab37caa\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: filters
+data: [{"value":"type:file","label":"Code","count":3,"exhaustive":false,"kind":"type"},{"value":"lang:markdown","label":"Markdown","count":2,"exhaustive":false,"kind":"lang"},{"value":"repo:^github\\.com/stacks-network/docs$","label":"github.com/stacks-network/docs","count":2,"exhaustive":false,"kind":"repo"},{"value":"repo:has.topic(blockchain)","label":"blockchain","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(clarity)","label":"clarity","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(decentralized)","label":"decentralized","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(docs)","label":"docs","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(documentation)","label":"documentation","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(smart-contracts)","label":"smart-contracts","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(stacks)","label":"stacks","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(web3)","label":"web3","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"lang:javascript","label":"JavaScript","count":1,"exhaustive":false,"kind":"lang"},{"value":"repo:^github\\.com/DefiLlama/DefiLlama-Adapters$","label":"github.com/DefiLlama/DefiLlama-Adapters","count":1,"exhaustive":false,"kind":"repo"}]
+
+event: matches
+data: [{"type":"content","path":"projects/circle-xreserve/index.js","repositoryID":43002192,"repository":"github.com/DefiLlama/DefiLlama-Adapters","repoStars":1282,"repoLastFetched":"2026-12-10T23:46:45.469131Z","branches":[""],"commit":"485eae67c47e874288c933a0070e5262a46ce064","hunks":null,"lineMatches":[{"line":"const XRESERVE = '0x8888888199b2Df864bf678259607d6D5EBb4e3Ce'","lineNumber":2,"offsetAndLengths":[[18,42]]}],"language":"JavaScript"}]
+
+event: progress
+data: {"done":false,"matchCount":3,"durationMs":11428,"skipped":[],"trace":"https://console.cloud.google.com/traces/list?tid=c7cd2c92763bf116d9fabcab3ab37caa\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":3,"durationMs":15009,"skipped":[],"trace":"https://console.cloud.google.com/traces/list?tid=c7cd2c92763bf116d9fabcab3ab37caa\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":3,"durationMs":20010,"skipped":[],"trace":"https://console.cloud.google.com/traces/list?tid=c7cd2c92763bf116d9fabcab3ab37caa\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":3,"durationMs":25010,"skipped":[],"trace":"https://console.cloud.google.com/traces/list?tid=c7cd2c92763bf116d9fabcab3ab37caa\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":3,"durationMs":25257,"skipped":[{"reason":"shard-match-limit","title":"result limit hit","message":"Not all results have been returned due to hitting a match limit. Sourcegraph has limits for the number of results returned from a line, document and repository.","severity":"info","suggested":{"title":"increase limit","queryExpression":"count:1000"}}],"trace":"https://console.cloud.google.com/traces/list?tid=c7cd2c92763bf116d9fabcab3ab37caa\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":3,"durationMs":25457,"skipped":[{"reason":"shard-match-limit","title":"result limit hit","message":"Not all results have been returned due to hitting a match limit. Sourcegraph has limits for the number of results returned from a line, document and repository.","severity":"info","suggested":{"title":"increase limit","queryExpression":"count:1000"}}],"trace":"https://console.cloud.google.com/traces/list?tid=c7cd2c92763bf116d9fabcab3ab37caa\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":3,"durationMs":25658,"skipped":[{"reason":"shard-match-limit","title":"result limit hit","message":"Not all results have been returned due to hitting a match limit. Sourcegraph has limits for the number of results returned from a line, document and repository.","severity":"info","suggested":{"title":"increase limit","queryExpression":"count:1000"}}],"trace":"https://console.cloud.google.com/traces/list?tid=c7cd2c92763bf116d9fabcab3ab37caa\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":3,"durationMs":25859,"skipped":[{"reason":"shard-match-limit","title":"result limit hit","message":"Not all results have been returned due to hitting a match limit. Sourcegraph has limits for the number of results returned from a line, document and repository.","severity":"info","suggested":{"title":"increase limit","queryExpression":"count:1000"}}],"trace":"https://console.cloud.google.com/traces/list?tid=c7cd2c92763bf116d9fabcab3ab37caa\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: progress
+data: {"done":false,"matchCount":3,"durationMs":26059,"skipped":[{"reason":"shard-match-limit","title":"result limit hit","message":"Not all results have been returned due to hitting a match limit. Sourcegraph has limits for the number of results returned from a line, document and repository.","severity":"info","suggested":{"title":"increase limit","queryExpression":"count:1000"}}],"trace":"https://console.cloud.google.com/traces/list?tid=c7cd2c92763bf116d9fabcab3ab37caa\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: filters
+data: [{"value":"type:file","label":"Code","count":3,"exhaustive":false,"kind":"type"},{"value":"lang:markdown","label":"Markdown","count":2,"exhaustive":false,"kind":"lang"},{"value":"repo:^github\\.com/stacks-network/docs$","label":"github.com/stacks-network/docs","count":2,"exhaustive":false,"kind":"repo"},{"value":"repo:has.topic(blockchain)","label":"blockchain","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(clarity)","label":"clarity","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(decentralized)","label":"decentralized","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(docs)","label":"docs","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(documentation)","label":"documentation","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(smart-contracts)","label":"smart-contracts","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(stacks)","label":"stacks","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"repo:has.topic(web3)","label":"web3","count":2,"exhaustive":false,"kind":"repo topic"},{"value":"lang:javascript","label":"JavaScript","count":1,"exhaustive":false,"kind":"lang"},{"value":"repo:^github\\.com/DefiLlama/DefiLlama-Adapters$","label":"github.com/DefiLlama/DefiLlama-Adapters","count":1,"exhaustive":false,"kind":"repo"}]
+
+event: progress
+data: {"done":true,"repositoriesCount":2,"matchCount":3,"durationMs":26245,"skipped":[{"reason":"shard-match-limit","title":"result limit hit","message":"Not all results have been returned due to hitting a match limit. Sourcegraph has limits for the number of results returned from a line, document and repository.","severity":"info","suggested":{"title":"increase limit","queryExpression":"count:1000"}}],"trace":"https://console.cloud.google.com/traces/list?tid=c7cd2c92763bf116d9fabcab3ab37caa\u0026authuser=0\u0026project=src-c4cd661e8a76d6b51c26"}
+
+event: done
+data: {}
+

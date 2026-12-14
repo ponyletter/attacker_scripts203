@@ -1,0 +1,63 @@
+{
+ "architecture": "amd64",
+ "config": {
+  "Env": [
+   "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+  ],
+  "Cmd": [
+   "bash"
+  ],
+  "WorkingDir": "/scheduler",
+  "Labels": {
+   "git.branch": "staging_v2",
+   "git.commit.author": "\"Viet Cuong\"",
+   "git.commit.message": "\"feat: add env ci/cd \"",
+   "git.commit.sha": "93b4a904e021b17631a9e03ea615bbb7135f217b",
+   "git.commit.short": "93b4a90",
+   "git.environment": "develop",
+   "org.opencontainers.image.created": "2026-01-19T11:24:34+07:00",
+   "org.opencontainers.image.revision": "93b4a904e021b17631a9e03ea615bbb7135f217b",
+   "org.opencontainers.image.source": "https://github.com/cuonglv-smartosc/loyalty-be-mobile",
+   "service": "loyalty-scheduler"
+  }
+ },
+ "created": "2026-01-19T05:25:24.661967224Z",
+ "history": [
+  {
+   "created": "2026-01-12T00:00:00Z",
+   "created_by": "# debian.sh --arch 'amd64' out/ 'trixie' '@1768176000'",
+   "comment": "debuerreotype 0.17"
+  },
+  {
+   "created": "2026-01-19T04:31:35.748252119Z",
+   "created_by": "RUN /bin/sh -c apt-get update && apt-get install -y --no-install-recommends ca-certificates     && update-ca-certificates     && rm -rf /var/lib/apt/lists/* # buildkit",
+   "comment": "buildkit.dockerfile.v0"
+  },
+  {
+   "created": "2026-01-19T05:25:24.599746101Z",
+   "created_by": "COPY /go/app/bin/scheduler /go/app/config.yml /scheduler/ # buildkit",
+   "comment": "buildkit.dockerfile.v0"
+  },
+  {
+   "created": "2026-01-19T05:25:24.611674256Z",
+   "created_by": "COPY /go/app/pkg/notification/resources/smart-wallet-fcm-key.json /scheduler/pkg/notification/resources/smart-wallet-fcm-key.json # buildkit",
+   "comment": "buildkit.dockerfile.v0"
+  },
+  {
+   "created": "2026-01-19T05:25:24.661967224Z",
+   "created_by": "WORKDIR /scheduler",
+   "comment": "buildkit.dockerfile.v0"
+  }
+ ],
+ "os": "linux",
+ "rootfs": {
+  "type": "layers",
+  "diff_ids": [
+   "sha256:da7213941eca995ecec09e85fe1affcac44194792b48cbacdd3c0d9038bbaf9e",
+   "sha256:d249fdb741c33f588f081ba4d080f708110337c652e2874578d766fe73dc634f",
+   "sha256:ad703a925f6c67afdbbe57eb74683b38c96ee8dcaa20b4d6185de3e3190888cc",
+   "sha256:332bcaef70da8d5a9250f42e45031982a82cd7557c3c87ce31f6702200ffa302",
+   "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  ]
+ }
+}

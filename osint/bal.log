@@ -1,0 +1,20 @@
+done 10
+done 20
+done 30
+=== nonzero summary
+chandher 03a2aea3e1930602b6 ['tb_p2wpkh=49985940']
+chandher 0259f5cc29c32d3df1 ['tb_p2wpkh=15822885']
+chandher@blocktheory.com 0218b91d71d46630f2 ['tb_p2wpkh=495237540']
+chandher@surge.build 0267f29551270d58a8 ['tb_p2wpkh=184409990']
+devops@blocktheory.com 02ebfebe5394c7e559 ['tb_p2wpkh=4000682']
+harsha 02f3bf6a14f1d63622 ['tb_p2wpkh=130000000']
+harsha@blocktheory.com 023dbf2e22f9664f76 ['tb_p2wpkh=3313988']
+harsha@surge.build 03b38252f1d958fbe5 ['tb_p2wpkh=420525653']
+nakul@blocktheory.com 032bf460cf6727a7ff ['tb_p2wpkh=2541930781']
+nakul@blocktheory.com 02a222cdd20d07149b ['tb_p2wpkh=15355641']
+punith@blocktheory.com 02487d60d8367dd5d5 ['tb_p2wpkh=499016']
+punith@designstring.com 03d1c364ea945eee2d ['tb_p2wpkh=100000000']
+punith@designstring.com 037bd4aed41a98bb08 ['tb_p2wpkh=25256084235']
+punith@surge.build 03eb000eb00e4c99a3 ['tb_p2wpkh=5346112247765']
+test 022af2dd09dd0ba74a ['tb_p2wpkh=7000000']
+DONE

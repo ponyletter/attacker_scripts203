@@ -1,0 +1,2 @@
+TARGET=http://169.254.169.254/latest/meta-data/local-ipv4
+Failed to get access token: "172.31.2.201"

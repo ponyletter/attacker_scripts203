@@ -1,0 +1,1 @@
+(()=>{"use strict";self.onmessage=e=>{self.postMessage({result:((e,t)=>{try{return new RegExp(e).test(t)?"matched":"notMatched"}catch{return"invalid"}})(e.data.regex,e.data.testText)})}})();

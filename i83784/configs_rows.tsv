@@ -1,0 +1,8 @@
+1	/sales/max-pending-sales	100
+2	config_fee/trading_fee/fixed_fee_default	0
+3	config_fee/trading_fee/percent_fee_bsc_default	0.07
+4	config_fee/trading_fee/percent_fee_polygon_default	0.05
+5	config_fee/trading_fee/percent_fee_shibuya_default	0.05
+6	config_fee/trading_fee/percent_fee_avalanche_default	0.05
+7	config_fee/trading_fee/percent_fee_loyalty_testnet_default	0.05
+8	config_fee/trading_fee/percent_fee_sandbox_default	0.05

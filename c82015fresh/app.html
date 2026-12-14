@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="en-US" translate="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"
+    />
+       <script>
+  window.APP_REGION = 'GLOBAL';
+
+  </script>
+  <link rel="icon" href="https://static.apidog.com/static/logo/favicon.ico" />
+  <script>(function () {
+    function handleError(info) {
+      console.error(info)
+      return false;
+    }
+
+    window.onerror = (message, file, line, column, errorObject) => {
+      try {
+        const info = {
+          message,
+          file,
+          line,
+          column,
+          errorObject,
+        };
+        handleError(info);
+      } catch (e) {}
+      return false;
+    };
+
+    window.addEventListener('unhandledrejection', function (event) {
+      try {
+        const error = event.reason;
+        const info = {};
+        if (error && error.message) {
+          info.message = error.message;
+          info.stack = error.stack;
+        } else if (error && error.toString) {
+          info.message = error.toString();
+          info.reason = '' + error;
+        }
+        handleError(info);
+      } catch (e) {}
+    });
+  }())</script>
+<script src="https://static.apidog.com/static/www/assets/js/react.production.min.js"></script>
+<script src="https://static.apidog.com/static/www/assets/js/react-dom.production.min.js"></script>
+<script src="https://static.apidog.com/static/www/assets/js/lodash.min.js"></script>
+<script src="https://static.apidog.com/web/fb859e9ae0dcbd.24f32d5a.js" defer="defer"></script>
+<script>
+      window.eventTrackingAppVersion='2.8.57'
+      window.eventTracking = {
+          dataLayer: []
+      }
+      window.eventTracking.report = function(){
+          window.eventTracking.dataLayer.push(arguments);
+      }
+    </script>
+  
+    <title>Apidog</title>
+    <style>
+      html[data-desktop]:not([data-global-mask]) .ui-modal-mask {
+        border-top: 1px solid var(--ui-border-color-base);
+      }
+
+      html,
+      body {
+        width: 100vw !important;
+        height: 100vh !important;
+        overflow: hidden;
+        font-size: 16px;
+      }
+
+      body {
+        --safe-window-control-width: 0px;
+        --safe-window-control-height: 48px;
+      }
+
+      /* Styling of window frame and titlebar */
+      body.body-right-traffic-light {
+        position: relative;
+        height: 100%;
+        margin: 0;
+        overflow-y: hidden;
+
+        --safe-window-control-width: 63px;
+      }
+
+      body.body-bordered-for-desktop-windows8to10 {
+        border-left: 1px solid rgba(0, 0, 0, 0.3);
+        border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+        border-right: 1px solid rgba(0, 0, 0, 0.3);
+      }
+
+      body.body-right-traffic-light .body-right-traffic-light-no-drag-adapt {
+        -webkit-app-region: no-drag;
+      }
+
+      #titlebar {
+        position: absolute;
+        top: 0px;
+        left: calc(100vw - 78px);
+        /* 100vw - (90px - 12px) */
+        z-index: 99;
+        /* z-index: 2147483647; */
+        display: none;
+        width: var(--safe-window-control-width);
+        height: var(--safe-window-control-height);
+        user-select: none;
+      }
+
+      .body-maximized #titlebar {
+        padding: 0;
+      }
+
+      body.body-maximized {
+        border: 0px;
+      }
+
+      #window-controls {
+        display: grid;
+        grid-template-columns: repeat(3, 21px);
+        height: var(--safe-window-control-height);
+      }
+
+      #window-controls {
+        -webkit-app-region: no-drag;
+      }
+
+      #window-controls .button {
+        display: flex;
+        grid-row: 1 / span 1;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 100%;
+        border-radius: 0.375rem;
+        user-select: none;
+        -webkit-app-region: no-drag;
+      }
+
+      #window-controls .button .icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 21px;
+        height: 21px;
+        font-size: 18px;
+        border-radius: var(--ui-border-radius-sm);
+        fill: currentColor;
+        -webkit-app-region: no-drag;
+      }
+
+      #window-controls .button:hover .icon {
+        color: var(--ui-heading-color);
+        background-color: rgba(var(--ui-legacy-secondary-p), 0.12);
+      }
+
+      #window-controls #close-button:hover .icon {
+        color: white;
+        background: #e81123 !important;
+      }
+
+      #window-controls #close-button:active .icon {
+        color: white;
+        background: #f1707a !important;
+      }
+
+      #min-button {
+        grid-column: 1;
+      }
+
+      #max-button,
+      #restore-button {
+        grid-column: 2;
+      }
+
+      #close-button {
+        grid-column: 3;
+      }
+
+      #restore-button {
+        display: none !important;
+      }
+
+      .body-maximized #restore-button {
+        display: flex !important;
+      }
+
+      .body-maximized #max-button {
+        display: none;
+      }
+    </style>
+    <script>
+      window.__documentStartTime = new Date().getTime();
+    </script>
+    <script type="text/javascript">
+      window.isDesktop = navigator.userAgent.toLowerCase().indexOf('electron') >= 0;
+
+      document.addEventListener('keydown', function (e) {
+        var keyCode = e.keyCode || e.which;
+        var ctrlKey = e.ctrlKey || e.metaKey;
+        var tagName = e.target.tagName;
+        var defaultPrevented = e.target.tagName;
+        if (ctrlKey && keyCode === 65 && ['DIV', 'BODY'].includes(tagName)) {
+          e.preventDefault();
+          window.event.returnValue = false;
+        }
+        if (ctrlKey && keyCode === 83) {
+          e.preventDefault();
+        }
+      });
+      // Identify mac os
+      if (navigator.userAgent.indexOf('Mac OS X') !== -1) {
+        document.documentElement.setAttribute('platform', 'mac');
+      }
+    </script>
+    <script>
+      function getElectronRuntime() {
+        return window.electronAPI && window.electronAPI.runtime
+          ? window.electronAPI.runtime
+          : { argv: [], platform: '', osRelease: '' };
+      }
+
+      function parseArgValue(argv, key) {
+        var prefix = '--' + key + '=';
+        for (var i = 0; i < argv.length; i += 1) {
+          var arg = argv[i];
+          if (arg.indexOf(prefix) === 0 && arg.length > prefix.length) {
+            return arg.substring(prefix.length);
+          }
+        }
+        return undefined;
+      }
+
+      (function () {
+        if (!window.isDesktop || !window.electronAPI) {
+          return;
+        }
+
+        var runtime = getElectronRuntime();
+        var win = window.electronAPI.window;
+        var ipc = window.electronAPI.ipc;
+        var unsubscribe = function () {};
+
+        document.onreadystatechange = function () {
+          document.documentElement.setAttribute('data-desktop', 'true');
+
+          if (document.readyState === 'interactive' || document.readyState === 'complete') {
+            document.body.classList.add('body-os-' + runtime.platform);
+            if (runtime.platform !== 'darwin' || window.__DEV__ === true) {
+              document.body.classList.add('body-right-traffic-light');
+              var osVersion = runtime.osRelease || '';
+              if (
+                runtime.platform === 'win32' &&
+                (osVersion.indexOf('6.2') === 0 ||
+                  osVersion.indexOf('6.3') === 0 ||
+                  osVersion.indexOf('10.') === 0)
+              ) {
+                document.body.classList.add('body-bordered-for-desktop-windows8to10');
+              }
+            }
+
+            function toggleMaxRestoreButtons() {
+              win.isMaximized().then(function (isMaximized) {
+                document.body.classList.toggle('body-maximized', isMaximized);
+              });
+            }
+
+            document.getElementById('min-button').addEventListener('click', function () {
+              win.minimize();
+            });
+
+            document.getElementById('max-button').addEventListener('click', function () {
+              win.maximize();
+              win.focus();
+            });
+
+            document.getElementById('restore-button').addEventListener('click', function () {
+              win.focus();
+              ipc.send('WindowAction.EnsureWindowUnMaximize');
+            });
+
+            document.getElementById('close-button').addEventListener('click', function () {
+              win.close();
+            });
+
+            toggleMaxRestoreButtons();
+            unsubscribe = win.onStateChange(function (eventName) {
+              if (
+                eventName === 'restore' ||
+                eventName === 'resize' ||
+                eventName === 'move' ||
+                eventName === 'maximize' ||
+                eventName === 'unmaximize'
+              ) {
+                toggleMaxRestoreButtons();
+              }
+            });
+          }
+        };
+
+        window.onbeforeunload = function () {
+          unsubscribe();
+        };
+      })();
+    </script>
+    <!-- <script>
+    var _hmt = _hmt || [];
+
+  </script> -->
+  <script defer src="https://static.apidog.com/web/66493.6954973e.js"></script><script defer src="https://static.apidog.com/web/30354.5d133919.js"></script><script defer src="https://static.apidog.com/web/79535.76f3ad82.js"></script><script defer src="https://static.apidog.com/web/8043.614963be.js"></script><script defer src="https://static.apidog.com/web/85186.40db213e.js"></script><script defer src="https://static.apidog.com/web/88200.5ae5bc8b.js"></script><script>
+              (function() {
+                const appSupportedLanguages = ["en-US","ja-JP","es-ES","pt-BR","pt-PT","zh-TW","ko-KR","id-ID","vi-VN","zh-CN"];
+                const userLocaleKey = 'common.userLocale';
+                function autoCorrectUserLocale(locale) {
+                  if (!locale) {
+                    return appSupportedLanguages[0];
+                  }
+                  return (
+                    appSupportedLanguages.find(function(lang) {
+                      return lang.toLowerCase() === locale.toLowerCase();
+                    }) ||
+                    appSupportedLanguages.find(function(lang) {
+                      return lang.toLowerCase().startsWith(locale.toLowerCase().slice(0, 2));
+                    }) ||
+                    appSupportedLanguages[0]
+                  );
+                }
+                let cachedResult;
+/**
+ * @function detectUserLanguageAppBase
+ * @param {string} languageParam
+ * @param {string[]} appSupportedLanguagesParam
+ * @param {boolean} isGlobal
+ * @returns {string}
+ */
+function detectUserLanguageAppBase(languageParam, appSupportedLanguagesParam, isGlobal) {
+  if (cachedResult) {
+    return cachedResult;
+  }
+  const defaultLanguage = isGlobal ? 'en-US' : 'zh-CN';
+  const result = (() => {
+    const needExactMatchLanguage = ['zh'];
+    const language = typeof languageParam === 'string' ? languageParam : defaultLanguage;
+    const appSupportedLanguages = Array.isArray(appSupportedLanguagesParam)
+      ? appSupportedLanguagesParam
+      : [];
+    const [languageSubtag, scriptSubtagString, regionSubtagString] = language
+      .toLowerCase()
+      .split('-');
+    const regionSubtag = (() => {
+      if (languageSubtag === 'zh') {
+        if (scriptSubtagString === 'hans') {
+          return 'cn';
+        } else if (scriptSubtagString === 'hant') {
+          return 'tw';
+        }
+      }
+      return regionSubtagString || scriptSubtagString;
+    })();
+
+    const matchedLanguage =
+      appSupportedLanguages.find((x) => x.toLowerCase() === `${languageSubtag}-${regionSubtag}`) ??
+      (() => {
+        if (!regionSubtag || !needExactMatchLanguage.includes(languageSubtag)) {
+          return appSupportedLanguages.find((x) =>
+            x.toLowerCase().startsWith(`${languageSubtag}-`),
+          );
+        }
+        return undefined;
+      })();
+    return matchedLanguage || appSupportedLanguages[0] || defaultLanguage;
+  })();
+
+  cachedResult = result;
+  return result;
+}
+
+
+
+                function detectUserLanguage() {
+                  return detectUserLanguageAppBase(window.navigator.language, appSupportedLanguages, true);
+                }
+                function getLocale() {
+                  const result = autoCorrectUserLocale(
+                    (function() {
+                      try {
+                        const storageLocale = localStorage.getItem(userLocaleKey);
+                        if (storageLocale) {
+                          const res = JSON.parse(storageLocale);
+                          if (typeof res === 'string' && res !== 'undefined') {
+                            return res;
+                          }
+                        }
+                      } catch {
+                        // ignore
+                      }
+                      return detectUserLanguage();
+                    })()
+                  );
+                  return result;
+                }
+                const localesMapping = {
+  "en-US": "locale.en-US.a1579839c3f72ba1.js",
+  "ja-JP": "locale.ja-JP.7c267070691d8f66.js",
+  "es-ES": "locale.es-ES.0e47bf58a1154021.js",
+  "pt-BR": "locale.pt-BR.49249c1420257544.js",
+  "pt-PT": "locale.pt-PT.0d1fe6371a84b59b.js",
+  "zh-TW": "locale.zh-TW.fe9fe75aa4a50982.js",
+  "ko-KR": "locale.ko-KR.6d2e09594ef68298.js",
+  "id-ID": "locale.id-ID.f5cabed97182f1fd.js",
+  "vi-VN": "locale.vi-VN.f68e3bd8f2f087f8.js",
+  "zh-CN": "locale.zh-CN.cc18f4878efcb864.js"
+};
+                const activeLocale = getLocale();
+                const localeAssets = localesMapping[activeLocale];
+                const script = document.createElement('script');
+                script.src = `https://static.apidog.com/web/${localeAssets}`;
+                script.onload = function() {
+                  // console.log('Locale script loaded:', activeLocale, window.__localeInfo.localeInfo);
+                  [{"attributes":{"defer":true,"src":"https://static.apidog.com/web/index.90fb26a890cb7029.js"},"meta":{"plugin":"html-webpack-plugin"}}].forEach(item => {
+                    const s = document.createElement('script');
+                    Object.keys(item.attributes).forEach(key => {
+                      s.setAttribute(key, item.attributes[key]);
+                    });
+                    window.__activeLocale = activeLocale;
+                    document.head.insertBefore(s, document.head.firstChild);
+                  });
+                };
+                document.head.insertBefore(script, document.head.firstChild);
+              })()
+              </script><link href="https://static.apidog.com/web/88200.547837c0.css" rel="stylesheet"><link href="https://static.apidog.com/web/index.ea0a69d4.css" rel="stylesheet"></head>
+
+  <body spellcheck="false">
+    <script type="text/javascript">
+      window.theme = {};
+      (() => {
+        var darkBackgroundColor = '#1b1c21';
+        var lightBackgroundColor = '#ffffff';
+        var greyBackgroundColor = '#2D2D2D';
+        var lightBrownBackgroundColor = '#F9F4E7';
+        var darkBlueBackgroundColor = '#262B33';
+
+        var defaultTheme = 'lightPurple';
+        try {
+          const themeMedia = window.matchMedia('(prefers-color-scheme: light)');
+          if (!themeMedia.matches) {
+            defaultTheme = 'darkPurple';
+          }
+        } catch (error) {
+          console.error('getDefaultTheme error', error);
+        }
+
+        var bgColor = {
+          dark: {
+            label: 'dark',
+            background: 'dark',
+            monacoEditorTheme: 'vs-dark-custom',
+            monacoEditorThemeProps: {
+              base: 'vs-dark',
+              inherit: true,
+              rules: [{ background: '#15161A' }],
+              colors: {
+                'editor.background': '#15161A',
+              },
+            },
+            rjvTheme: 'eighties',
+            recommend: true,
+            backgroundColor: darkBackgroundColor,
+            ResultChartBar: {
+              stack: ['#448b73', '#de6783', '#444444'],
+            },
+            ResultChartPie: {
+              stack: ['#4ab793', '#fc97af', '#444444'],
+              stroke: '#383838',
+            },
+            mdEditorTheme: 'dark',
+          },
+          light: {
+            label: 'light',
+            background: 'light',
+            monacoEditorTheme: 'vs',
+            rjvTheme: 'rjv-default',
+            backgroundColor: lightBackgroundColor,
+            ResultChartBar: {
+              stack: ['#46d6a0', '#f8587d', '#dddddd'],
+            },
+            ResultChartPie: {
+              stack: ['#46d6a0', '#f8587d', '#dddddd'],
+              stroke: '#fff',
+            },
+            mdEditorTheme: 'light',
+          },
+          grey: {
+            label: 'grey',
+            background: 'grey',
+            monacoEditorTheme: 'vs-dark-grey',
+            monacoEditorThemeProps: {
+              base: 'vs-dark',
+              inherit: true,
+              rules: [{ background: '#242424' }],
+              colors: {
+                'editor.background': '#242424',
+              },
+            },
+            rjvTheme: 'eighties',
+            recommend: true,
+            backgroundColor: greyBackgroundColor,
+            ResultChartBar: {
+              stack: ['#448b73', '#de6783', '#444444'],
+            },
+            ResultChartPie: {
+              stack: ['#4ab793', '#fc97af', '#444444'],
+              stroke: '#383838',
+            },
+            mdEditorTheme: 'dark',
+          },
+          lightbrown: {
+            label: 'lightBrown',
+            background: 'lightbrown',
+            monacoEditorTheme: 'vs-lightbrown-custom',
+            monacoEditorThemeProps: {
+              base: 'vs',
+              inherit: true,
+              rules: [{ background: '#f9f4e7' }],
+              colors: {
+                'editor.background': '#f9f4e7',
+              },
+            },
+            rjvTheme: 'rjv-default',
+            recommend: true,
+            backgroundColor: lightBrownBackgroundColor,
+            ResultChartBar: {
+              stack: ['#46d6a0', '#f8587d', '#dddddd'],
+            },
+            ResultChartPie: {
+              stack: ['#46d6a0', '#f8587d', '#dddddd'],
+              stroke: '#fff',
+            },
+            mdEditorTheme: 'light',
+          },
+          darkblue: {
+            label: 'darkblue',
+            background: 'darkblue',
+            monacoEditorTheme: 'vs-darkblue',
+            monacoEditorThemeProps: {
+              base: 'vs-dark',
+              inherit: true,
+              rules: [{ background: '#1E2229' }],
+              colors: {
+                'editor.background': '#1E2229',
+              },
+            },
+            rjvTheme: 'eighties',
+            recommend: true,
+            backgroundColor: darkBlueBackgroundColor,
+            ResultChartBar: {
+              stack: ['#448b73', '#de6783', '#444444'],
+            },
+            ResultChartPie: {
+              stack: ['#4ab793', '#fc97af', '#444444'],
+              stroke: '#383838',
+            },
+            mdEditorTheme: 'dark',
+          },
+        };
+        var primaryColor = {
+          purple: {
+            primary: 'purple',
+            label: 'purple',
+          },
+          cerulean: {
+            primary: 'cerulean',
+            label: 'cerulean',
+          },
+          blue: {
+            primary: 'blue',
+            label: 'blue',
+          },
+          gold: {
+            primary: 'gold',
+            label: 'gold',
+          },
+          blue2: {
+            primary: 'blue2',
+            label: 'blue2',
+          },
+          green: {
+            primary: 'green',
+            label: 'green',
+          },
+          orange: {
+            primary: 'orange',
+            label: 'orange',
+          },
+          pink: {
+            primary: 'pink',
+            label: 'pink',
+          },
+          red: {
+            primary: 'red',
+            label: 'red',
+          },
+          silver: {
+            primary: 'silver',
+            label: 'silver',
+          },
+        };
+
+        window.theme.bgColor = bgColor;
+        window.theme.map = Object.keys(bgColor).reduce((res, bg) => {
+          const bgElement = bgColor[bg];
+          for (const primary in primaryColor) {
+            var element = primaryColor[primary];
+            var value = `${bg}${primary[0].toUpperCase()}${primary.substring(1)}`;
+            res[value] = {
+              ...bgElement,
+              ...element,
+              value,
+              label: `${element.label} · ${bgElement.label}`,
+            };
+          }
+          return res;
+        }, {});
+
+        window.theme.change = (themeKey) => {
+          window.theme.key = themeKey;
+          localStorage.setItem('themeConfig', themeKey);
+          if (!window.theme.map[themeKey]) {
+            window.theme.key = defaultTheme;
+          }
+          var theme = window.theme.map[themeKey] || window.theme.map[defaultTheme];
+          const body = document.getElementsByTagName('html')[0];
+          body.style.backgroundColor = theme.backgroundColor;
+          body.setAttribute('theme', theme.background);
+
+          body.dataset['theme'] = theme.background;
+          body.dataset['accentColor'] = theme.primary;
+        };
+
+        var currentTheme;
+        try {
+          if (window.isDesktop) {
+            var argTheme = parseArgValue(getElectronRuntime().argv || [], 'theme-key');
+            var localTheme = localStorage.getItem('themeConfig');
+            var isPageRefresh = !!sessionStorage.getItem('__theme_session');
+            if (isPageRefresh && localTheme) {
+              currentTheme = localTheme;
+            } else {
+              currentTheme = argTheme;
+            }
+            sessionStorage.setItem('__theme_session', '1');
+          } else {
+            currentTheme = localStorage.getItem('themeConfig');
+          }
+        } catch (e) {}
+        currentTheme = currentTheme || defaultTheme;
+
+        window.theme.change(currentTheme);
+
+        var body = document.body;
+        if (window.devicePixelRatio && window.devicePixelRatio > 1) {
+          body.className = body.className + ' retina';
+        }
+        if (navigator.userAgent.toLowerCase().indexOf('chrome') > -1) {
+          body.className = body.className + ' chrome';
+        }
+      })();
+    </script>
+    <script type="text/javascript">
+      (() => {
+        const PAGE_LOADING_WARP_STYLESHEET_ID = 'page-loading-warp-stylesheet';
+        if (window.isDesktop) {
+          const pageLoadingStyleSheet = document.createElement('style');
+          pageLoadingStyleSheet.id = PAGE_LOADING_WARP_STYLESHEET_ID;
+          pageLoadingStyleSheet.innerHTML = `.page-loading-warp-first-screen {
+            border-top: 1px solid var(--ui-border-color-split);
+          }`;
+          document.getElementsByTagName('head')[0].appendChild(pageLoadingStyleSheet);
+        }
+      })();
+    </script>
+    <noscript>Sorry, we need js to run correctly!</noscript>
+    <div id="root">
+      <style>
+        .page-loading-warp {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 100%;
+          min-width: 600px;
+          height: 100%;
+          min-height: 500px;
+          background-color: var(--ui-body-background);
+          -webkit-user-select: none;
+        }
+
+        .ui-spin {
+          position: absolute;
+          display: none;
+          -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+          margin: 0;
+          padding: 0;
+          color: #9373ee;
+          font-size: var(--ui-font-size-base);
+          font-variant: tabular-nums;
+          line-height: 1.5;
+          text-align: center;
+          vertical-align: middle;
+          list-style: none;
+          opacity: 0;
+          -webkit-transition: -webkit-transform 0.3s cubic-bezier(0.78, 0.14, 0.15, 0.86);
+          transition: -webkit-transform 0.3s cubic-bezier(0.78, 0.14, 0.15, 0.86);
+          transition: transform 0.3s cubic-bezier(0.78, 0.14, 0.15, 0.86);
+          transition: transform 0.3s cubic-bezier(0.78, 0.14, 0.15, 0.86),
+            -webkit-transform 0.3s cubic-bezier(0.78, 0.14, 0.15, 0.86);
+          -webkit-font-feature-settings: 'tnum';
+          font-feature-settings: 'tnum';
+        }
+
+        .ui-spin-spinning {
+          position: static;
+          display: inline-block;
+          opacity: 1;
+        }
+
+        .ui-spin-dot {
+          position: relative;
+          display: inline-block;
+          width: 20px;
+          height: 20px;
+          font-size: 20px;
+        }
+
+        .ui-spin-dot-item {
+          position: absolute;
+          display: block;
+          width: 9px;
+          height: 9px;
+          background-color: #9373ee;
+          border-radius: 100%;
+          -webkit-transform: scale(0.75);
+          -ms-transform: scale(0.75);
+          transform: scale(0.75);
+          -webkit-transform-origin: 50% 50%;
+          -ms-transform-origin: 50% 50%;
+          transform-origin: 50% 50%;
+          opacity: 0.3;
+          -webkit-animation: antSpinMove 1s infinite linear alternate;
+          animation: antSpinMove 1s infinite linear alternate;
+        }
+
+        .ui-spin-dot-item:nth-child(1) {
+          top: 0;
+          left: 0;
+        }
+
+        .ui-spin-dot-item:nth-child(2) {
+          top: 0;
+          right: 0;
+          -webkit-animation-delay: 0.4s;
+          animation-delay: 0.4s;
+        }
+
+        .ui-spin-dot-item:nth-child(3) {
+          right: 0;
+          bottom: 0;
+          -webkit-animation-delay: 0.8s;
+          animation-delay: 0.8s;
+        }
+
+        .ui-spin-dot-item:nth-child(4) {
+          bottom: 0;
+          left: 0;
+          -webkit-animation-delay: 1.2s;
+          animation-delay: 1.2s;
+        }
+
+        .ui-spin-dot-spin {
+          -webkit-transform: rotate(45deg);
+          -ms-transform: rotate(45deg);
+          transform: rotate(45deg);
+          -webkit-animation: antRotate 1.2s infinite linear;
+          animation: antRotate 1.2s infinite linear;
+        }
+
+        .ui-spin-lg .ui-spin-dot {
+          width: 32px;
+          height: 32px;
+          font-size: 32px;
+        }
+
+        .ui-spin-lg .ui-spin-dot i {
+          width: 14px;
+          height: 14px;
+        }
+
+        @media all and (-ms-high-contrast: none), (-ms-high-contrast: active) {
+          .ui-spin-blur {
+            background: #fff;
+            opacity: 0.5;
+          }
+        }
+
+        @-webkit-keyframes antSpinMove {
+          to {
+            opacity: 1;
+          }
+        }
+
+        @keyframes antSpinMove {
+          to {
+            opacity: 1;
+          }
+        }
+
+        @-webkit-keyframes antRotate {
+          to {
+            -webkit-transform: rotate(405deg);
+            transform: rotate(405deg);
+          }
+        }
+
+        @keyframes antRotate {
+          to {
+            -webkit-transform: rotate(405deg);
+            transform: rotate(405deg);
+          }
+        }
+      </style>
+      <div class="page-loading-warp page-loading-warp-first-screen">
+        <div class="ui-spin ui-spin-lg ui-spin-spinning">
+          <span class="ui-spin-dot ui-spin-dot-spin">
+            <i class="ui-spin-dot-item"></i>
+            <i class="ui-spin-dot-item"></i>
+            <i class="ui-spin-dot-item"></i>
+            <i class="ui-spin-dot-item"></i>
+          </span>
+        </div>
+      </div>
+    </div>
+    <div id="titlebar">
+      <div id="window-controls">
+        <div class="button" id="min-button">
+          <div class="icon">
+            <svg width="11" height="1" viewBox="0 0 11 1">
+              <path d="m11 0v1h-11v-1z" strokeWidth=".26208" />
+            </svg>
+          </div>
+        </div>
+        <div class="button" id="max-button">
+          <div class="icon">
+            <svg width="10" height="10" viewBox="0 0 10 10">
+              <path
+                d="m10-1.6667e-6v10h-10v-10zm-1.001 1.001h-7.998v7.998h7.998z"
+                strokeWidth=".25"
+              />
+            </svg>
+          </div>
+        </div>
+        <div class="button" id="restore-button">
+          <div class="icon">
+            <svg width="11" height="11" viewBox="0 0 11 11">
+              <path
+                d="m11 8.7978h-2.2021v2.2022h-8.7979v-8.7978h2.2021v-2.2022h8.7979zm-3.2979-5.5h-6.6012v6.6011h6.6012zm2.1968-2.1968h-6.6012v1.1011h5.5v5.5h1.1011z"
+                strokeWidth=".275"
+              />
+            </svg>
+          </div>
+        </div>
+        <div class="button" id="close-button">
+          <div class="icon">
+            <svg width="12" height="12" viewBox="0 0 12 12">
+              <path
+                d="m6.8496 6 5.1504 5.1504-0.84961 0.84961-5.1504-5.1504-5.1504 5.1504-0.84961-0.84961 5.1504-5.1504-5.1504-5.1504 0.84961-0.84961 5.1504 5.1504 5.1504-5.1504 0.84961 0.84961z"
+                strokeWidth=".3"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+  </body>
+</html>

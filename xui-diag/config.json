@@ -1,0 +1,12 @@
+{
+  "log": {"loglevel": "info"},
+  "inbounds": [
+    {"tag": "socks-in", "listen": "127.0.0.1", "port": 10809, "protocol": "socks", "settings": {"udp": false, "auth": "noauth"}}
+  ],
+  "outbounds": [
+    {"tag": "proxy", "protocol": "vless",
+     "settings": {"vnext": [{"address": "107.173.10.79", "port": 5002, "users": [{"id": "50189daa-cfc8-49f6-af77-634cbebcb87d", "flow": "xtls-rprx-vision", "encryption": "none"}]}]},
+     "streamSettings": {"network": "tcp", "security": "reality",
+       "realitySettings": {"serverName": "www.azure.com", "fingerprint": "chrome", "publicKey": "kXLkFSYt2mipWckUcLMz_5PSI4VMjvABf8WkmMqTRF4", "shortId": "045628c01bd79d", "spiderX": "/c81443564b44e8c"}}}
+  ]
+}

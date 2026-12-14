@@ -1,0 +1,46 @@
+Starting Nmap 7.80 ( https://nmap.org ) at 2026-12-11 23:27 PST
+Nmap scan report for 185.127.230.22
+Host is up (0.10s latency).
+Not shown: 65534 filtered ports
+PORT    STATE SERVICE
+443/tcp open  https
+
+Nmap done: 1 IP address (1 host up) scanned in 878.35 seconds
+Starting Nmap 7.80 ( https://nmap.org ) at 2026-12-11 23:42 PST
+Nmap scan report for 185.127.230.23
+Host is up (0.10s latency).
+Not shown: 65533 filtered ports
+PORT     STATE SERVICE
+443/tcp  open  https
+8080/tcp open  http-proxy
+
+Nmap done: 1 IP address (1 host up) scanned in 879.72 seconds
+Starting Nmap 7.80 ( https://nmap.org ) at 2026-12-11 23:57 PST
+Nmap scan report for 185.127.230.25
+Host is up (0.100s latency).
+Not shown: 65532 filtered ports
+PORT     STATE SERVICE
+443/tcp  open  https
+8080/tcp open  http-proxy
+9870/tcp open  unknown
+
+Nmap done: 1 IP address (1 host up) scanned in 878.23 seconds
+Starting Nmap 7.80 ( https://nmap.org ) at 2026-12-12 00:11 PST
+Nmap scan report for 185.176.96.151
+Host is up (0.10s latency).
+Not shown: 65533 filtered ports
+PORT     STATE SERVICE
+443/tcp  open  https
+8080/tcp open  http-proxy
+
+Nmap done: 1 IP address (1 host up) scanned in 878.39 seconds
+Starting Nmap 7.80 ( https://nmap.org ) at 2026-12-12 00:26 PST
+Nmap scan report for 185.176.96.154
+Host is up (0.10s latency).
+Not shown: 65532 filtered ports
+PORT     STATE SERVICE
+443/tcp  open  https
+8080/tcp open  http-proxy
+9871/tcp open  unknown
+
+Nmap done: 1 IP address (1 host up) scanned in 878.30 seconds
